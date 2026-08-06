@@ -1,0 +1,30 @@
+[
+  {
+    "cle": "bukhari",
+    "nom": "Sahih al-Bukhari",
+    "auteur": "Muhammad al-Bukhari (m. 256 H.)",
+    "note": "Le recueil le plus rigoureux de la Sunna. Tous les hadiths y sont authentiques (sahih).",
+    "total": 7589
+  },
+  {
+    "cle": "muslim",
+    "nom": "Sahih Muslim",
+    "auteur": "Muslim ibn al-Hajjaj (m. 261 H.)",
+    "note": "Le second des deux Sahih. Réputé pour la qualité de son classement par thèmes.",
+    "total": 7307
+  },
+  {
+    "cle": "nawawi",
+    "nom": "Les 40 hadiths de an-Nawawi",
+    "auteur": "Yahya an-Nawawi (m. 676 H.)",
+    "note": "42 hadiths choisis, considérés comme les fondements de la religion. Le point de départ classique de l'étudiant.",
+    "total": 42
+  },
+  {
+    "cle": "qudsi",
+    "nom": "Les hadiths qudsi",
+    "auteur": "Compilation",
+    "note": "Paroles rapportées par le Prophète ﷺ mais attribuées à Allah — distinctes du Coran, qui seul est révélation littérale et inimitable.",
+    "total": 40
+  }
+]

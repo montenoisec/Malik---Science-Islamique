@@ -1,0 +1,1598 @@
+[
+  {
+    "number": 1,
+    "nameAr": "الفاتحة",
+    "nameTranslit": "Al-Fatihah",
+    "nameFr": "L'ouverture",
+    "verses": 7,
+    "revelation": "mecquoise",
+    "revelationOrder": 5,
+    "bismillahPre": false,
+    "pages": [
+      1,
+      1
+    ]
+  },
+  {
+    "number": 2,
+    "nameAr": "البقرة",
+    "nameTranslit": "Al-Baqarah",
+    "nameFr": "La vache",
+    "verses": 286,
+    "revelation": "médinoise",
+    "revelationOrder": 87,
+    "bismillahPre": true,
+    "pages": [
+      2,
+      49
+    ]
+  },
+  {
+    "number": 3,
+    "nameAr": "آل عمران",
+    "nameTranslit": "Ali 'Imran",
+    "nameFr": "La famille de 'imran",
+    "verses": 200,
+    "revelation": "médinoise",
+    "revelationOrder": 89,
+    "bismillahPre": true,
+    "pages": [
+      50,
+      76
+    ]
+  },
+  {
+    "number": 4,
+    "nameAr": "النساء",
+    "nameTranslit": "An-Nisa",
+    "nameFr": "Les femmes",
+    "verses": 176,
+    "revelation": "médinoise",
+    "revelationOrder": 92,
+    "bismillahPre": true,
+    "pages": [
+      77,
+      106
+    ]
+  },
+  {
+    "number": 5,
+    "nameAr": "المائدة",
+    "nameTranslit": "Al-Ma'idah",
+    "nameFr": "La table servie",
+    "verses": 120,
+    "revelation": "médinoise",
+    "revelationOrder": 112,
+    "bismillahPre": true,
+    "pages": [
+      106,
+      127
+    ]
+  },
+  {
+    "number": 6,
+    "nameAr": "الأنعام",
+    "nameTranslit": "Al-An'am",
+    "nameFr": "Les bestiaux",
+    "verses": 165,
+    "revelation": "mecquoise",
+    "revelationOrder": 55,
+    "bismillahPre": true,
+    "pages": [
+      128,
+      150
+    ]
+  },
+  {
+    "number": 7,
+    "nameAr": "الأعراف",
+    "nameTranslit": "Al-A'raf",
+    "nameFr": "Al-A'raf",
+    "verses": 206,
+    "revelation": "mecquoise",
+    "revelationOrder": 39,
+    "bismillahPre": true,
+    "pages": [
+      151,
+      176
+    ]
+  },
+  {
+    "number": 8,
+    "nameAr": "الأنفال",
+    "nameTranslit": "Al-Anfal",
+    "nameFr": "Le butin",
+    "verses": 75,
+    "revelation": "médinoise",
+    "revelationOrder": 88,
+    "bismillahPre": true,
+    "pages": [
+      177,
+      186
+    ]
+  },
+  {
+    "number": 9,
+    "nameAr": "التوبة",
+    "nameTranslit": "At-Tawbah",
+    "nameFr": "Le repentir",
+    "verses": 129,
+    "revelation": "médinoise",
+    "revelationOrder": 113,
+    "bismillahPre": false,
+    "pages": [
+      187,
+      207
+    ]
+  },
+  {
+    "number": 10,
+    "nameAr": "يونس",
+    "nameTranslit": "Yunus",
+    "nameFr": "Jonas",
+    "verses": 109,
+    "revelation": "mecquoise",
+    "revelationOrder": 51,
+    "bismillahPre": true,
+    "pages": [
+      208,
+      221
+    ]
+  },
+  {
+    "number": 11,
+    "nameAr": "هود",
+    "nameTranslit": "Hud",
+    "nameFr": "Houd",
+    "verses": 123,
+    "revelation": "mecquoise",
+    "revelationOrder": 52,
+    "bismillahPre": true,
+    "pages": [
+      221,
+      235
+    ]
+  },
+  {
+    "number": 12,
+    "nameAr": "يوسف",
+    "nameTranslit": "Yusuf",
+    "nameFr": "Joseph",
+    "verses": 111,
+    "revelation": "mecquoise",
+    "revelationOrder": 53,
+    "bismillahPre": true,
+    "pages": [
+      235,
+      248
+    ]
+  },
+  {
+    "number": 13,
+    "nameAr": "الرعد",
+    "nameTranslit": "Ar-Ra'd",
+    "nameFr": "Le tonnerre",
+    "verses": 43,
+    "revelation": "médinoise",
+    "revelationOrder": 96,
+    "bismillahPre": true,
+    "pages": [
+      249,
+      255
+    ]
+  },
+  {
+    "number": 14,
+    "nameAr": "ابراهيم",
+    "nameTranslit": "Ibrahim",
+    "nameFr": "Abraham",
+    "verses": 52,
+    "revelation": "mecquoise",
+    "revelationOrder": 72,
+    "bismillahPre": true,
+    "pages": [
+      255,
+      261
+    ]
+  },
+  {
+    "number": 15,
+    "nameAr": "الحجر",
+    "nameTranslit": "Al-Hijr",
+    "nameFr": "Al-Hijr",
+    "verses": 99,
+    "revelation": "mecquoise",
+    "revelationOrder": 54,
+    "bismillahPre": true,
+    "pages": [
+      262,
+      267
+    ]
+  },
+  {
+    "number": 16,
+    "nameAr": "النحل",
+    "nameTranslit": "An-Nahl",
+    "nameFr": "Les abeilles",
+    "verses": 128,
+    "revelation": "mecquoise",
+    "revelationOrder": 70,
+    "bismillahPre": true,
+    "pages": [
+      267,
+      281
+    ]
+  },
+  {
+    "number": 17,
+    "nameAr": "الإسراء",
+    "nameTranslit": "Al-Isra",
+    "nameFr": "Le voyage nocturne",
+    "verses": 111,
+    "revelation": "mecquoise",
+    "revelationOrder": 50,
+    "bismillahPre": true,
+    "pages": [
+      282,
+      293
+    ]
+  },
+  {
+    "number": 18,
+    "nameAr": "الكهف",
+    "nameTranslit": "Al-Kahf",
+    "nameFr": "La caverne",
+    "verses": 110,
+    "revelation": "mecquoise",
+    "revelationOrder": 69,
+    "bismillahPre": true,
+    "pages": [
+      293,
+      304
+    ]
+  },
+  {
+    "number": 19,
+    "nameAr": "مريم",
+    "nameTranslit": "Maryam",
+    "nameFr": "Marie",
+    "verses": 98,
+    "revelation": "mecquoise",
+    "revelationOrder": 44,
+    "bismillahPre": true,
+    "pages": [
+      305,
+      312
+    ]
+  },
+  {
+    "number": 20,
+    "nameAr": "طه",
+    "nameTranslit": "Taha",
+    "nameFr": "Ta-Ha",
+    "verses": 135,
+    "revelation": "mecquoise",
+    "revelationOrder": 45,
+    "bismillahPre": true,
+    "pages": [
+      312,
+      321
+    ]
+  },
+  {
+    "number": 21,
+    "nameAr": "الأنبياء",
+    "nameTranslit": "Al-Anbya",
+    "nameFr": "Les prophètes",
+    "verses": 112,
+    "revelation": "mecquoise",
+    "revelationOrder": 73,
+    "bismillahPre": true,
+    "pages": [
+      322,
+      331
+    ]
+  },
+  {
+    "number": 22,
+    "nameAr": "الحج",
+    "nameTranslit": "Al-Hajj",
+    "nameFr": "Le pèlerinage",
+    "verses": 78,
+    "revelation": "médinoise",
+    "revelationOrder": 103,
+    "bismillahPre": true,
+    "pages": [
+      332,
+      341
+    ]
+  },
+  {
+    "number": 23,
+    "nameAr": "المؤمنون",
+    "nameTranslit": "Al-Mu'minun",
+    "nameFr": "Les croyants",
+    "verses": 118,
+    "revelation": "mecquoise",
+    "revelationOrder": 74,
+    "bismillahPre": true,
+    "pages": [
+      342,
+      349
+    ]
+  },
+  {
+    "number": 24,
+    "nameAr": "النور",
+    "nameTranslit": "An-Nur",
+    "nameFr": "La lumière",
+    "verses": 64,
+    "revelation": "médinoise",
+    "revelationOrder": 102,
+    "bismillahPre": true,
+    "pages": [
+      350,
+      359
+    ]
+  },
+  {
+    "number": 25,
+    "nameAr": "الفرقان",
+    "nameTranslit": "Al-Furqan",
+    "nameFr": "Le discernement",
+    "verses": 77,
+    "revelation": "mecquoise",
+    "revelationOrder": 42,
+    "bismillahPre": true,
+    "pages": [
+      359,
+      366
+    ]
+  },
+  {
+    "number": 26,
+    "nameAr": "الشعراء",
+    "nameTranslit": "Ash-Shu'ara",
+    "nameFr": "Les poètes",
+    "verses": 227,
+    "revelation": "mecquoise",
+    "revelationOrder": 47,
+    "bismillahPre": true,
+    "pages": [
+      367,
+      376
+    ]
+  },
+  {
+    "number": 27,
+    "nameAr": "النمل",
+    "nameTranslit": "An-Naml",
+    "nameFr": "Les fourmis",
+    "verses": 93,
+    "revelation": "mecquoise",
+    "revelationOrder": 48,
+    "bismillahPre": true,
+    "pages": [
+      377,
+      385
+    ]
+  },
+  {
+    "number": 28,
+    "nameAr": "القصص",
+    "nameTranslit": "Al-Qasas",
+    "nameFr": "Le récit",
+    "verses": 88,
+    "revelation": "mecquoise",
+    "revelationOrder": 49,
+    "bismillahPre": true,
+    "pages": [
+      385,
+      396
+    ]
+  },
+  {
+    "number": 29,
+    "nameAr": "العنكبوت",
+    "nameTranslit": "Al-'Ankabut",
+    "nameFr": "L'araignée",
+    "verses": 69,
+    "revelation": "mecquoise",
+    "revelationOrder": 85,
+    "bismillahPre": true,
+    "pages": [
+      396,
+      404
+    ]
+  },
+  {
+    "number": 30,
+    "nameAr": "الروم",
+    "nameTranslit": "Ar-Rum",
+    "nameFr": "Les romains",
+    "verses": 60,
+    "revelation": "mecquoise",
+    "revelationOrder": 84,
+    "bismillahPre": true,
+    "pages": [
+      404,
+      410
+    ]
+  },
+  {
+    "number": 31,
+    "nameAr": "لقمان",
+    "nameTranslit": "Luqman",
+    "nameFr": "Louqman",
+    "verses": 34,
+    "revelation": "mecquoise",
+    "revelationOrder": 57,
+    "bismillahPre": true,
+    "pages": [
+      411,
+      414
+    ]
+  },
+  {
+    "number": 32,
+    "nameAr": "السجدة",
+    "nameTranslit": "As-Sajdah",
+    "nameFr": "La prosternation",
+    "verses": 30,
+    "revelation": "mecquoise",
+    "revelationOrder": 75,
+    "bismillahPre": true,
+    "pages": [
+      415,
+      417
+    ]
+  },
+  {
+    "number": 33,
+    "nameAr": "الأحزاب",
+    "nameTranslit": "Al-Ahzab",
+    "nameFr": "Les coalisés",
+    "verses": 73,
+    "revelation": "médinoise",
+    "revelationOrder": 90,
+    "bismillahPre": true,
+    "pages": [
+      418,
+      427
+    ]
+  },
+  {
+    "number": 34,
+    "nameAr": "سبإ",
+    "nameTranslit": "Saba",
+    "nameFr": "Saba'",
+    "verses": 54,
+    "revelation": "mecquoise",
+    "revelationOrder": 58,
+    "bismillahPre": true,
+    "pages": [
+      428,
+      434
+    ]
+  },
+  {
+    "number": 35,
+    "nameAr": "فاطر",
+    "nameTranslit": "Fatir",
+    "nameFr": "Le Créateur",
+    "verses": 45,
+    "revelation": "mecquoise",
+    "revelationOrder": 43,
+    "bismillahPre": true,
+    "pages": [
+      434,
+      440
+    ]
+  },
+  {
+    "number": 36,
+    "nameAr": "يس",
+    "nameTranslit": "Ya-Sin",
+    "nameFr": "Ya-Sin",
+    "verses": 83,
+    "revelation": "mecquoise",
+    "revelationOrder": 41,
+    "bismillahPre": true,
+    "pages": [
+      440,
+      445
+    ]
+  },
+  {
+    "number": 37,
+    "nameAr": "الصافات",
+    "nameTranslit": "As-Saffat",
+    "nameFr": "Les rangés",
+    "verses": 182,
+    "revelation": "mecquoise",
+    "revelationOrder": 56,
+    "bismillahPre": true,
+    "pages": [
+      446,
+      452
+    ]
+  },
+  {
+    "number": 38,
+    "nameAr": "ص",
+    "nameTranslit": "Sad",
+    "nameFr": "Sad",
+    "verses": 88,
+    "revelation": "mecquoise",
+    "revelationOrder": 38,
+    "bismillahPre": true,
+    "pages": [
+      453,
+      458
+    ]
+  },
+  {
+    "number": 39,
+    "nameAr": "الزمر",
+    "nameTranslit": "Az-Zumar",
+    "nameFr": "Les groupes",
+    "verses": 75,
+    "revelation": "mecquoise",
+    "revelationOrder": 59,
+    "bismillahPre": true,
+    "pages": [
+      458,
+      467
+    ]
+  },
+  {
+    "number": 40,
+    "nameAr": "غافر",
+    "nameTranslit": "Ghafir",
+    "nameFr": "Le Pardonneur",
+    "verses": 85,
+    "revelation": "mecquoise",
+    "revelationOrder": 60,
+    "bismillahPre": true,
+    "pages": [
+      467,
+      476
+    ]
+  },
+  {
+    "number": 41,
+    "nameAr": "فصلت",
+    "nameTranslit": "Fussilat",
+    "nameFr": "Les versets explicites",
+    "verses": 54,
+    "revelation": "mecquoise",
+    "revelationOrder": 61,
+    "bismillahPre": true,
+    "pages": [
+      477,
+      482
+    ]
+  },
+  {
+    "number": 42,
+    "nameAr": "الشورى",
+    "nameTranslit": "Ash-Shuraa",
+    "nameFr": "La concertation",
+    "verses": 53,
+    "revelation": "mecquoise",
+    "revelationOrder": 62,
+    "bismillahPre": true,
+    "pages": [
+      483,
+      489
+    ]
+  },
+  {
+    "number": 43,
+    "nameAr": "الزخرف",
+    "nameTranslit": "Az-Zukhruf",
+    "nameFr": "L'ornement",
+    "verses": 89,
+    "revelation": "mecquoise",
+    "revelationOrder": 63,
+    "bismillahPre": true,
+    "pages": [
+      489,
+      495
+    ]
+  },
+  {
+    "number": 44,
+    "nameAr": "الدخان",
+    "nameTranslit": "Ad-Dukhan",
+    "nameFr": "La fumée",
+    "verses": 59,
+    "revelation": "mecquoise",
+    "revelationOrder": 64,
+    "bismillahPre": true,
+    "pages": [
+      496,
+      498
+    ]
+  },
+  {
+    "number": 45,
+    "nameAr": "الجاثية",
+    "nameTranslit": "Al-Jathiyah",
+    "nameFr": "L'agenouillée",
+    "verses": 37,
+    "revelation": "mecquoise",
+    "revelationOrder": 65,
+    "bismillahPre": true,
+    "pages": [
+      499,
+      502
+    ]
+  },
+  {
+    "number": 46,
+    "nameAr": "الأحقاف",
+    "nameTranslit": "Al-Ahqaf",
+    "nameFr": "Al-Ahqaf",
+    "verses": 35,
+    "revelation": "mecquoise",
+    "revelationOrder": 66,
+    "bismillahPre": true,
+    "pages": [
+      502,
+      506
+    ]
+  },
+  {
+    "number": 47,
+    "nameAr": "محمد",
+    "nameTranslit": "Muhammad",
+    "nameFr": "Mouhammad",
+    "verses": 38,
+    "revelation": "médinoise",
+    "revelationOrder": 95,
+    "bismillahPre": true,
+    "pages": [
+      507,
+      510
+    ]
+  },
+  {
+    "number": 48,
+    "nameAr": "الفتح",
+    "nameTranslit": "Al-Fath",
+    "nameFr": "La victoire éclatante",
+    "verses": 29,
+    "revelation": "médinoise",
+    "revelationOrder": 111,
+    "bismillahPre": true,
+    "pages": [
+      511,
+      515
+    ]
+  },
+  {
+    "number": 49,
+    "nameAr": "الحجرات",
+    "nameTranslit": "Al-Hujurat",
+    "nameFr": "Les appartements",
+    "verses": 18,
+    "revelation": "médinoise",
+    "revelationOrder": 106,
+    "bismillahPre": true,
+    "pages": [
+      515,
+      517
+    ]
+  },
+  {
+    "number": 50,
+    "nameAr": "ق",
+    "nameTranslit": "Qaf",
+    "nameFr": "Qaf",
+    "verses": 45,
+    "revelation": "mecquoise",
+    "revelationOrder": 34,
+    "bismillahPre": true,
+    "pages": [
+      518,
+      520
+    ]
+  },
+  {
+    "number": 51,
+    "nameAr": "الذاريات",
+    "nameTranslit": "Adh-Dhariyat",
+    "nameFr": "Qui éparpillent",
+    "verses": 60,
+    "revelation": "mecquoise",
+    "revelationOrder": 67,
+    "bismillahPre": true,
+    "pages": [
+      520,
+      523
+    ]
+  },
+  {
+    "number": 52,
+    "nameAr": "الطور",
+    "nameTranslit": "At-Tur",
+    "nameFr": "Le mont At-Tour",
+    "verses": 49,
+    "revelation": "mecquoise",
+    "revelationOrder": 76,
+    "bismillahPre": true,
+    "pages": [
+      523,
+      525
+    ]
+  },
+  {
+    "number": 53,
+    "nameAr": "النجم",
+    "nameTranslit": "An-Najm",
+    "nameFr": "L'étoile",
+    "verses": 62,
+    "revelation": "mecquoise",
+    "revelationOrder": 23,
+    "bismillahPre": true,
+    "pages": [
+      526,
+      528
+    ]
+  },
+  {
+    "number": 54,
+    "nameAr": "القمر",
+    "nameTranslit": "Al-Qamar",
+    "nameFr": "La lune",
+    "verses": 55,
+    "revelation": "mecquoise",
+    "revelationOrder": 37,
+    "bismillahPre": true,
+    "pages": [
+      528,
+      531
+    ]
+  },
+  {
+    "number": 55,
+    "nameAr": "الرحمن",
+    "nameTranslit": "Ar-Rahman",
+    "nameFr": "Le Tout Miséricordieux",
+    "verses": 78,
+    "revelation": "médinoise",
+    "revelationOrder": 97,
+    "bismillahPre": true,
+    "pages": [
+      531,
+      534
+    ]
+  },
+  {
+    "number": 56,
+    "nameAr": "الواقعة",
+    "nameTranslit": "Al-Waqi'ah",
+    "nameFr": "L'inévitable",
+    "verses": 96,
+    "revelation": "mecquoise",
+    "revelationOrder": 46,
+    "bismillahPre": true,
+    "pages": [
+      534,
+      537
+    ]
+  },
+  {
+    "number": 57,
+    "nameAr": "الحديد",
+    "nameTranslit": "Al-Hadid",
+    "nameFr": "Le fer",
+    "verses": 29,
+    "revelation": "médinoise",
+    "revelationOrder": 94,
+    "bismillahPre": true,
+    "pages": [
+      537,
+      541
+    ]
+  },
+  {
+    "number": 58,
+    "nameAr": "المجادلة",
+    "nameTranslit": "Al-Mujadila",
+    "nameFr": "La discussion",
+    "verses": 22,
+    "revelation": "médinoise",
+    "revelationOrder": 105,
+    "bismillahPre": true,
+    "pages": [
+      542,
+      545
+    ]
+  },
+  {
+    "number": 59,
+    "nameAr": "الحشر",
+    "nameTranslit": "Al-Hashr",
+    "nameFr": "L'exode",
+    "verses": 24,
+    "revelation": "médinoise",
+    "revelationOrder": 101,
+    "bismillahPre": true,
+    "pages": [
+      545,
+      548
+    ]
+  },
+  {
+    "number": 60,
+    "nameAr": "الممتحنة",
+    "nameTranslit": "Al-Mumtahanah",
+    "nameFr": "L'éprouvée",
+    "verses": 13,
+    "revelation": "médinoise",
+    "revelationOrder": 91,
+    "bismillahPre": true,
+    "pages": [
+      549,
+      551
+    ]
+  },
+  {
+    "number": 61,
+    "nameAr": "الصف",
+    "nameTranslit": "As-Saf",
+    "nameFr": "Le rang",
+    "verses": 14,
+    "revelation": "médinoise",
+    "revelationOrder": 109,
+    "bismillahPre": true,
+    "pages": [
+      551,
+      552
+    ]
+  },
+  {
+    "number": 62,
+    "nameAr": "الجمعة",
+    "nameTranslit": "Al-Jumu'ah",
+    "nameFr": "Le vendredi",
+    "verses": 11,
+    "revelation": "médinoise",
+    "revelationOrder": 110,
+    "bismillahPre": true,
+    "pages": [
+      553,
+      554
+    ]
+  },
+  {
+    "number": 63,
+    "nameAr": "المنافقون",
+    "nameTranslit": "Al-Munafiqun",
+    "nameFr": "Les hypocrites",
+    "verses": 11,
+    "revelation": "médinoise",
+    "revelationOrder": 104,
+    "bismillahPre": true,
+    "pages": [
+      554,
+      555
+    ]
+  },
+  {
+    "number": 64,
+    "nameAr": "التغابن",
+    "nameTranslit": "At-Taghabun",
+    "nameFr": "La grande perte",
+    "verses": 18,
+    "revelation": "médinoise",
+    "revelationOrder": 108,
+    "bismillahPre": true,
+    "pages": [
+      556,
+      557
+    ]
+  },
+  {
+    "number": 65,
+    "nameAr": "الطلاق",
+    "nameTranslit": "At-Talaq",
+    "nameFr": "Le divorce",
+    "verses": 12,
+    "revelation": "médinoise",
+    "revelationOrder": 99,
+    "bismillahPre": true,
+    "pages": [
+      558,
+      559
+    ]
+  },
+  {
+    "number": 66,
+    "nameAr": "التحريم",
+    "nameTranslit": "At-Tahrim",
+    "nameFr": "L'interdiction",
+    "verses": 12,
+    "revelation": "médinoise",
+    "revelationOrder": 107,
+    "bismillahPre": true,
+    "pages": [
+      560,
+      561
+    ]
+  },
+  {
+    "number": 67,
+    "nameAr": "الملك",
+    "nameTranslit": "Al-Mulk",
+    "nameFr": "La royauté",
+    "verses": 30,
+    "revelation": "mecquoise",
+    "revelationOrder": 77,
+    "bismillahPre": true,
+    "pages": [
+      562,
+      564
+    ]
+  },
+  {
+    "number": 68,
+    "nameAr": "القلم",
+    "nameTranslit": "Al-Qalam",
+    "nameFr": "La plume",
+    "verses": 52,
+    "revelation": "mecquoise",
+    "revelationOrder": 2,
+    "bismillahPre": true,
+    "pages": [
+      564,
+      566
+    ]
+  },
+  {
+    "number": 69,
+    "nameAr": "الحاقة",
+    "nameTranslit": "Al-Haqqah",
+    "nameFr": "L'inéluctable",
+    "verses": 52,
+    "revelation": "mecquoise",
+    "revelationOrder": 78,
+    "bismillahPre": true,
+    "pages": [
+      566,
+      568
+    ]
+  },
+  {
+    "number": 70,
+    "nameAr": "المعارج",
+    "nameTranslit": "Al-Ma'arij",
+    "nameFr": "Les voies d'ascension",
+    "verses": 44,
+    "revelation": "mecquoise",
+    "revelationOrder": 79,
+    "bismillahPre": true,
+    "pages": [
+      568,
+      570
+    ]
+  },
+  {
+    "number": 71,
+    "nameAr": "نوح",
+    "nameTranslit": "Nuh",
+    "nameFr": "Noé",
+    "verses": 28,
+    "revelation": "mecquoise",
+    "revelationOrder": 71,
+    "bismillahPre": true,
+    "pages": [
+      570,
+      571
+    ]
+  },
+  {
+    "number": 72,
+    "nameAr": "الجن",
+    "nameTranslit": "Al-Jinn",
+    "nameFr": "Les djinns",
+    "verses": 28,
+    "revelation": "mecquoise",
+    "revelationOrder": 40,
+    "bismillahPre": true,
+    "pages": [
+      572,
+      573
+    ]
+  },
+  {
+    "number": 73,
+    "nameAr": "المزمل",
+    "nameTranslit": "Al-Muzzammil",
+    "nameFr": "L'enveloppé",
+    "verses": 20,
+    "revelation": "mecquoise",
+    "revelationOrder": 3,
+    "bismillahPre": true,
+    "pages": [
+      574,
+      575
+    ]
+  },
+  {
+    "number": 74,
+    "nameAr": "المدثر",
+    "nameTranslit": "Al-Muddaththir",
+    "nameFr": "Celui qui se couvre",
+    "verses": 56,
+    "revelation": "mecquoise",
+    "revelationOrder": 4,
+    "bismillahPre": true,
+    "pages": [
+      575,
+      577
+    ]
+  },
+  {
+    "number": 75,
+    "nameAr": "القيامة",
+    "nameTranslit": "Al-Qiyamah",
+    "nameFr": "La résurrection",
+    "verses": 40,
+    "revelation": "mecquoise",
+    "revelationOrder": 31,
+    "bismillahPre": true,
+    "pages": [
+      577,
+      578
+    ]
+  },
+  {
+    "number": 76,
+    "nameAr": "الانسان",
+    "nameTranslit": "Al-Insan",
+    "nameFr": "L'homme",
+    "verses": 31,
+    "revelation": "médinoise",
+    "revelationOrder": 98,
+    "bismillahPre": true,
+    "pages": [
+      578,
+      580
+    ]
+  },
+  {
+    "number": 77,
+    "nameAr": "المرسلات",
+    "nameTranslit": "Al-Mursalat",
+    "nameFr": "Les envoyés",
+    "verses": 50,
+    "revelation": "mecquoise",
+    "revelationOrder": 33,
+    "bismillahPre": true,
+    "pages": [
+      580,
+      581
+    ]
+  },
+  {
+    "number": 78,
+    "nameAr": "النبإ",
+    "nameTranslit": "An-Naba",
+    "nameFr": "La nouvelle",
+    "verses": 40,
+    "revelation": "mecquoise",
+    "revelationOrder": 80,
+    "bismillahPre": true,
+    "pages": [
+      582,
+      583
+    ]
+  },
+  {
+    "number": 79,
+    "nameAr": "النازعات",
+    "nameTranslit": "An-Nazi'at",
+    "nameFr": "Ceux qui arrachent",
+    "verses": 46,
+    "revelation": "mecquoise",
+    "revelationOrder": 81,
+    "bismillahPre": true,
+    "pages": [
+      583,
+      584
+    ]
+  },
+  {
+    "number": 80,
+    "nameAr": "عبس",
+    "nameTranslit": "'Abasa",
+    "nameFr": "Il s'est renfrogné",
+    "verses": 42,
+    "revelation": "mecquoise",
+    "revelationOrder": 24,
+    "bismillahPre": true,
+    "pages": [
+      585,
+      585
+    ]
+  },
+  {
+    "number": 81,
+    "nameAr": "التكوير",
+    "nameTranslit": "At-Takwir",
+    "nameFr": "L'obscurcissement",
+    "verses": 29,
+    "revelation": "mecquoise",
+    "revelationOrder": 7,
+    "bismillahPre": true,
+    "pages": [
+      586,
+      586
+    ]
+  },
+  {
+    "number": 82,
+    "nameAr": "الإنفطار",
+    "nameTranslit": "Al-Infitar",
+    "nameFr": "La rupture",
+    "verses": 19,
+    "revelation": "mecquoise",
+    "revelationOrder": 82,
+    "bismillahPre": true,
+    "pages": [
+      587,
+      587
+    ]
+  },
+  {
+    "number": 83,
+    "nameAr": "المطففين",
+    "nameTranslit": "Al-Mutaffifin",
+    "nameFr": "Les fraudeurs",
+    "verses": 36,
+    "revelation": "mecquoise",
+    "revelationOrder": 86,
+    "bismillahPre": true,
+    "pages": [
+      587,
+      589
+    ]
+  },
+  {
+    "number": 84,
+    "nameAr": "الإنشقاق",
+    "nameTranslit": "Al-Inshiqaq",
+    "nameFr": "La déchirure",
+    "verses": 25,
+    "revelation": "mecquoise",
+    "revelationOrder": 83,
+    "bismillahPre": true,
+    "pages": [
+      589,
+      589
+    ]
+  },
+  {
+    "number": 85,
+    "nameAr": "البروج",
+    "nameTranslit": "Al-Buruj",
+    "nameFr": "Les constellations",
+    "verses": 22,
+    "revelation": "mecquoise",
+    "revelationOrder": 27,
+    "bismillahPre": true,
+    "pages": [
+      590,
+      590
+    ]
+  },
+  {
+    "number": 86,
+    "nameAr": "الطارق",
+    "nameTranslit": "At-Tariq",
+    "nameFr": "L'astre nocturne",
+    "verses": 17,
+    "revelation": "mecquoise",
+    "revelationOrder": 36,
+    "bismillahPre": true,
+    "pages": [
+      591,
+      591
+    ]
+  },
+  {
+    "number": 87,
+    "nameAr": "الأعلى",
+    "nameTranslit": "Al-A'la",
+    "nameFr": "Le Très-Haut",
+    "verses": 19,
+    "revelation": "mecquoise",
+    "revelationOrder": 8,
+    "bismillahPre": true,
+    "pages": [
+      591,
+      592
+    ]
+  },
+  {
+    "number": 88,
+    "nameAr": "الغاشية",
+    "nameTranslit": "Al-Ghashiyah",
+    "nameFr": "L'enveloppante",
+    "verses": 26,
+    "revelation": "mecquoise",
+    "revelationOrder": 68,
+    "bismillahPre": true,
+    "pages": [
+      592,
+      592
+    ]
+  },
+  {
+    "number": 89,
+    "nameAr": "الفجر",
+    "nameTranslit": "Al-Fajr",
+    "nameFr": "L'aube",
+    "verses": 30,
+    "revelation": "mecquoise",
+    "revelationOrder": 10,
+    "bismillahPre": true,
+    "pages": [
+      593,
+      594
+    ]
+  },
+  {
+    "number": 90,
+    "nameAr": "البلد",
+    "nameTranslit": "Al-Balad",
+    "nameFr": "La cité",
+    "verses": 20,
+    "revelation": "mecquoise",
+    "revelationOrder": 35,
+    "bismillahPre": true,
+    "pages": [
+      594,
+      594
+    ]
+  },
+  {
+    "number": 91,
+    "nameAr": "الشمس",
+    "nameTranslit": "Ash-Shams",
+    "nameFr": "Le soleil",
+    "verses": 15,
+    "revelation": "mecquoise",
+    "revelationOrder": 26,
+    "bismillahPre": true,
+    "pages": [
+      595,
+      595
+    ]
+  },
+  {
+    "number": 92,
+    "nameAr": "الليل",
+    "nameTranslit": "Al-Layl",
+    "nameFr": "La nuit",
+    "verses": 21,
+    "revelation": "mecquoise",
+    "revelationOrder": 9,
+    "bismillahPre": true,
+    "pages": [
+      595,
+      596
+    ]
+  },
+  {
+    "number": 93,
+    "nameAr": "الضحى",
+    "nameTranslit": "Ad-Duhaa",
+    "nameFr": "Le jour montant",
+    "verses": 11,
+    "revelation": "mecquoise",
+    "revelationOrder": 11,
+    "bismillahPre": true,
+    "pages": [
+      596,
+      596
+    ]
+  },
+  {
+    "number": 94,
+    "nameAr": "الشرح",
+    "nameTranslit": "Ash-Sharh",
+    "nameFr": "L'ouverture",
+    "verses": 8,
+    "revelation": "mecquoise",
+    "revelationOrder": 12,
+    "bismillahPre": true,
+    "pages": [
+      596,
+      596
+    ]
+  },
+  {
+    "number": 95,
+    "nameAr": "التين",
+    "nameTranslit": "At-Tin",
+    "nameFr": "Les figues",
+    "verses": 8,
+    "revelation": "mecquoise",
+    "revelationOrder": 28,
+    "bismillahPre": true,
+    "pages": [
+      597,
+      597
+    ]
+  },
+  {
+    "number": 96,
+    "nameAr": "العلق",
+    "nameTranslit": "Al-'Alaq",
+    "nameFr": "L'adhérence",
+    "verses": 19,
+    "revelation": "mecquoise",
+    "revelationOrder": 1,
+    "bismillahPre": true,
+    "pages": [
+      597,
+      597
+    ]
+  },
+  {
+    "number": 97,
+    "nameAr": "القدر",
+    "nameTranslit": "Al-Qadr",
+    "nameFr": "La destinée",
+    "verses": 5,
+    "revelation": "mecquoise",
+    "revelationOrder": 25,
+    "bismillahPre": true,
+    "pages": [
+      598,
+      598
+    ]
+  },
+  {
+    "number": 98,
+    "nameAr": "البينة",
+    "nameTranslit": "Al-Bayyinah",
+    "nameFr": "La preuve",
+    "verses": 8,
+    "revelation": "médinoise",
+    "revelationOrder": 100,
+    "bismillahPre": true,
+    "pages": [
+      598,
+      599
+    ]
+  },
+  {
+    "number": 99,
+    "nameAr": "الزلزلة",
+    "nameTranslit": "Az-Zalzalah",
+    "nameFr": "Le séisme",
+    "verses": 8,
+    "revelation": "médinoise",
+    "revelationOrder": 93,
+    "bismillahPre": true,
+    "pages": [
+      599,
+      599
+    ]
+  },
+  {
+    "number": 100,
+    "nameAr": "العاديات",
+    "nameTranslit": "Al-'Adiyat",
+    "nameFr": "Les coursiers",
+    "verses": 11,
+    "revelation": "mecquoise",
+    "revelationOrder": 14,
+    "bismillahPre": true,
+    "pages": [
+      599,
+      600
+    ]
+  },
+  {
+    "number": 101,
+    "nameAr": "القارعة",
+    "nameTranslit": "Al-Qari'ah",
+    "nameFr": "Le fracas",
+    "verses": 11,
+    "revelation": "mecquoise",
+    "revelationOrder": 30,
+    "bismillahPre": true,
+    "pages": [
+      600,
+      600
+    ]
+  },
+  {
+    "number": 102,
+    "nameAr": "التكاثر",
+    "nameTranslit": "At-Takathur",
+    "nameFr": "La course aux richesses",
+    "verses": 8,
+    "revelation": "mecquoise",
+    "revelationOrder": 16,
+    "bismillahPre": true,
+    "pages": [
+      600,
+      600
+    ]
+  },
+  {
+    "number": 103,
+    "nameAr": "العصر",
+    "nameTranslit": "Al-'Asr",
+    "nameFr": "Le temps",
+    "verses": 3,
+    "revelation": "mecquoise",
+    "revelationOrder": 13,
+    "bismillahPre": true,
+    "pages": [
+      601,
+      601
+    ]
+  },
+  {
+    "number": 104,
+    "nameAr": "الهمزة",
+    "nameTranslit": "Al-Humazah",
+    "nameFr": "Les calomniateurs",
+    "verses": 9,
+    "revelation": "mecquoise",
+    "revelationOrder": 32,
+    "bismillahPre": true,
+    "pages": [
+      601,
+      601
+    ]
+  },
+  {
+    "number": 105,
+    "nameAr": "الفيل",
+    "nameTranslit": "Al-Fil",
+    "nameFr": "L'éléphant",
+    "verses": 5,
+    "revelation": "mecquoise",
+    "revelationOrder": 19,
+    "bismillahPre": true,
+    "pages": [
+      601,
+      601
+    ]
+  },
+  {
+    "number": 106,
+    "nameAr": "قريش",
+    "nameTranslit": "Quraysh",
+    "nameFr": "Les Quraysh",
+    "verses": 4,
+    "revelation": "mecquoise",
+    "revelationOrder": 29,
+    "bismillahPre": true,
+    "pages": [
+      602,
+      602
+    ]
+  },
+  {
+    "number": 107,
+    "nameAr": "الماعون",
+    "nameTranslit": "Al-Ma'un",
+    "nameFr": "L'entraide",
+    "verses": 7,
+    "revelation": "mecquoise",
+    "revelationOrder": 17,
+    "bismillahPre": true,
+    "pages": [
+      602,
+      602
+    ]
+  },
+  {
+    "number": 108,
+    "nameAr": "الكوثر",
+    "nameTranslit": "Al-Kawthar",
+    "nameFr": "L'abondance",
+    "verses": 3,
+    "revelation": "mecquoise",
+    "revelationOrder": 15,
+    "bismillahPre": true,
+    "pages": [
+      602,
+      602
+    ]
+  },
+  {
+    "number": 109,
+    "nameAr": "الكافرون",
+    "nameTranslit": "Al-Kafirun",
+    "nameFr": "Les mécréants",
+    "verses": 6,
+    "revelation": "mecquoise",
+    "revelationOrder": 18,
+    "bismillahPre": true,
+    "pages": [
+      603,
+      603
+    ]
+  },
+  {
+    "number": 110,
+    "nameAr": "النصر",
+    "nameTranslit": "An-Nasr",
+    "nameFr": "Le secours",
+    "verses": 3,
+    "revelation": "médinoise",
+    "revelationOrder": 114,
+    "bismillahPre": true,
+    "pages": [
+      603,
+      603
+    ]
+  },
+  {
+    "number": 111,
+    "nameAr": "المسد",
+    "nameTranslit": "Al-Masad",
+    "nameFr": "Les fibres",
+    "verses": 5,
+    "revelation": "mecquoise",
+    "revelationOrder": 6,
+    "bismillahPre": true,
+    "pages": [
+      603,
+      603
+    ]
+  },
+  {
+    "number": 112,
+    "nameAr": "الإخلاص",
+    "nameTranslit": "Al-Ikhlas",
+    "nameFr": "La sincérité",
+    "verses": 4,
+    "revelation": "mecquoise",
+    "revelationOrder": 22,
+    "bismillahPre": true,
+    "pages": [
+      604,
+      604
+    ]
+  },
+  {
+    "number": 113,
+    "nameAr": "الفلق",
+    "nameTranslit": "Al-Falaq",
+    "nameFr": "L'aube naissante",
+    "verses": 5,
+    "revelation": "mecquoise",
+    "revelationOrder": 20,
+    "bismillahPre": true,
+    "pages": [
+      604,
+      604
+    ]
+  },
+  {
+    "number": 114,
+    "nameAr": "الناس",
+    "nameTranslit": "An-Nas",
+    "nameFr": "Les humains",
+    "verses": 6,
+    "revelation": "mecquoise",
+    "revelationOrder": 21,
+    "bismillahPre": true,
+    "pages": [
+      604,
+      604
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+# Dépendances
+node_modules/
+
+# Sorties de compilation
+dist/
+portable/
+*.tsbuildinfo
+
+# Cache du pipeline de données (le fichier de morphologie retéléchargeable)
+.cache/
+
+# Environnements locaux
+.env
+.env.local
+*.local
+
+# Systèmes d'exploitation
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp

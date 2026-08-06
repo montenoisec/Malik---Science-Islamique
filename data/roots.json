@@ -1,0 +1,9908 @@
+[
+  {
+    "root": "أله",
+    "rank": 1,
+    "count": 2851,
+    "coverage": 5.67
+  },
+  {
+    "root": "قول",
+    "rank": 2,
+    "count": 1722,
+    "coverage": 9.1
+  },
+  {
+    "root": "كون",
+    "rank": 3,
+    "count": 1390,
+    "coverage": 11.86
+  },
+  {
+    "root": "ربب",
+    "rank": 4,
+    "count": 980,
+    "coverage": 13.81
+  },
+  {
+    "root": "أمن",
+    "rank": 5,
+    "count": 879,
+    "coverage": 15.56
+  },
+  {
+    "root": "علم",
+    "rank": 6,
+    "count": 854,
+    "coverage": 17.26
+  },
+  {
+    "root": "قوم",
+    "rank": 7,
+    "count": 660,
+    "coverage": 18.57
+  },
+  {
+    "root": "أيي",
+    "rank": 8,
+    "count": 597,
+    "coverage": 19.76
+  },
+  {
+    "root": "أتي",
+    "rank": 9,
+    "count": 549,
+    "coverage": 20.85
+  },
+  {
+    "root": "كفر",
+    "rank": 10,
+    "count": 525,
+    "coverage": 21.9
+  },
+  {
+    "root": "بين",
+    "rank": 11,
+    "count": 523,
+    "coverage": 22.94
+  },
+  {
+    "root": "شيأ",
+    "rank": 12,
+    "count": 519,
+    "coverage": 23.97
+  },
+  {
+    "root": "رسل",
+    "rank": 13,
+    "count": 513,
+    "coverage": 24.99
+  },
+  {
+    "root": "يوم",
+    "rank": 14,
+    "count": 475,
+    "coverage": 25.93
+  },
+  {
+    "root": "أرض",
+    "rank": 15,
+    "count": 461,
+    "coverage": 26.85
+  },
+  {
+    "root": "سمو",
+    "rank": 16,
+    "count": 381,
+    "coverage": 27.61
+  },
+  {
+    "root": "كلل",
+    "rank": 17,
+    "count": 377,
+    "coverage": 28.36
+  },
+  {
+    "root": "عذب",
+    "rank": 18,
+    "count": 373,
+    "coverage": 29.1
+  },
+  {
+    "root": "عمل",
+    "rank": 19,
+    "count": 360,
+    "coverage": 29.82
+  },
+  {
+    "root": "جعل",
+    "rank": 20,
+    "count": 346,
+    "coverage": 30.51
+  },
+  {
+    "root": "رحم",
+    "rank": 21,
+    "count": 339,
+    "coverage": 31.18
+  },
+  {
+    "root": "أنس",
+    "rank": 22,
+    "count": 338,
+    "coverage": 31.85
+  },
+  {
+    "root": "رأي",
+    "rank": 23,
+    "count": 328,
+    "coverage": 32.51
+  },
+  {
+    "root": "كتب",
+    "rank": 24,
+    "count": 319,
+    "coverage": 33.14
+  },
+  {
+    "root": "هدي",
+    "rank": 25,
+    "count": 316,
+    "coverage": 33.77
+  },
+  {
+    "root": "ظلم",
+    "rank": 26,
+    "count": 315,
+    "coverage": 34.4
+  },
+  {
+    "root": "نفس",
+    "rank": 27,
+    "count": 298,
+    "coverage": 34.99
+  },
+  {
+    "root": "قبل",
+    "rank": 28,
+    "count": 294,
+    "coverage": 35.57
+  },
+  {
+    "root": "نزل",
+    "rank": 29,
+    "count": 293,
+    "coverage": 36.16
+  },
+  {
+    "root": "ذكر",
+    "rank": 30,
+    "count": 292,
+    "coverage": 36.74
+  },
+  {
+    "root": "حقق",
+    "rank": 31,
+    "count": 287,
+    "coverage": 37.31
+  },
+  {
+    "root": "كذب",
+    "rank": 32,
+    "count": 282,
+    "coverage": 37.87
+  },
+  {
+    "root": "جيأ",
+    "rank": 33,
+    "count": 278,
+    "coverage": 38.42
+  },
+  {
+    "root": "عبد",
+    "rank": 34,
+    "count": 275,
+    "coverage": 38.97
+  },
+  {
+    "root": "أخذ",
+    "rank": 35,
+    "count": 273,
+    "coverage": 39.51
+  },
+  {
+    "root": "خلق",
+    "rank": 36,
+    "count": 261,
+    "coverage": 40.03
+  },
+  {
+    "root": "وقي",
+    "rank": 37,
+    "count": 258,
+    "coverage": 40.54
+  },
+  {
+    "root": "أخر",
+    "rank": 38,
+    "count": 250,
+    "coverage": 41.04
+  },
+  {
+    "root": "أمر",
+    "rank": 39,
+    "count": 248,
+    "coverage": 41.54
+  },
+  {
+    "root": "بعد",
+    "rank": 40,
+    "count": 235,
+    "coverage": 42
+  },
+  {
+    "root": "غفر",
+    "rank": 41,
+    "count": 234,
+    "coverage": 42.47
+  },
+  {
+    "root": "ولي",
+    "rank": 42,
+    "count": 232,
+    "coverage": 42.93
+  },
+  {
+    "root": "دعو",
+    "rank": 43,
+    "count": 212,
+    "coverage": 43.35
+  },
+  {
+    "root": "حكم",
+    "rank": 44,
+    "count": 210,
+    "coverage": 43.77
+  },
+  {
+    "root": "ملك",
+    "rank": 45,
+    "count": 206,
+    "coverage": 44.18
+  },
+  {
+    "root": "جنن",
+    "rank": 46,
+    "count": 201,
+    "coverage": 44.58
+  },
+  {
+    "root": "عند",
+    "rank": 47,
+    "count": 201,
+    "coverage": 44.98
+  },
+  {
+    "root": "خير",
+    "rank": 48,
+    "count": 196,
+    "coverage": 45.37
+  },
+  {
+    "root": "حسن",
+    "rank": 49,
+    "count": 194,
+    "coverage": 45.75
+  },
+  {
+    "root": "نور",
+    "rank": 50,
+    "count": 194,
+    "coverage": 46.14
+  },
+  {
+    "root": "ضلل",
+    "rank": 51,
+    "count": 191,
+    "coverage": 46.52
+  },
+  {
+    "root": "حيي",
+    "rank": 52,
+    "count": 189,
+    "coverage": 46.9
+  },
+  {
+    "root": "سمع",
+    "rank": 53,
+    "count": 185,
+    "coverage": 47.26
+  },
+  {
+    "root": "بني",
+    "rank": 54,
+    "count": 184,
+    "coverage": 47.63
+  },
+  {
+    "root": "خرج",
+    "rank": 55,
+    "count": 182,
+    "coverage": 47.99
+  },
+  {
+    "root": "صلح",
+    "rank": 56,
+    "count": 180,
+    "coverage": 48.35
+  },
+  {
+    "root": "سبل",
+    "rank": 57,
+    "count": 176,
+    "coverage": 48.7
+  },
+  {
+    "root": "تبع",
+    "rank": 58,
+    "count": 172,
+    "coverage": 49.04
+  },
+  {
+    "root": "قتل",
+    "rank": 59,
+    "count": 170,
+    "coverage": 49.38
+  },
+  {
+    "root": "مثل",
+    "rank": 60,
+    "count": 169,
+    "coverage": 49.72
+  },
+  {
+    "root": "شرك",
+    "rank": 61,
+    "count": 168,
+    "coverage": 50.05
+  },
+  {
+    "root": "قلب",
+    "rank": 62,
+    "count": 168,
+    "coverage": 50.39
+  },
+  {
+    "root": "سوأ",
+    "rank": 63,
+    "count": 167,
+    "coverage": 50.72
+  },
+  {
+    "root": "كثر",
+    "rank": 64,
+    "count": 167,
+    "coverage": 51.05
+  },
+  {
+    "root": "موت",
+    "rank": 65,
+    "count": 165,
+    "coverage": 51.38
+  },
+  {
+    "root": "كبر",
+    "rank": 66,
+    "count": 161,
+    "coverage": 51.7
+  },
+  {
+    "root": "شهد",
+    "rank": 67,
+    "count": 160,
+    "coverage": 52.02
+  },
+  {
+    "root": "نبأ",
+    "rank": 68,
+    "count": 160,
+    "coverage": 52.34
+  },
+  {
+    "root": "بعض",
+    "rank": 69,
+    "count": 158,
+    "coverage": 52.65
+  },
+  {
+    "root": "نصر",
+    "rank": 70,
+    "count": 158,
+    "coverage": 52.96
+  },
+  {
+    "root": "صدق",
+    "rank": 71,
+    "count": 155,
+    "coverage": 53.27
+  },
+  {
+    "root": "غير",
+    "rank": 72,
+    "count": 154,
+    "coverage": 53.58
+  },
+  {
+    "root": "وعد",
+    "rank": 73,
+    "count": 151,
+    "coverage": 53.88
+  },
+  {
+    "root": "بصر",
+    "rank": 74,
+    "count": 148,
+    "coverage": 54.17
+  },
+  {
+    "root": "رود",
+    "rank": 75,
+    "count": 148,
+    "coverage": 54.47
+  },
+  {
+    "root": "لقي",
+    "rank": 76,
+    "count": 146,
+    "coverage": 54.76
+  },
+  {
+    "root": "دون",
+    "rank": 77,
+    "count": 144,
+    "coverage": 55.04
+  },
+  {
+    "root": "سلم",
+    "rank": 78,
+    "count": 140,
+    "coverage": 55.32
+  },
+  {
+    "root": "نعم",
+    "rank": 79,
+    "count": 140,
+    "coverage": 55.6
+  },
+  {
+    "root": "دنو",
+    "rank": 80,
+    "count": 133,
+    "coverage": 55.87
+  },
+  {
+    "root": "قدر",
+    "rank": 81,
+    "count": 132,
+    "coverage": 56.13
+  },
+  {
+    "root": "نذر",
+    "rank": 82,
+    "count": 130,
+    "coverage": 56.39
+  },
+  {
+    "root": "جمع",
+    "rank": 83,
+    "count": 129,
+    "coverage": 56.64
+  },
+  {
+    "root": "سأل",
+    "rank": 84,
+    "count": 129,
+    "coverage": 56.9
+  },
+  {
+    "root": "طوع",
+    "rank": 85,
+    "count": 129,
+    "coverage": 57.16
+  },
+  {
+    "root": "نظر",
+    "rank": 86,
+    "count": 129,
+    "coverage": 57.41
+  },
+  {
+    "root": "عظم",
+    "rank": 87,
+    "count": 128,
+    "coverage": 57.67
+  },
+  {
+    "root": "أهل",
+    "rank": 88,
+    "count": 127,
+    "coverage": 57.92
+  },
+  {
+    "root": "خلف",
+    "rank": 89,
+    "count": 127,
+    "coverage": 58.17
+  },
+  {
+    "root": "دخل",
+    "rank": 90,
+    "count": 126,
+    "coverage": 58.42
+  },
+  {
+    "root": "أول",
+    "rank": 91,
+    "count": 125,
+    "coverage": 58.67
+  },
+  {
+    "root": "خوف",
+    "rank": 92,
+    "count": 124,
+    "coverage": 58.92
+  },
+  {
+    "root": "بشر",
+    "rank": 93,
+    "count": 123,
+    "coverage": 59.16
+  },
+  {
+    "root": "رزق",
+    "rank": 94,
+    "count": 123,
+    "coverage": 59.41
+  },
+  {
+    "root": "عزز",
+    "rank": 95,
+    "count": 120,
+    "coverage": 59.65
+  },
+  {
+    "root": "يدي",
+    "rank": 96,
+    "count": 120,
+    "coverage": 59.89
+  },
+  {
+    "root": "أمم",
+    "rank": 97,
+    "count": 118,
+    "coverage": 60.12
+  },
+  {
+    "root": "جزي",
+    "rank": 98,
+    "count": 118,
+    "coverage": 60.36
+  },
+  {
+    "root": "أبو",
+    "rank": 99,
+    "count": 117,
+    "coverage": 60.59
+  },
+  {
+    "root": "نهر",
+    "rank": 100,
+    "count": 113,
+    "coverage": 60.81
+  },
+  {
+    "root": "نفق",
+    "rank": 101,
+    "count": 111,
+    "coverage": 61.03
+  },
+  {
+    "root": "أكل",
+    "rank": 102,
+    "count": 109,
+    "coverage": 61.25
+  },
+  {
+    "root": "حسب",
+    "rank": 103,
+    "count": 109,
+    "coverage": 61.47
+  },
+  {
+    "root": "أجر",
+    "rank": 104,
+    "count": 108,
+    "coverage": 61.68
+  },
+  {
+    "root": "فعل",
+    "rank": 105,
+    "count": 108,
+    "coverage": 61.9
+  },
+  {
+    "root": "وجد",
+    "rank": 106,
+    "count": 107,
+    "coverage": 62.11
+  },
+  {
+    "root": "عدو",
+    "rank": 107,
+    "count": 106,
+    "coverage": 62.32
+  },
+  {
+    "root": "رجع",
+    "rank": 108,
+    "count": 104,
+    "coverage": 62.53
+  },
+  {
+    "root": "فضل",
+    "rank": 109,
+    "count": 104,
+    "coverage": 62.74
+  },
+  {
+    "root": "صبر",
+    "rank": 110,
+    "count": 103,
+    "coverage": 62.94
+  },
+  {
+    "root": "أذن",
+    "rank": 111,
+    "count": 102,
+    "coverage": 63.14
+  },
+  {
+    "root": "شدد",
+    "rank": 112,
+    "count": 102,
+    "coverage": 63.35
+  },
+  {
+    "root": "ولد",
+    "rank": 113,
+    "count": 102,
+    "coverage": 63.55
+  },
+  {
+    "root": "دين",
+    "rank": 114,
+    "count": 101,
+    "coverage": 63.75
+  },
+  {
+    "root": "صلو",
+    "rank": 115,
+    "count": 99,
+    "coverage": 63.95
+  },
+  {
+    "root": "صحب",
+    "rank": 116,
+    "count": 97,
+    "coverage": 64.14
+  },
+  {
+    "root": "أخو",
+    "rank": 117,
+    "count": 96,
+    "coverage": 64.33
+  },
+  {
+    "root": "بغي",
+    "rank": 118,
+    "count": 96,
+    "coverage": 64.52
+  },
+  {
+    "root": "قرب",
+    "rank": 119,
+    "count": 96,
+    "coverage": 64.71
+  },
+  {
+    "root": "حبب",
+    "rank": 120,
+    "count": 95,
+    "coverage": 64.9
+  },
+  {
+    "root": "سبح",
+    "rank": 121,
+    "count": 92,
+    "coverage": 65.09
+  },
+  {
+    "root": "سجد",
+    "rank": 122,
+    "count": 92,
+    "coverage": 65.27
+  },
+  {
+    "root": "ليل",
+    "rank": 123,
+    "count": 92,
+    "coverage": 65.45
+  },
+  {
+    "root": "ليس",
+    "rank": 124,
+    "count": 89,
+    "coverage": 65.63
+  },
+  {
+    "root": "شطن",
+    "rank": 125,
+    "count": 88,
+    "coverage": 65.8
+  },
+  {
+    "root": "قرأ",
+    "rank": 126,
+    "count": 88,
+    "coverage": 65.98
+  },
+  {
+    "root": "توب",
+    "rank": 127,
+    "count": 87,
+    "coverage": 66.15
+  },
+  {
+    "root": "خلد",
+    "rank": 128,
+    "count": 87,
+    "coverage": 66.32
+  },
+  {
+    "root": "مول",
+    "rank": 129,
+    "count": 86,
+    "coverage": 66.5
+  },
+  {
+    "root": "أحد",
+    "rank": 130,
+    "count": 85,
+    "coverage": 66.66
+  },
+  {
+    "root": "نجو",
+    "rank": 131,
+    "count": 84,
+    "coverage": 66.83
+  },
+  {
+    "root": "حرم",
+    "rank": 132,
+    "count": 83,
+    "coverage": 67
+  },
+  {
+    "root": "سوي",
+    "rank": 133,
+    "count": 83,
+    "coverage": 67.16
+  },
+  {
+    "root": "كيف",
+    "rank": 134,
+    "count": 83,
+    "coverage": 67.33
+  },
+  {
+    "root": "زوج",
+    "rank": 135,
+    "count": 81,
+    "coverage": 67.49
+  },
+  {
+    "root": "عقب",
+    "rank": 136,
+    "count": 80,
+    "coverage": 67.65
+  },
+  {
+    "root": "عرض",
+    "rank": 137,
+    "count": 79,
+    "coverage": 67.8
+  },
+  {
+    "root": "وجه",
+    "rank": 138,
+    "count": 78,
+    "coverage": 67.96
+  },
+  {
+    "root": "وحي",
+    "rank": 139,
+    "count": 78,
+    "coverage": 68.11
+  },
+  {
+    "root": "بلغ",
+    "rank": 140,
+    "count": 77,
+    "coverage": 68.27
+  },
+  {
+    "root": "صوب",
+    "rank": 141,
+    "count": 77,
+    "coverage": 68.42
+  },
+  {
+    "root": "قلل",
+    "rank": 142,
+    "count": 76,
+    "coverage": 68.57
+  },
+  {
+    "root": "ألم",
+    "rank": 143,
+    "count": 75,
+    "coverage": 68.72
+  },
+  {
+    "root": "شكر",
+    "rank": 144,
+    "count": 75,
+    "coverage": 68.87
+  },
+  {
+    "root": "كلم",
+    "rank": 145,
+    "count": 75,
+    "coverage": 69.02
+  },
+  {
+    "root": "ضرر",
+    "rank": 146,
+    "count": 74,
+    "coverage": 69.17
+  },
+  {
+    "root": "بأس",
+    "rank": 147,
+    "count": 73,
+    "coverage": 69.31
+  },
+  {
+    "root": "بيت",
+    "rank": 148,
+    "count": 73,
+    "coverage": 69.46
+  },
+  {
+    "root": "رجل",
+    "rank": 149,
+    "count": 73,
+    "coverage": 69.6
+  },
+  {
+    "root": "رضو",
+    "rank": 150,
+    "count": 73,
+    "coverage": 69.75
+  },
+  {
+    "root": "غني",
+    "rank": 151,
+    "count": 73,
+    "coverage": 69.89
+  },
+  {
+    "root": "فرق",
+    "rank": 152,
+    "count": 72,
+    "coverage": 70.04
+  },
+  {
+    "root": "عرف",
+    "rank": 153,
+    "count": 71,
+    "coverage": 70.18
+  },
+  {
+    "root": "يمن",
+    "rank": 154,
+    "count": 71,
+    "coverage": 70.32
+  },
+  {
+    "root": "علو",
+    "rank": 155,
+    "count": 70,
+    "coverage": 70.46
+  },
+  {
+    "root": "متع",
+    "rank": 156,
+    "count": 70,
+    "coverage": 70.6
+  },
+  {
+    "root": "وكل",
+    "rank": 157,
+    "count": 70,
+    "coverage": 70.74
+  },
+  {
+    "root": "سكن",
+    "rank": 158,
+    "count": 69,
+    "coverage": 70.87
+  },
+  {
+    "root": "ظنن",
+    "rank": 159,
+    "count": 69,
+    "coverage": 71.01
+  },
+  {
+    "root": "حمد",
+    "rank": 160,
+    "count": 68,
+    "coverage": 71.15
+  },
+  {
+    "root": "هلك",
+    "rank": 161,
+    "count": 68,
+    "coverage": 71.28
+  },
+  {
+    "root": "وحد",
+    "rank": 162,
+    "count": 68,
+    "coverage": 71.42
+  },
+  {
+    "root": "بعث",
+    "rank": 163,
+    "count": 67,
+    "coverage": 71.55
+  },
+  {
+    "root": "كسب",
+    "rank": 164,
+    "count": 67,
+    "coverage": 71.68
+  },
+  {
+    "root": "جرم",
+    "rank": 165,
+    "count": 66,
+    "coverage": 71.82
+  },
+  {
+    "root": "وفي",
+    "rank": 166,
+    "count": 66,
+    "coverage": 71.95
+  },
+  {
+    "root": "خسر",
+    "rank": 167,
+    "count": 65,
+    "coverage": 72.08
+  },
+  {
+    "root": "عين",
+    "rank": 168,
+    "count": 65,
+    "coverage": 72.2
+  },
+  {
+    "root": "جري",
+    "rank": 169,
+    "count": 64,
+    "coverage": 72.33
+  },
+  {
+    "root": "حمل",
+    "rank": 170,
+    "count": 64,
+    "coverage": 72.46
+  },
+  {
+    "root": "تلو",
+    "rank": 171,
+    "count": 63,
+    "coverage": 72.58
+  },
+  {
+    "root": "ذوق",
+    "rank": 172,
+    "count": 63,
+    "coverage": 72.71
+  },
+  {
+    "root": "سحر",
+    "rank": 173,
+    "count": 63,
+    "coverage": 72.84
+  },
+  {
+    "root": "عود",
+    "rank": 174,
+    "count": 63,
+    "coverage": 72.96
+  },
+  {
+    "root": "قضي",
+    "rank": 175,
+    "count": 63,
+    "coverage": 73.09
+  },
+  {
+    "root": "موه",
+    "rank": 176,
+    "count": 63,
+    "coverage": 73.21
+  },
+  {
+    "root": "زيد",
+    "rank": 177,
+    "count": 61,
+    "coverage": 73.33
+  },
+  {
+    "root": "مسس",
+    "rank": 178,
+    "count": 61,
+    "coverage": 73.45
+  },
+  {
+    "root": "غيب",
+    "rank": 179,
+    "count": 60,
+    "coverage": 73.57
+  },
+  {
+    "root": "فتن",
+    "rank": 180,
+    "count": 60,
+    "coverage": 73.69
+  },
+  {
+    "root": "فري",
+    "rank": 181,
+    "count": 60,
+    "coverage": 73.81
+  },
+  {
+    "root": "ردد",
+    "rank": 182,
+    "count": 59,
+    "coverage": 73.93
+  },
+  {
+    "root": "زكو",
+    "rank": 183,
+    "count": 59,
+    "coverage": 74.05
+  },
+  {
+    "root": "ظهر",
+    "rank": 184,
+    "count": 59,
+    "coverage": 74.16
+  },
+  {
+    "root": "نسو",
+    "rank": 185,
+    "count": 59,
+    "coverage": 74.28
+  },
+  {
+    "root": "ضرب",
+    "rank": 186,
+    "count": 58,
+    "coverage": 74.4
+  },
+  {
+    "root": "روح",
+    "rank": 187,
+    "count": 57,
+    "coverage": 74.51
+  },
+  {
+    "root": "عدد",
+    "rank": 188,
+    "count": 57,
+    "coverage": 74.62
+  },
+  {
+    "root": "قري",
+    "rank": 189,
+    "count": 57,
+    "coverage": 74.74
+  },
+  {
+    "root": "أجل",
+    "rank": 190,
+    "count": 56,
+    "coverage": 74.85
+  },
+  {
+    "root": "ذهب",
+    "rank": 191,
+    "count": 56,
+    "coverage": 74.96
+  },
+  {
+    "root": "نهي",
+    "rank": 192,
+    "count": 56,
+    "coverage": 75.07
+  },
+  {
+    "root": "دور",
+    "rank": 193,
+    "count": 55,
+    "coverage": 75.18
+  },
+  {
+    "root": "فسق",
+    "rank": 194,
+    "count": 54,
+    "coverage": 75.29
+  },
+  {
+    "root": "ندي",
+    "rank": 195,
+    "count": 53,
+    "coverage": 75.39
+  },
+  {
+    "root": "خبر",
+    "rank": 196,
+    "count": 52,
+    "coverage": 75.5
+  },
+  {
+    "root": "ضعف",
+    "rank": 197,
+    "count": 52,
+    "coverage": 75.6
+  },
+  {
+    "root": "تحت",
+    "rank": 198,
+    "count": 51,
+    "coverage": 75.7
+  },
+  {
+    "root": "حلل",
+    "rank": 199,
+    "count": 51,
+    "coverage": 75.8
+  },
+  {
+    "root": "طيب",
+    "rank": 200,
+    "count": 50,
+    "coverage": 75.9
+  },
+  {
+    "root": "فسد",
+    "rank": 201,
+    "count": 50,
+    "coverage": 76
+  },
+  {
+    "root": "نفع",
+    "rank": 202,
+    "count": 50,
+    "coverage": 76.1
+  },
+  {
+    "root": "سوع",
+    "rank": 203,
+    "count": 49,
+    "coverage": 76.2
+  },
+  {
+    "root": "عقل",
+    "rank": 204,
+    "count": 49,
+    "coverage": 76.3
+  },
+  {
+    "root": "أثم",
+    "rank": 205,
+    "count": 48,
+    "coverage": 76.39
+  },
+  {
+    "root": "خشي",
+    "rank": 206,
+    "count": 48,
+    "coverage": 76.49
+  },
+  {
+    "root": "طعم",
+    "rank": 207,
+    "count": 48,
+    "coverage": 76.58
+  },
+  {
+    "root": "قدم",
+    "rank": 208,
+    "count": 48,
+    "coverage": 76.68
+  },
+  {
+    "root": "عجل",
+    "rank": 209,
+    "count": 47,
+    "coverage": 76.77
+  },
+  {
+    "root": "كرم",
+    "rank": 210,
+    "count": 47,
+    "coverage": 76.87
+  },
+  {
+    "root": "زين",
+    "rank": 211,
+    "count": 46,
+    "coverage": 76.96
+  },
+  {
+    "root": "صدر",
+    "rank": 212,
+    "count": 46,
+    "coverage": 77.05
+  },
+  {
+    "root": "عهد",
+    "rank": 213,
+    "count": 46,
+    "coverage": 77.14
+  },
+  {
+    "root": "صبح",
+    "rank": 214,
+    "count": 45,
+    "coverage": 77.23
+  },
+  {
+    "root": "صرط",
+    "rank": 215,
+    "count": 45,
+    "coverage": 77.32
+  },
+  {
+    "root": "نسي",
+    "rank": 216,
+    "count": 45,
+    "coverage": 77.41
+  },
+  {
+    "root": "وذر",
+    "rank": 217,
+    "count": 45,
+    "coverage": 77.5
+  },
+  {
+    "root": "بدل",
+    "rank": 218,
+    "count": 44,
+    "coverage": 77.59
+  },
+  {
+    "root": "حفظ",
+    "rank": 219,
+    "count": 44,
+    "coverage": 77.67
+  },
+  {
+    "root": "دبر",
+    "rank": 220,
+    "count": 44,
+    "coverage": 77.76
+  },
+  {
+    "root": "سرر",
+    "rank": 221,
+    "count": 44,
+    "coverage": 77.85
+  },
+  {
+    "root": "يسر",
+    "rank": 222,
+    "count": 44,
+    "coverage": 77.94
+  },
+  {
+    "root": "ترك",
+    "rank": 223,
+    "count": 43,
+    "coverage": 78.02
+  },
+  {
+    "root": "جوب",
+    "rank": 224,
+    "count": 43,
+    "coverage": 78.11
+  },
+  {
+    "root": "حشر",
+    "rank": 225,
+    "count": 43,
+    "coverage": 78.19
+  },
+  {
+    "root": "فصل",
+    "rank": 226,
+    "count": 43,
+    "coverage": 78.28
+  },
+  {
+    "root": "فوق",
+    "rank": 227,
+    "count": 43,
+    "coverage": 78.36
+  },
+  {
+    "root": "مكر",
+    "rank": 228,
+    "count": 43,
+    "coverage": 78.45
+  },
+  {
+    "root": "بحر",
+    "rank": 229,
+    "count": 42,
+    "coverage": 78.53
+  },
+  {
+    "root": "حزن",
+    "rank": 230,
+    "count": 42,
+    "coverage": 78.62
+  },
+  {
+    "root": "سخر",
+    "rank": 231,
+    "count": 42,
+    "coverage": 78.7
+  },
+  {
+    "root": "صدد",
+    "rank": 232,
+    "count": 42,
+    "coverage": 78.78
+  },
+  {
+    "root": "قوي",
+    "rank": 233,
+    "count": 42,
+    "coverage": 78.87
+  },
+  {
+    "root": "جبل",
+    "rank": 234,
+    "count": 41,
+    "coverage": 78.95
+  },
+  {
+    "root": "جهد",
+    "rank": 235,
+    "count": 41,
+    "coverage": 79.03
+  },
+  {
+    "root": "طوف",
+    "rank": 236,
+    "count": 41,
+    "coverage": 79.11
+  },
+  {
+    "root": "كره",
+    "rank": 237,
+    "count": 41,
+    "coverage": 79.19
+  },
+  {
+    "root": "لعن",
+    "rank": 238,
+    "count": 41,
+    "coverage": 79.28
+  },
+  {
+    "root": "شعر",
+    "rank": 239,
+    "count": 40,
+    "coverage": 79.35
+  },
+  {
+    "root": "فلح",
+    "rank": 240,
+    "count": 40,
+    "coverage": 79.43
+  },
+  {
+    "root": "ملأ",
+    "rank": 241,
+    "count": 40,
+    "coverage": 79.51
+  },
+  {
+    "root": "ذنب",
+    "rank": 242,
+    "count": 39,
+    "coverage": 79.59
+  },
+  {
+    "root": "سلط",
+    "rank": 243,
+    "count": 39,
+    "coverage": 79.67
+  },
+  {
+    "root": "شرب",
+    "rank": 244,
+    "count": 39,
+    "coverage": 79.75
+  },
+  {
+    "root": "طغي",
+    "rank": 245,
+    "count": 39,
+    "coverage": 79.82
+  },
+  {
+    "root": "بلو",
+    "rank": 246,
+    "count": 38,
+    "coverage": 79.9
+  },
+  {
+    "root": "ذرر",
+    "rank": 247,
+    "count": 38,
+    "coverage": 79.98
+  },
+  {
+    "root": "فتح",
+    "rank": 248,
+    "count": 38,
+    "coverage": 80.05
+  },
+  {
+    "root": "قرر",
+    "rank": 249,
+    "count": 38,
+    "coverage": 80.13
+  },
+  {
+    "root": "مرأ",
+    "rank": 250,
+    "count": 38,
+    "coverage": 80.2
+  },
+  {
+    "root": "هوي",
+    "rank": 251,
+    "count": 38,
+    "coverage": 80.28
+  },
+  {
+    "root": "ألو",
+    "rank": 252,
+    "count": 37,
+    "coverage": 80.35
+  },
+  {
+    "root": "سبق",
+    "rank": 253,
+    "count": 37,
+    "coverage": 80.42
+  },
+  {
+    "root": "نكر",
+    "rank": 254,
+    "count": 37,
+    "coverage": 80.5
+  },
+  {
+    "root": "أوي",
+    "rank": 255,
+    "count": 36,
+    "coverage": 80.57
+  },
+  {
+    "root": "بطل",
+    "rank": 256,
+    "count": 36,
+    "coverage": 80.64
+  },
+  {
+    "root": "حدث",
+    "rank": 257,
+    "count": 36,
+    "coverage": 80.71
+  },
+  {
+    "root": "ريب",
+    "rank": 258,
+    "count": 36,
+    "coverage": 80.78
+  },
+  {
+    "root": "قرن",
+    "rank": 259,
+    "count": 36,
+    "coverage": 80.86
+  },
+  {
+    "root": "قطع",
+    "rank": 260,
+    "count": 36,
+    "coverage": 80.93
+  },
+  {
+    "root": "حين",
+    "rank": 261,
+    "count": 35,
+    "coverage": 81
+  },
+  {
+    "root": "عفو",
+    "rank": 262,
+    "count": 35,
+    "coverage": 81.07
+  },
+  {
+    "root": "غفل",
+    "rank": 263,
+    "count": 35,
+    "coverage": 81.14
+  },
+  {
+    "root": "كيد",
+    "rank": 264,
+    "count": 35,
+    "coverage": 81.21
+  },
+  {
+    "root": "مرر",
+    "rank": 265,
+    "count": 35,
+    "coverage": 81.28
+  },
+  {
+    "root": "ورث",
+    "rank": 266,
+    "count": 35,
+    "coverage": 81.35
+  },
+  {
+    "root": "جنح",
+    "rank": 267,
+    "count": 34,
+    "coverage": 81.41
+  },
+  {
+    "root": "خفي",
+    "rank": 268,
+    "count": 34,
+    "coverage": 81.48
+  },
+  {
+    "root": "هزأ",
+    "rank": 269,
+    "count": 34,
+    "coverage": 81.55
+  },
+  {
+    "root": "وثق",
+    "rank": 270,
+    "count": 34,
+    "coverage": 81.62
+  },
+  {
+    "root": "جنب",
+    "rank": 271,
+    "count": 33,
+    "coverage": 81.68
+  },
+  {
+    "root": "حجج",
+    "rank": 272,
+    "count": 33,
+    "coverage": 81.75
+  },
+  {
+    "root": "شمس",
+    "rank": 273,
+    "count": 33,
+    "coverage": 81.81
+  },
+  {
+    "root": "ظلل",
+    "rank": 274,
+    "count": 33,
+    "coverage": 81.88
+  },
+  {
+    "root": "عرش",
+    "rank": 275,
+    "count": 33,
+    "coverage": 81.94
+  },
+  {
+    "root": "عمي",
+    "rank": 276,
+    "count": 33,
+    "coverage": 82.01
+  },
+  {
+    "root": "قسم",
+    "rank": 277,
+    "count": 33,
+    "coverage": 82.08
+  },
+  {
+    "root": "كفي",
+    "rank": 278,
+    "count": 33,
+    "coverage": 82.14
+  },
+  {
+    "root": "برر",
+    "rank": 279,
+    "count": 32,
+    "coverage": 82.21
+  },
+  {
+    "root": "برك",
+    "rank": 280,
+    "count": 32,
+    "coverage": 82.27
+  },
+  {
+    "root": "ثلث",
+    "rank": 281,
+    "count": 32,
+    "coverage": 82.33
+  },
+  {
+    "root": "عصي",
+    "rank": 282,
+    "count": 32,
+    "coverage": 82.4
+  },
+  {
+    "root": "مدد",
+    "rank": 283,
+    "count": 32,
+    "coverage": 82.46
+  },
+  {
+    "root": "نصب",
+    "rank": 284,
+    "count": 32,
+    "coverage": 82.52
+  },
+  {
+    "root": "وري",
+    "rank": 285,
+    "count": 32,
+    "coverage": 82.59
+  },
+  {
+    "root": "وسع",
+    "rank": 286,
+    "count": 32,
+    "coverage": 82.65
+  },
+  {
+    "root": "وصي",
+    "rank": 287,
+    "count": 32,
+    "coverage": 82.71
+  },
+  {
+    "root": "بدو",
+    "rank": 288,
+    "count": 31,
+    "coverage": 82.78
+  },
+  {
+    "root": "برأ",
+    "rank": 289,
+    "count": 31,
+    "coverage": 82.84
+  },
+  {
+    "root": "حيث",
+    "rank": 290,
+    "count": 31,
+    "coverage": 82.9
+  },
+  {
+    "root": "خلص",
+    "rank": 291,
+    "count": 31,
+    "coverage": 82.96
+  },
+  {
+    "root": "شرر",
+    "rank": 292,
+    "count": 31,
+    "coverage": 83.02
+  },
+  {
+    "root": "شفع",
+    "rank": 293,
+    "count": 31,
+    "coverage": 83.08
+  },
+  {
+    "root": "طهر",
+    "rank": 294,
+    "count": 31,
+    "coverage": 83.15
+  },
+  {
+    "root": "غلب",
+    "rank": 295,
+    "count": 31,
+    "coverage": 83.21
+  },
+  {
+    "root": "قعد",
+    "rank": 296,
+    "count": 31,
+    "coverage": 83.27
+  },
+  {
+    "root": "لبث",
+    "rank": 297,
+    "count": 31,
+    "coverage": 83.33
+  },
+  {
+    "root": "هجر",
+    "rank": 298,
+    "count": 31,
+    "coverage": 83.39
+  },
+  {
+    "root": "أفك",
+    "rank": 299,
+    "count": 30,
+    "coverage": 83.45
+  },
+  {
+    "root": "أنث",
+    "rank": 300,
+    "count": 30,
+    "coverage": 83.51
+  },
+  {
+    "root": "سعي",
+    "rank": 301,
+    "count": 30,
+    "coverage": 83.57
+  },
+  {
+    "root": "صرف",
+    "rank": 302,
+    "count": 30,
+    "coverage": 83.63
+  },
+  {
+    "root": "عسي",
+    "rank": 303,
+    "count": 30,
+    "coverage": 83.69
+  },
+  {
+    "root": "قصص",
+    "rank": 304,
+    "count": 30,
+    "coverage": 83.75
+  },
+  {
+    "root": "هود",
+    "rank": 305,
+    "count": 30,
+    "coverage": 83.81
+  },
+  {
+    "root": "ثني",
+    "rank": 306,
+    "count": 29,
+    "coverage": 83.87
+  },
+  {
+    "root": "جدل",
+    "rank": 307,
+    "count": 29,
+    "coverage": 83.93
+  },
+  {
+    "root": "جند",
+    "rank": 308,
+    "count": 29,
+    "coverage": 83.98
+  },
+  {
+    "root": "دري",
+    "rank": 309,
+    "count": 29,
+    "coverage": 84.04
+  },
+  {
+    "root": "رفع",
+    "rank": 310,
+    "count": 29,
+    "coverage": 84.1
+  },
+  {
+    "root": "صير",
+    "rank": 311,
+    "count": 29,
+    "coverage": 84.16
+  },
+  {
+    "root": "طير",
+    "rank": 312,
+    "count": 29,
+    "coverage": 84.21
+  },
+  {
+    "root": "غشو",
+    "rank": 313,
+    "count": 29,
+    "coverage": 84.27
+  },
+  {
+    "root": "فوز",
+    "rank": 314,
+    "count": 29,
+    "coverage": 84.33
+  },
+  {
+    "root": "ودد",
+    "rank": 315,
+    "count": 29,
+    "coverage": 84.39
+  },
+  {
+    "root": "أبد",
+    "rank": 316,
+    "count": 28,
+    "coverage": 84.44
+  },
+  {
+    "root": "ثقل",
+    "rank": 317,
+    "count": 28,
+    "coverage": 84.5
+  },
+  {
+    "root": "ثوب",
+    "rank": 318,
+    "count": 28,
+    "coverage": 84.55
+  },
+  {
+    "root": "حوط",
+    "rank": 319,
+    "count": 28,
+    "coverage": 84.61
+  },
+  {
+    "root": "خلو",
+    "rank": 320,
+    "count": 28,
+    "coverage": 84.67
+  },
+  {
+    "root": "رجو",
+    "rank": 321,
+    "count": 28,
+    "coverage": 84.72
+  },
+  {
+    "root": "سبع",
+    "rank": 322,
+    "count": 28,
+    "coverage": 84.78
+  },
+  {
+    "root": "شقق",
+    "rank": 323,
+    "count": 28,
+    "coverage": 84.83
+  },
+  {
+    "root": "عدل",
+    "rank": 324,
+    "count": 28,
+    "coverage": 84.89
+  },
+  {
+    "root": "نشأ",
+    "rank": 325,
+    "count": 28,
+    "coverage": 84.94
+  },
+  {
+    "root": "يقن",
+    "rank": 326,
+    "count": 28,
+    "coverage": 85
+  },
+  {
+    "root": "بوب",
+    "rank": 327,
+    "count": 27,
+    "coverage": 85.05
+  },
+  {
+    "root": "سير",
+    "rank": 328,
+    "count": 27,
+    "coverage": 85.11
+  },
+  {
+    "root": "شجر",
+    "rank": 329,
+    "count": 27,
+    "coverage": 85.16
+  },
+  {
+    "root": "عجب",
+    "rank": 330,
+    "count": 27,
+    "coverage": 85.22
+  },
+  {
+    "root": "عشر",
+    "rank": 331,
+    "count": 27,
+    "coverage": 85.27
+  },
+  {
+    "root": "غرر",
+    "rank": 332,
+    "count": 27,
+    "coverage": 85.32
+  },
+  {
+    "root": "قمر",
+    "rank": 333,
+    "count": 27,
+    "coverage": 85.38
+  },
+  {
+    "root": "مدن",
+    "rank": 334,
+    "count": 27,
+    "coverage": 85.43
+  },
+  {
+    "root": "مسك",
+    "rank": 335,
+    "count": 27,
+    "coverage": 85.48
+  },
+  {
+    "root": "منن",
+    "rank": 336,
+    "count": 27,
+    "coverage": 85.54
+  },
+  {
+    "root": "وزر",
+    "rank": 337,
+    "count": 27,
+    "coverage": 85.59
+  },
+  {
+    "root": "جحم",
+    "rank": 338,
+    "count": 26,
+    "coverage": 85.64
+  },
+  {
+    "root": "خزي",
+    "rank": 339,
+    "count": 26,
+    "coverage": 85.69
+  },
+  {
+    "root": "عجز",
+    "rank": 340,
+    "count": 26,
+    "coverage": 85.75
+  },
+  {
+    "root": "نبت",
+    "rank": 341,
+    "count": 26,
+    "coverage": 85.8
+  },
+  {
+    "root": "هون",
+    "rank": 342,
+    "count": 26,
+    "coverage": 85.85
+  },
+  {
+    "root": "وضع",
+    "rank": 343,
+    "count": 26,
+    "coverage": 85.9
+  },
+  {
+    "root": "أدم",
+    "rank": 344,
+    "count": 25,
+    "coverage": 85.95
+  },
+  {
+    "root": "بسط",
+    "rank": 345,
+    "count": 25,
+    "coverage": 86
+  },
+  {
+    "root": "بطن",
+    "rank": 346,
+    "count": 25,
+    "coverage": 86.05
+  },
+  {
+    "root": "حدد",
+    "rank": 347,
+    "count": 25,
+    "coverage": 86.1
+  },
+  {
+    "root": "حضر",
+    "rank": 348,
+    "count": 25,
+    "coverage": 86.15
+  },
+  {
+    "root": "حول",
+    "rank": 349,
+    "count": 25,
+    "coverage": 86.2
+  },
+  {
+    "root": "سقي",
+    "rank": 350,
+    "count": 25,
+    "coverage": 86.25
+  },
+  {
+    "root": "شري",
+    "rank": 351,
+    "count": 25,
+    "coverage": 86.3
+  },
+  {
+    "root": "صلي",
+    "rank": 352,
+    "count": 25,
+    "coverage": 86.35
+  },
+  {
+    "root": "فلك",
+    "rank": 353,
+    "count": 25,
+    "coverage": 86.4
+  },
+  {
+    "root": "قسط",
+    "rank": 354,
+    "count": 25,
+    "coverage": 86.45
+  },
+  {
+    "root": "لسن",
+    "rank": 355,
+    "count": 25,
+    "coverage": 86.5
+  },
+  {
+    "root": "وعظ",
+    "rank": 356,
+    "count": 25,
+    "coverage": 86.55
+  },
+  {
+    "root": "وهب",
+    "rank": 357,
+    "count": 25,
+    "coverage": 86.6
+  },
+  {
+    "root": "أذي",
+    "rank": 358,
+    "count": 24,
+    "coverage": 86.65
+  },
+  {
+    "root": "ثمر",
+    "rank": 359,
+    "count": 24,
+    "coverage": 86.69
+  },
+  {
+    "root": "جهل",
+    "rank": 360,
+    "count": 24,
+    "coverage": 86.74
+  },
+  {
+    "root": "ذلل",
+    "rank": 361,
+    "count": 24,
+    "coverage": 86.79
+  },
+  {
+    "root": "رقب",
+    "rank": 362,
+    "count": 24,
+    "coverage": 86.84
+  },
+  {
+    "root": "عمر",
+    "rank": 363,
+    "count": 24,
+    "coverage": 86.88
+  },
+  {
+    "root": "غضب",
+    "rank": 364,
+    "count": 24,
+    "coverage": 86.93
+  },
+  {
+    "root": "فجر",
+    "rank": 365,
+    "count": 24,
+    "coverage": 86.98
+  },
+  {
+    "root": "فحش",
+    "rank": 366,
+    "count": 24,
+    "coverage": 87.03
+  },
+  {
+    "root": "كود",
+    "rank": 367,
+    "count": 24,
+    "coverage": 87.08
+  },
+  {
+    "root": "مرض",
+    "rank": 368,
+    "count": 24,
+    "coverage": 87.12
+  },
+  {
+    "root": "وقع",
+    "rank": 369,
+    "count": 24,
+    "coverage": 87.17
+  },
+  {
+    "root": "سرع",
+    "rank": 370,
+    "count": 23,
+    "coverage": 87.22
+  },
+  {
+    "root": "سرف",
+    "rank": 371,
+    "count": 23,
+    "coverage": 87.26
+  },
+  {
+    "root": "طلق",
+    "rank": 372,
+    "count": 23,
+    "coverage": 87.31
+  },
+  {
+    "root": "غرق",
+    "rank": 373,
+    "count": 23,
+    "coverage": 87.35
+  },
+  {
+    "root": "لبس",
+    "rank": 374,
+    "count": 23,
+    "coverage": 87.4
+  },
+  {
+    "root": "مشي",
+    "rank": 375,
+    "count": 23,
+    "coverage": 87.45
+  },
+  {
+    "root": "نكح",
+    "rank": 376,
+    "count": 23,
+    "coverage": 87.49
+  },
+  {
+    "root": "وزن",
+    "rank": 377,
+    "count": 23,
+    "coverage": 87.54
+  },
+  {
+    "root": "يتم",
+    "rank": 378,
+    "count": 23,
+    "coverage": 87.58
+  },
+  {
+    "root": "ألف",
+    "rank": 379,
+    "count": 22,
+    "coverage": 87.63
+  },
+  {
+    "root": "ترب",
+    "rank": 380,
+    "count": 22,
+    "coverage": 87.67
+  },
+  {
+    "root": "تمم",
+    "rank": 381,
+    "count": 22,
+    "coverage": 87.71
+  },
+  {
+    "root": "خطأ",
+    "rank": 382,
+    "count": 22,
+    "coverage": 87.76
+  },
+  {
+    "root": "ربع",
+    "rank": 383,
+    "count": 22,
+    "coverage": 87.8
+  },
+  {
+    "root": "عرب",
+    "rank": 384,
+    "count": 22,
+    "coverage": 87.85
+  },
+  {
+    "root": "غوي",
+    "rank": 385,
+    "count": 22,
+    "coverage": 87.89
+  },
+  {
+    "root": "فرح",
+    "rank": 386,
+    "count": 22,
+    "coverage": 87.93
+  },
+  {
+    "root": "مني",
+    "rank": 387,
+    "count": 22,
+    "coverage": 87.98
+  },
+  {
+    "root": "أثر",
+    "rank": 388,
+    "count": 21,
+    "coverage": 88.02
+  },
+  {
+    "root": "بقي",
+    "rank": 389,
+    "count": 21,
+    "coverage": 88.06
+  },
+  {
+    "root": "حجر",
+    "rank": 390,
+    "count": 21,
+    "coverage": 88.1
+  },
+  {
+    "root": "حذر",
+    "rank": 391,
+    "count": 21,
+    "coverage": 88.14
+  },
+  {
+    "root": "حلم",
+    "rank": 392,
+    "count": 21,
+    "coverage": 88.19
+  },
+  {
+    "root": "حمم",
+    "rank": 393,
+    "count": 21,
+    "coverage": 88.23
+  },
+  {
+    "root": "سنن",
+    "rank": 394,
+    "count": 21,
+    "coverage": 88.27
+  },
+  {
+    "root": "شهر",
+    "rank": 395,
+    "count": 21,
+    "coverage": 88.31
+  },
+  {
+    "root": "فتي",
+    "rank": 396,
+    "count": 21,
+    "coverage": 88.35
+  },
+  {
+    "root": "كتم",
+    "rank": 397,
+    "count": 21,
+    "coverage": 88.39
+  },
+  {
+    "root": "نشر",
+    "rank": 398,
+    "count": 21,
+    "coverage": 88.44
+  },
+  {
+    "root": "حزب",
+    "rank": 399,
+    "count": 20,
+    "coverage": 88.48
+  },
+  {
+    "root": "درج",
+    "rank": 400,
+    "count": 20,
+    "coverage": 88.52
+  },
+  {
+    "root": "ربو",
+    "rank": 401,
+    "count": 20,
+    "coverage": 88.56
+  },
+  {
+    "root": "سنو",
+    "rank": 402,
+    "count": 20,
+    "coverage": 88.6
+  },
+  {
+    "root": "صنع",
+    "rank": 403,
+    "count": 20,
+    "coverage": 88.63
+  },
+  {
+    "root": "فطر",
+    "rank": 404,
+    "count": 20,
+    "coverage": 88.67
+  },
+  {
+    "root": "فقه",
+    "rank": 405,
+    "count": 20,
+    "coverage": 88.71
+  },
+  {
+    "root": "كشف",
+    "rank": 406,
+    "count": 20,
+    "coverage": 88.75
+  },
+  {
+    "root": "لعب",
+    "rank": 407,
+    "count": 20,
+    "coverage": 88.79
+  },
+  {
+    "root": "مري",
+    "rank": 408,
+    "count": 20,
+    "coverage": 88.83
+  },
+  {
+    "root": "نخل",
+    "rank": 409,
+    "count": 20,
+    "coverage": 88.87
+  },
+  {
+    "root": "نزع",
+    "rank": 410,
+    "count": 20,
+    "coverage": 88.91
+  },
+  {
+    "root": "نفخ",
+    "rank": 411,
+    "count": 20,
+    "coverage": 88.95
+  },
+  {
+    "root": "بلد",
+    "rank": 412,
+    "count": 19,
+    "coverage": 88.99
+  },
+  {
+    "root": "ثمن",
+    "rank": 413,
+    "count": 19,
+    "coverage": 89.03
+  },
+  {
+    "root": "رشد",
+    "rank": 414,
+    "count": 19,
+    "coverage": 89.07
+  },
+  {
+    "root": "سعر",
+    "rank": 415,
+    "count": 19,
+    "coverage": 89.1
+  },
+  {
+    "root": "صور",
+    "rank": 416,
+    "count": 19,
+    "coverage": 89.14
+  },
+  {
+    "root": "طلع",
+    "rank": 417,
+    "count": 19,
+    "coverage": 89.18
+  },
+  {
+    "root": "غرب",
+    "rank": 418,
+    "count": 19,
+    "coverage": 89.22
+  },
+  {
+    "root": "فكه",
+    "rank": 419,
+    "count": 19,
+    "coverage": 89.26
+  },
+  {
+    "root": "ثبت",
+    "rank": 420,
+    "count": 18,
+    "coverage": 89.29
+  },
+  {
+    "root": "حصن",
+    "rank": 421,
+    "count": 18,
+    "coverage": 89.33
+  },
+  {
+    "root": "خصم",
+    "rank": 422,
+    "count": 18,
+    "coverage": 89.36
+  },
+  {
+    "root": "دبب",
+    "rank": 423,
+    "count": 18,
+    "coverage": 89.4
+  },
+  {
+    "root": "رأس",
+    "rank": 424,
+    "count": 18,
+    "coverage": 89.43
+  },
+  {
+    "root": "فرض",
+    "rank": 425,
+    "count": 18,
+    "coverage": 89.47
+  },
+  {
+    "root": "فكر",
+    "rank": 426,
+    "count": 18,
+    "coverage": 89.51
+  },
+  {
+    "root": "لدن",
+    "rank": 427,
+    "count": 18,
+    "coverage": 89.54
+  },
+  {
+    "root": "مكن",
+    "rank": 428,
+    "count": 18,
+    "coverage": 89.58
+  },
+  {
+    "root": "ملل",
+    "rank": 429,
+    "count": 18,
+    "coverage": 89.61
+  },
+  {
+    "root": "نفر",
+    "rank": 430,
+    "count": 18,
+    "coverage": 89.65
+  },
+  {
+    "root": "نوب",
+    "rank": 431,
+    "count": 18,
+    "coverage": 89.69
+  },
+  {
+    "root": "أوب",
+    "rank": 432,
+    "count": 17,
+    "coverage": 89.72
+  },
+  {
+    "root": "بوأ",
+    "rank": 433,
+    "count": 17,
+    "coverage": 89.75
+  },
+  {
+    "root": "خشع",
+    "rank": 434,
+    "count": 17,
+    "coverage": 89.79
+  },
+  {
+    "root": "خفف",
+    "rank": 435,
+    "count": 17,
+    "coverage": 89.82
+  },
+  {
+    "root": "ربص",
+    "rank": 436,
+    "count": 17,
+    "coverage": 89.85
+  },
+  {
+    "root": "زعم",
+    "rank": 437,
+    "count": 17,
+    "coverage": 89.89
+  },
+  {
+    "root": "سور",
+    "rank": 438,
+    "count": 17,
+    "coverage": 89.92
+  },
+  {
+    "root": "سوق",
+    "rank": 439,
+    "count": 17,
+    "coverage": 89.96
+  },
+  {
+    "root": "شرق",
+    "rank": 440,
+    "count": 17,
+    "coverage": 89.99
+  },
+  {
+    "root": "صفو",
+    "rank": 441,
+    "count": 17,
+    "coverage": 90.02
+  },
+  {
+    "root": "عوذ",
+    "rank": 442,
+    "count": 17,
+    "coverage": 90.06
+  },
+  {
+    "root": "منع",
+    "rank": 443,
+    "count": 17,
+    "coverage": 90.09
+  },
+  {
+    "root": "نقم",
+    "rank": 444,
+    "count": 17,
+    "coverage": 90.12
+  },
+  {
+    "root": "جهر",
+    "rank": 445,
+    "count": 16,
+    "coverage": 90.16
+  },
+  {
+    "root": "حبط",
+    "rank": 446,
+    "count": 16,
+    "coverage": 90.19
+  },
+  {
+    "root": "خبث",
+    "rank": 447,
+    "count": 16,
+    "coverage": 90.22
+  },
+  {
+    "root": "خون",
+    "rank": 448,
+    "count": 16,
+    "coverage": 90.25
+  },
+  {
+    "root": "سطر",
+    "rank": 449,
+    "count": 16,
+    "coverage": 90.28
+  },
+  {
+    "root": "عتد",
+    "rank": 450,
+    "count": 16,
+    "coverage": 90.32
+  },
+  {
+    "root": "علن",
+    "rank": 451,
+    "count": 16,
+    "coverage": 90.35
+  },
+  {
+    "root": "غدو",
+    "rank": 452,
+    "count": 16,
+    "coverage": 90.38
+  },
+  {
+    "root": "غلل",
+    "rank": 453,
+    "count": 16,
+    "coverage": 90.41
+  },
+  {
+    "root": "فأد",
+    "rank": 454,
+    "count": 16,
+    "coverage": 90.44
+  },
+  {
+    "root": "كيل",
+    "rank": 455,
+    "count": 16,
+    "coverage": 90.48
+  },
+  {
+    "root": "لبب",
+    "rank": 456,
+    "count": 16,
+    "coverage": 90.51
+  },
+  {
+    "root": "لهو",
+    "rank": 457,
+    "count": 16,
+    "coverage": 90.54
+  },
+  {
+    "root": "مهد",
+    "rank": 458,
+    "count": 16,
+    "coverage": 90.57
+  },
+  {
+    "root": "بدأ",
+    "rank": 459,
+    "count": 15,
+    "coverage": 90.6
+  },
+  {
+    "root": "بيع",
+    "rank": 460,
+    "count": 15,
+    "coverage": 90.63
+  },
+  {
+    "root": "حرج",
+    "rank": 461,
+    "count": 15,
+    "coverage": 90.66
+  },
+  {
+    "root": "حرر",
+    "rank": 462,
+    "count": 15,
+    "coverage": 90.69
+  },
+  {
+    "root": "ركب",
+    "rank": 463,
+    "count": 15,
+    "coverage": 90.72
+  },
+  {
+    "root": "سوم",
+    "rank": 464,
+    "count": 15,
+    "coverage": 90.75
+  },
+  {
+    "root": "شكك",
+    "rank": 465,
+    "count": 15,
+    "coverage": 90.78
+  },
+  {
+    "root": "صمم",
+    "rank": 466,
+    "count": 15,
+    "coverage": 90.81
+  },
+  {
+    "root": "كفف",
+    "rank": 467,
+    "count": 15,
+    "coverage": 90.84
+  },
+  {
+    "root": "مسح",
+    "rank": 468,
+    "count": 15,
+    "coverage": 90.87
+  },
+  {
+    "root": "مطر",
+    "rank": 469,
+    "count": 15,
+    "coverage": 90.9
+  },
+  {
+    "root": "ثوي",
+    "rank": 470,
+    "count": 14,
+    "coverage": 90.93
+  },
+  {
+    "root": "حرث",
+    "rank": 471,
+    "count": 14,
+    "coverage": 90.95
+  },
+  {
+    "root": "رجم",
+    "rank": 472,
+    "count": 14,
+    "coverage": 90.98
+  },
+  {
+    "root": "رسو",
+    "rank": 473,
+    "count": 14,
+    "coverage": 91.01
+  },
+  {
+    "root": "زرع",
+    "rank": 474,
+    "count": 14,
+    "coverage": 91.04
+  },
+  {
+    "root": "صفف",
+    "rank": 475,
+    "count": 14,
+    "coverage": 91.07
+  },
+  {
+    "root": "صوم",
+    "rank": 476,
+    "count": 14,
+    "coverage": 91.09
+  },
+  {
+    "root": "عشو",
+    "rank": 477,
+    "count": 14,
+    "coverage": 91.12
+  },
+  {
+    "root": "عطو",
+    "rank": 478,
+    "count": 14,
+    "coverage": 91.15
+  },
+  {
+    "root": "فقر",
+    "rank": 479,
+    "count": 14,
+    "coverage": 91.18
+  },
+  {
+    "root": "لوم",
+    "rank": 480,
+    "count": 14,
+    "coverage": 91.21
+  },
+  {
+    "root": "وصف",
+    "rank": 481,
+    "count": 14,
+    "coverage": 91.23
+  },
+  {
+    "root": "ولج",
+    "rank": 482,
+    "count": 14,
+    "coverage": 91.26
+  },
+  {
+    "root": "أبي",
+    "rank": 483,
+    "count": 13,
+    "coverage": 91.29
+  },
+  {
+    "root": "بغت",
+    "rank": 484,
+    "count": 13,
+    "coverage": 91.31
+  },
+  {
+    "root": "جلد",
+    "rank": 485,
+    "count": 13,
+    "coverage": 91.34
+  },
+  {
+    "root": "جور",
+    "rank": 486,
+    "count": 13,
+    "coverage": 91.36
+  },
+  {
+    "root": "حلف",
+    "rank": 487,
+    "count": 13,
+    "coverage": 91.39
+  },
+  {
+    "root": "حور",
+    "rank": 488,
+    "count": 13,
+    "coverage": 91.42
+  },
+  {
+    "root": "خزن",
+    "rank": 489,
+    "count": 13,
+    "coverage": 91.44
+  },
+  {
+    "root": "خلل",
+    "rank": 490,
+    "count": 13,
+    "coverage": 91.47
+  },
+  {
+    "root": "رأف",
+    "rank": 491,
+    "count": 13,
+    "coverage": 91.49
+  },
+  {
+    "root": "ركع",
+    "rank": 492,
+    "count": 13,
+    "coverage": 91.52
+  },
+  {
+    "root": "شهو",
+    "rank": 493,
+    "count": 13,
+    "coverage": 91.55
+  },
+  {
+    "root": "صغر",
+    "rank": 494,
+    "count": 13,
+    "coverage": 91.57
+  },
+  {
+    "root": "صيح",
+    "rank": 495,
+    "count": 13,
+    "coverage": 91.6
+  },
+  {
+    "root": "ضيق",
+    "rank": 496,
+    "count": 13,
+    "coverage": 91.62
+  },
+  {
+    "root": "طمأن",
+    "rank": 497,
+    "count": 13,
+    "coverage": 91.65
+  },
+  {
+    "root": "عصم",
+    "rank": 498,
+    "count": 13,
+    "coverage": 91.67
+  },
+  {
+    "root": "غلظ",
+    "rank": 499,
+    "count": 13,
+    "coverage": 91.7
+  },
+  {
+    "root": "غلم",
+    "rank": 500,
+    "count": 13,
+    "coverage": 91.73
+  },
+  {
+    "root": "فدي",
+    "rank": 501,
+    "count": 13,
+    "coverage": 91.75
+  },
+  {
+    "root": "فوه",
+    "rank": 502,
+    "count": 13,
+    "coverage": 91.78
+  },
+  {
+    "root": "قرض",
+    "rank": 503,
+    "count": 13,
+    "coverage": 91.8
+  },
+  {
+    "root": "قنت",
+    "rank": 504,
+    "count": 13,
+    "coverage": 91.83
+  },
+  {
+    "root": "نجم",
+    "rank": 505,
+    "count": 13,
+    "coverage": 91.86
+  },
+  {
+    "root": "نصح",
+    "rank": 506,
+    "count": 13,
+    "coverage": 91.88
+  },
+  {
+    "root": "وقت",
+    "rank": 507,
+    "count": 13,
+    "coverage": 91.91
+  },
+  {
+    "root": "يأس",
+    "rank": 508,
+    "count": 13,
+    "coverage": 91.93
+  },
+  {
+    "root": "بخل",
+    "rank": 509,
+    "count": 12,
+    "coverage": 91.96
+  },
+  {
+    "root": "بكر",
+    "rank": 510,
+    "count": 12,
+    "coverage": 91.98
+  },
+  {
+    "root": "بيض",
+    "rank": 511,
+    "count": 12,
+    "coverage": 92
+  },
+  {
+    "root": "جبي",
+    "rank": 512,
+    "count": 12,
+    "coverage": 92.03
+  },
+  {
+    "root": "جحد",
+    "rank": 513,
+    "count": 12,
+    "coverage": 92.05
+  },
+  {
+    "root": "حسر",
+    "rank": 514,
+    "count": 12,
+    "coverage": 92.08
+  },
+  {
+    "root": "حنف",
+    "rank": 515,
+    "count": 12,
+    "coverage": 92.1
+  },
+  {
+    "root": "خرر",
+    "rank": 516,
+    "count": 12,
+    "coverage": 92.12
+  },
+  {
+    "root": "خطب",
+    "rank": 517,
+    "count": 12,
+    "coverage": 92.15
+  },
+  {
+    "root": "خوض",
+    "rank": 518,
+    "count": 12,
+    "coverage": 92.17
+  },
+  {
+    "root": "درك",
+    "rank": 519,
+    "count": 12,
+    "coverage": 92.2
+  },
+  {
+    "root": "رهب",
+    "rank": 520,
+    "count": 12,
+    "coverage": 92.22
+  },
+  {
+    "root": "سجن",
+    "rank": 521,
+    "count": 12,
+    "coverage": 92.24
+  },
+  {
+    "root": "سفر",
+    "rank": 522,
+    "count": 12,
+    "coverage": 92.27
+  },
+  {
+    "root": "سلك",
+    "rank": 523,
+    "count": 12,
+    "coverage": 92.29
+  },
+  {
+    "root": "شبه",
+    "rank": 524,
+    "count": 12,
+    "coverage": 92.32
+  },
+  {
+    "root": "شقو",
+    "rank": 525,
+    "count": 12,
+    "coverage": 92.34
+  },
+  {
+    "root": "شمل",
+    "rank": 526,
+    "count": 12,
+    "coverage": 92.36
+  },
+  {
+    "root": "شيع",
+    "rank": 527,
+    "count": 12,
+    "coverage": 92.39
+  },
+  {
+    "root": "طمع",
+    "rank": 528,
+    "count": 12,
+    "coverage": 92.41
+  },
+  {
+    "root": "طين",
+    "rank": 529,
+    "count": 12,
+    "coverage": 92.43
+  },
+  {
+    "root": "عذر",
+    "rank": 530,
+    "count": 12,
+    "coverage": 92.46
+  },
+  {
+    "root": "عسر",
+    "rank": 531,
+    "count": 12,
+    "coverage": 92.48
+  },
+  {
+    "root": "عصو",
+    "rank": 532,
+    "count": 12,
+    "coverage": 92.51
+  },
+  {
+    "root": "عون",
+    "rank": 533,
+    "count": 12,
+    "coverage": 92.53
+  },
+  {
+    "root": "كنن",
+    "rank": 534,
+    "count": 12,
+    "coverage": 92.55
+  },
+  {
+    "root": "لحم",
+    "rank": 535,
+    "count": 12,
+    "coverage": 92.58
+  },
+  {
+    "root": "نبذ",
+    "rank": 536,
+    "count": 12,
+    "coverage": 92.6
+  },
+  {
+    "root": "نطف",
+    "rank": 537,
+    "count": 12,
+    "coverage": 92.63
+  },
+  {
+    "root": "نطق",
+    "rank": 538,
+    "count": 12,
+    "coverage": 92.65
+  },
+  {
+    "root": "نيل",
+    "rank": 539,
+    "count": 12,
+    "coverage": 92.67
+  },
+  {
+    "root": "ودي",
+    "rank": 540,
+    "count": 12,
+    "coverage": 92.7
+  },
+  {
+    "root": "وصل",
+    "rank": 541,
+    "count": 12,
+    "coverage": 92.72
+  },
+  {
+    "root": "أيد",
+    "rank": 542,
+    "count": 11,
+    "coverage": 92.74
+  },
+  {
+    "root": "جمل",
+    "rank": 543,
+    "count": 11,
+    "coverage": 92.76
+  },
+  {
+    "root": "حرب",
+    "rank": 544,
+    "count": 11,
+    "coverage": 92.79
+  },
+  {
+    "root": "حصي",
+    "rank": 545,
+    "count": 11,
+    "coverage": 92.81
+  },
+  {
+    "root": "رضع",
+    "rank": 546,
+    "count": 11,
+    "coverage": 92.83
+  },
+  {
+    "root": "زبر",
+    "rank": 547,
+    "count": 11,
+    "coverage": 92.85
+  },
+  {
+    "root": "سبب",
+    "rank": 548,
+    "count": 11,
+    "coverage": 92.87
+  },
+  {
+    "root": "سحب",
+    "rank": 549,
+    "count": 11,
+    "coverage": 92.9
+  },
+  {
+    "root": "سفه",
+    "rank": 550,
+    "count": 11,
+    "coverage": 92.92
+  },
+  {
+    "root": "شفق",
+    "rank": 551,
+    "count": 11,
+    "coverage": 92.94
+  },
+  {
+    "root": "صعق",
+    "rank": 552,
+    "count": 11,
+    "coverage": 92.96
+  },
+  {
+    "root": "طبع",
+    "rank": 553,
+    "count": 11,
+    "coverage": 92.98
+  },
+  {
+    "root": "طرف",
+    "rank": 554,
+    "count": 11,
+    "coverage": 93.01
+  },
+  {
+    "root": "طرق",
+    "rank": 555,
+    "count": 11,
+    "coverage": 93.03
+  },
+  {
+    "root": "طور",
+    "rank": 556,
+    "count": 11,
+    "coverage": 93.05
+  },
+  {
+    "root": "عنب",
+    "rank": 557,
+    "count": 11,
+    "coverage": 93.07
+  },
+  {
+    "root": "غمم",
+    "rank": 558,
+    "count": 11,
+    "coverage": 93.09
+  },
+  {
+    "root": "غيظ",
+    "rank": 559,
+    "count": 11,
+    "coverage": 93.11
+  },
+  {
+    "root": "فأي",
+    "rank": 560,
+    "count": 11,
+    "coverage": 93.14
+  },
+  {
+    "root": "فرر",
+    "rank": 561,
+    "count": 11,
+    "coverage": 93.16
+  },
+  {
+    "root": "قصر",
+    "rank": 562,
+    "count": 11,
+    "coverage": 93.18
+  },
+  {
+    "root": "لغو",
+    "rank": 563,
+    "count": 11,
+    "coverage": 93.2
+  },
+  {
+    "root": "ورد",
+    "rank": 564,
+    "count": 11,
+    "coverage": 93.22
+  },
+  {
+    "root": "وقد",
+    "rank": 565,
+    "count": 11,
+    "coverage": 93.25
+  },
+  {
+    "root": "وكأ",
+    "rank": 566,
+    "count": 11,
+    "coverage": 93.27
+  },
+  {
+    "root": "يمم",
+    "rank": 567,
+    "count": 11,
+    "coverage": 93.29
+  },
+  {
+    "root": "أصل",
+    "rank": 568,
+    "count": 10,
+    "coverage": 93.31
+  },
+  {
+    "root": "بطش",
+    "rank": 569,
+    "count": 10,
+    "coverage": 93.33
+  },
+  {
+    "root": "جبر",
+    "rank": 570,
+    "count": 10,
+    "coverage": 93.35
+  },
+  {
+    "root": "جدد",
+    "rank": 571,
+    "count": 10,
+    "coverage": 93.37
+  },
+  {
+    "root": "حيق",
+    "rank": 572,
+    "count": 10,
+    "coverage": 93.39
+  },
+  {
+    "root": "دفع",
+    "rank": 573,
+    "count": 10,
+    "coverage": 93.41
+  },
+  {
+    "root": "دمر",
+    "rank": 574,
+    "count": 10,
+    "coverage": 93.43
+  },
+  {
+    "root": "دمو",
+    "rank": 575,
+    "count": 10,
+    "coverage": 93.45
+  },
+  {
+    "root": "رجز",
+    "rank": 576,
+    "count": 10,
+    "coverage": 93.47
+  },
+  {
+    "root": "رجس",
+    "rank": 577,
+    "count": 10,
+    "coverage": 93.49
+  },
+  {
+    "root": "رعي",
+    "rank": 578,
+    "count": 10,
+    "coverage": 93.51
+  },
+  {
+    "root": "رهق",
+    "rank": 579,
+    "count": 10,
+    "coverage": 93.53
+  },
+  {
+    "root": "زلف",
+    "rank": 580,
+    "count": 10,
+    "coverage": 93.55
+  },
+  {
+    "root": "زيل",
+    "rank": 581,
+    "count": 10,
+    "coverage": 93.57
+  },
+  {
+    "root": "سفل",
+    "rank": 582,
+    "count": 10,
+    "coverage": 93.59
+  },
+  {
+    "root": "سود",
+    "rank": 583,
+    "count": 10,
+    "coverage": 93.61
+  },
+  {
+    "root": "ضحك",
+    "rank": 584,
+    "count": 10,
+    "coverage": 93.63
+  },
+  {
+    "root": "ضيع",
+    "rank": 585,
+    "count": 10,
+    "coverage": 93.65
+  },
+  {
+    "root": "طول",
+    "rank": 586,
+    "count": 10,
+    "coverage": 93.67
+  },
+  {
+    "root": "عتو",
+    "rank": 587,
+    "count": 10,
+    "coverage": 93.69
+  },
+  {
+    "root": "عزل",
+    "rank": 588,
+    "count": 10,
+    "coverage": 93.71
+  },
+  {
+    "root": "قدس",
+    "rank": 589,
+    "count": 10,
+    "coverage": 93.73
+  },
+  {
+    "root": "قهر",
+    "rank": 590,
+    "count": 10,
+    "coverage": 93.75
+  },
+  {
+    "root": "كفل",
+    "rank": 591,
+    "count": 10,
+    "coverage": 93.77
+  },
+  {
+    "root": "مأي",
+    "rank": 592,
+    "count": 10,
+    "coverage": 93.79
+  },
+  {
+    "root": "ملو",
+    "rank": 593,
+    "count": 10,
+    "coverage": 93.81
+  },
+  {
+    "root": "نقص",
+    "rank": 594,
+    "count": 10,
+    "coverage": 93.83
+  },
+  {
+    "root": "بثث",
+    "rank": 595,
+    "count": 9,
+    "coverage": 93.84
+  },
+  {
+    "root": "برز",
+    "rank": 596,
+    "count": 9,
+    "coverage": 93.86
+  },
+  {
+    "root": "بقر",
+    "rank": 597,
+    "count": 9,
+    "coverage": 93.88
+  },
+  {
+    "root": "تجر",
+    "rank": 598,
+    "count": 9,
+    "coverage": 93.9
+  },
+  {
+    "root": "حرق",
+    "rank": 599,
+    "count": 9,
+    "coverage": 93.92
+  },
+  {
+    "root": "حلي",
+    "rank": 600,
+    "count": 9,
+    "coverage": 93.93
+  },
+  {
+    "root": "خيل",
+    "rank": 601,
+    "count": 9,
+    "coverage": 93.95
+  },
+  {
+    "root": "دوم",
+    "rank": 602,
+    "count": 9,
+    "coverage": 93.97
+  },
+  {
+    "root": "ذبح",
+    "rank": 603,
+    "count": 9,
+    "coverage": 93.99
+  },
+  {
+    "root": "رمي",
+    "rank": 604,
+    "count": 9,
+    "coverage": 94.01
+  },
+  {
+    "root": "زني",
+    "rank": 605,
+    "count": 9,
+    "coverage": 94.02
+  },
+  {
+    "root": "زيغ",
+    "rank": 606,
+    "count": 9,
+    "coverage": 94.04
+  },
+  {
+    "root": "سبت",
+    "rank": 607,
+    "count": 9,
+    "coverage": 94.06
+  },
+  {
+    "root": "سرق",
+    "rank": 608,
+    "count": 9,
+    "coverage": 94.08
+  },
+  {
+    "root": "صحف",
+    "rank": 609,
+    "count": 9,
+    "coverage": 94.1
+  },
+  {
+    "root": "صعد",
+    "rank": 610,
+    "count": 9,
+    "coverage": 94.11
+  },
+  {
+    "root": "عبر",
+    "rank": 611,
+    "count": 9,
+    "coverage": 94.13
+  },
+  {
+    "root": "عرج",
+    "rank": 612,
+    "count": 9,
+    "coverage": 94.15
+  },
+  {
+    "root": "عزم",
+    "rank": 613,
+    "count": 9,
+    "coverage": 94.17
+  },
+  {
+    "root": "عكف",
+    "rank": 614,
+    "count": 9,
+    "coverage": 94.19
+  },
+  {
+    "root": "عنق",
+    "rank": 615,
+    "count": 9,
+    "coverage": 94.2
+  },
+  {
+    "root": "عوج",
+    "rank": 616,
+    "count": 9,
+    "coverage": 94.22
+  },
+  {
+    "root": "عوم",
+    "rank": 617,
+    "count": 9,
+    "coverage": 94.24
+  },
+  {
+    "root": "غنم",
+    "rank": 618,
+    "count": 9,
+    "coverage": 94.26
+  },
+  {
+    "root": "فرج",
+    "rank": 619,
+    "count": 9,
+    "coverage": 94.27
+  },
+  {
+    "root": "فضض",
+    "rank": 620,
+    "count": 9,
+    "coverage": 94.29
+  },
+  {
+    "root": "فيض",
+    "rank": 621,
+    "count": 9,
+    "coverage": 94.31
+  },
+  {
+    "root": "قبض",
+    "rank": 622,
+    "count": 9,
+    "coverage": 94.33
+  },
+  {
+    "root": "قذف",
+    "rank": 623,
+    "count": 9,
+    "coverage": 94.35
+  },
+  {
+    "root": "كنز",
+    "rank": 624,
+    "count": 9,
+    "coverage": 94.36
+  },
+  {
+    "root": "لون",
+    "rank": 625,
+    "count": 9,
+    "coverage": 94.38
+  },
+  {
+    "root": "نقض",
+    "rank": 626,
+    "count": 9,
+    "coverage": 94.4
+  },
+  {
+    "root": "نوم",
+    "rank": 627,
+    "count": 9,
+    "coverage": 94.42
+  },
+  {
+    "root": "همم",
+    "rank": 628,
+    "count": 9,
+    "coverage": 94.44
+  },
+  {
+    "root": "وقر",
+    "rank": 629,
+    "count": 9,
+    "coverage": 94.45
+  },
+  {
+    "root": "وهن",
+    "rank": 630,
+    "count": 9,
+    "coverage": 94.47
+  },
+  {
+    "root": "أني",
+    "rank": 631,
+    "count": 8,
+    "coverage": 94.49
+  },
+  {
+    "root": "أون",
+    "rank": 632,
+    "count": 8,
+    "coverage": 94.5
+  },
+  {
+    "root": "برهن",
+    "rank": 633,
+    "count": 8,
+    "coverage": 94.52
+  },
+  {
+    "root": "بهت",
+    "rank": 634,
+    "count": 8,
+    "coverage": 94.54
+  },
+  {
+    "root": "ترف",
+    "rank": 635,
+    "count": 8,
+    "coverage": 94.55
+  },
+  {
+    "root": "حجب",
+    "rank": 636,
+    "count": 8,
+    "coverage": 94.57
+  },
+  {
+    "root": "ختم",
+    "rank": 637,
+    "count": 8,
+    "coverage": 94.58
+  },
+  {
+    "root": "خسف",
+    "rank": 638,
+    "count": 8,
+    "coverage": 94.6
+  },
+  {
+    "root": "خضر",
+    "rank": 639,
+    "count": 8,
+    "coverage": 94.61
+  },
+  {
+    "root": "خمس",
+    "rank": 640,
+    "count": 8,
+    "coverage": 94.63
+  },
+  {
+    "root": "خول",
+    "rank": 641,
+    "count": 8,
+    "coverage": 94.65
+  },
+  {
+    "root": "دلل",
+    "rank": 642,
+    "count": 8,
+    "coverage": 94.66
+  },
+  {
+    "root": "رجف",
+    "rank": 643,
+    "count": 8,
+    "coverage": 94.68
+  },
+  {
+    "root": "رغب",
+    "rank": 644,
+    "count": 8,
+    "coverage": 94.69
+  },
+  {
+    "root": "ستت",
+    "rank": 645,
+    "count": 8,
+    "coverage": 94.71
+  },
+  {
+    "root": "سري",
+    "rank": 646,
+    "count": 8,
+    "coverage": 94.73
+  },
+  {
+    "root": "سقط",
+    "rank": 647,
+    "count": 8,
+    "coverage": 94.74
+  },
+  {
+    "root": "سلف",
+    "rank": 648,
+    "count": 8,
+    "coverage": 94.76
+  },
+  {
+    "root": "صفح",
+    "rank": 649,
+    "count": 8,
+    "coverage": 94.77
+  },
+  {
+    "root": "صلب",
+    "rank": 650,
+    "count": 8,
+    "coverage": 94.79
+  },
+  {
+    "root": "صوت",
+    "rank": 651,
+    "count": 8,
+    "coverage": 94.81
+  },
+  {
+    "root": "ضرع",
+    "rank": 652,
+    "count": 8,
+    "coverage": 94.82
+  },
+  {
+    "root": "عقر",
+    "rank": 653,
+    "count": 8,
+    "coverage": 94.84
+  },
+  {
+    "root": "عيش",
+    "rank": 654,
+    "count": 8,
+    "coverage": 94.85
+  },
+  {
+    "root": "غبر",
+    "rank": 655,
+    "count": 8,
+    "coverage": 94.87
+  },
+  {
+    "root": "فرط",
+    "rank": 656,
+    "count": 8,
+    "coverage": 94.89
+  },
+  {
+    "root": "قبر",
+    "rank": 657,
+    "count": 8,
+    "coverage": 94.9
+  },
+  {
+    "root": "كلف",
+    "rank": 658,
+    "count": 8,
+    "coverage": 94.92
+  },
+  {
+    "root": "لطف",
+    "rank": 659,
+    "count": 8,
+    "coverage": 94.93
+  },
+  {
+    "root": "هبط",
+    "rank": 660,
+    "count": 8,
+    "coverage": 94.95
+  },
+  {
+    "root": "وبل",
+    "rank": 661,
+    "count": 8,
+    "coverage": 94.96
+  },
+  {
+    "root": "أسو",
+    "rank": 662,
+    "count": 7,
+    "coverage": 94.98
+  },
+  {
+    "root": "بخس",
+    "rank": 663,
+    "count": 7,
+    "coverage": 94.99
+  },
+  {
+    "root": "برج",
+    "rank": 664,
+    "count": 7,
+    "coverage": 95.01
+  },
+  {
+    "root": "برق",
+    "rank": 665,
+    "count": 7,
+    "coverage": 95.02
+  },
+  {
+    "root": "بضع",
+    "rank": 666,
+    "count": 7,
+    "coverage": 95.03
+  },
+  {
+    "root": "بعل",
+    "rank": 667,
+    "count": 7,
+    "coverage": 95.05
+  },
+  {
+    "root": "بكي",
+    "rank": 668,
+    "count": 7,
+    "coverage": 95.06
+  },
+  {
+    "root": "تسع",
+    "rank": 669,
+    "count": 7,
+    "coverage": 95.08
+  },
+  {
+    "root": "حبل",
+    "rank": 670,
+    "count": 7,
+    "coverage": 95.09
+  },
+  {
+    "root": "حظظ",
+    "rank": 671,
+    "count": 7,
+    "coverage": 95.1
+  },
+  {
+    "root": "خطف",
+    "rank": 672,
+    "count": 7,
+    "coverage": 95.12
+  },
+  {
+    "root": "خمر",
+    "rank": 673,
+    "count": 7,
+    "coverage": 95.13
+  },
+  {
+    "root": "دكك",
+    "rank": 674,
+    "count": 7,
+    "coverage": 95.15
+  },
+  {
+    "root": "زيت",
+    "rank": 675,
+    "count": 7,
+    "coverage": 95.16
+  },
+  {
+    "root": "سرح",
+    "rank": 676,
+    "count": 7,
+    "coverage": 95.17
+  },
+  {
+    "root": "سكر",
+    "rank": 677,
+    "count": 7,
+    "coverage": 95.19
+  },
+  {
+    "root": "ضحو",
+    "rank": 678,
+    "count": 7,
+    "coverage": 95.2
+  },
+  {
+    "root": "عصف",
+    "rank": 679,
+    "count": 7,
+    "coverage": 95.22
+  },
+  {
+    "root": "عقد",
+    "rank": 680,
+    "count": 7,
+    "coverage": 95.23
+  },
+  {
+    "root": "علق",
+    "rank": 681,
+    "count": 7,
+    "coverage": 95.24
+  },
+  {
+    "root": "عمد",
+    "rank": 682,
+    "count": 7,
+    "coverage": 95.26
+  },
+  {
+    "root": "عمه",
+    "rank": 683,
+    "count": 7,
+    "coverage": 95.27
+  },
+  {
+    "root": "غرف",
+    "rank": 684,
+    "count": 7,
+    "coverage": 95.29
+  },
+  {
+    "root": "فيأ",
+    "rank": 685,
+    "count": 7,
+    "coverage": 95.3
+  },
+  {
+    "root": "قسو",
+    "rank": 686,
+    "count": 7,
+    "coverage": 95.31
+  },
+  {
+    "root": "مكث",
+    "rank": 687,
+    "count": 7,
+    "coverage": 95.33
+  },
+  {
+    "root": "موج",
+    "rank": 688,
+    "count": 7,
+    "coverage": 95.34
+  },
+  {
+    "root": "ندم",
+    "rank": 689,
+    "count": 7,
+    "coverage": 95.35
+  },
+  {
+    "root": "نسك",
+    "rank": 690,
+    "count": 7,
+    "coverage": 95.37
+  },
+  {
+    "root": "نصف",
+    "rank": 691,
+    "count": 7,
+    "coverage": 95.38
+  },
+  {
+    "root": "نكث",
+    "rank": 692,
+    "count": 7,
+    "coverage": 95.4
+  },
+  {
+    "root": "نوق",
+    "rank": 693,
+    "count": 7,
+    "coverage": 95.41
+  },
+  {
+    "root": "وعي",
+    "rank": 694,
+    "count": 7,
+    "coverage": 95.42
+  },
+  {
+    "root": "أدي",
+    "rank": 695,
+    "count": 6,
+    "coverage": 95.44
+  },
+  {
+    "root": "أسر",
+    "rank": 696,
+    "count": 6,
+    "coverage": 95.45
+  },
+  {
+    "root": "بكم",
+    "rank": 697,
+    "count": 6,
+    "coverage": 95.46
+  },
+  {
+    "root": "تبر",
+    "rank": 698,
+    "count": 6,
+    "coverage": 95.47
+  },
+  {
+    "root": "ثقف",
+    "rank": 699,
+    "count": 6,
+    "coverage": 95.48
+  },
+  {
+    "root": "حبر",
+    "rank": 700,
+    "count": 6,
+    "coverage": 95.5
+  },
+  {
+    "root": "حرف",
+    "rank": 701,
+    "count": 6,
+    "coverage": 95.51
+  },
+  {
+    "root": "حسس",
+    "rank": 702,
+    "count": 6,
+    "coverage": 95.52
+  },
+  {
+    "root": "حصد",
+    "rank": 703,
+    "count": 6,
+    "coverage": 95.53
+  },
+  {
+    "root": "حصر",
+    "rank": 704,
+    "count": 6,
+    "coverage": 95.54
+  },
+  {
+    "root": "حطم",
+    "rank": 705,
+    "count": 6,
+    "coverage": 95.56
+  },
+  {
+    "root": "حمر",
+    "rank": 706,
+    "count": 6,
+    "coverage": 95.57
+  },
+  {
+    "root": "حمي",
+    "rank": 707,
+    "count": 6,
+    "coverage": 95.58
+  },
+  {
+    "root": "خلط",
+    "rank": 708,
+    "count": 6,
+    "coverage": 95.59
+  },
+  {
+    "root": "دأب",
+    "rank": 709,
+    "count": 6,
+    "coverage": 95.6
+  },
+  {
+    "root": "درس",
+    "rank": 710,
+    "count": 6,
+    "coverage": 95.62
+  },
+  {
+    "root": "ذرأ",
+    "rank": 711,
+    "count": 6,
+    "coverage": 95.63
+  },
+  {
+    "root": "ردي",
+    "rank": 712,
+    "count": 6,
+    "coverage": 95.64
+  },
+  {
+    "root": "رصد",
+    "rank": 713,
+    "count": 6,
+    "coverage": 95.65
+  },
+  {
+    "root": "زجر",
+    "rank": 714,
+    "count": 6,
+    "coverage": 95.66
+  },
+  {
+    "root": "زلزل",
+    "rank": 715,
+    "count": 6,
+    "coverage": 95.68
+  },
+  {
+    "root": "زور",
+    "rank": 716,
+    "count": 6,
+    "coverage": 95.69
+  },
+  {
+    "root": "سدد",
+    "rank": 717,
+    "count": 6,
+    "coverage": 95.7
+  },
+  {
+    "root": "شفي",
+    "rank": 718,
+    "count": 6,
+    "coverage": 95.71
+  },
+  {
+    "root": "صرر",
+    "rank": 719,
+    "count": 6,
+    "coverage": 95.72
+  },
+  {
+    "root": "صيد",
+    "rank": 720,
+    "count": 6,
+    "coverage": 95.73
+  },
+  {
+    "root": "ضوأ",
+    "rank": 721,
+    "count": 6,
+    "coverage": 95.75
+  },
+  {
+    "root": "ضيف",
+    "rank": 722,
+    "count": 6,
+    "coverage": 95.76
+  },
+  {
+    "root": "غرم",
+    "rank": 723,
+    "count": 6,
+    "coverage": 95.77
+  },
+  {
+    "root": "فخر",
+    "rank": 724,
+    "count": 6,
+    "coverage": 95.78
+  },
+  {
+    "root": "فرش",
+    "rank": 725,
+    "count": 6,
+    "coverage": 95.79
+  },
+  {
+    "root": "فرغ",
+    "rank": 726,
+    "count": 6,
+    "coverage": 95.81
+  },
+  {
+    "root": "فزع",
+    "rank": 727,
+    "count": 6,
+    "coverage": 95.82
+  },
+  {
+    "root": "قصد",
+    "rank": 728,
+    "count": 6,
+    "coverage": 95.83
+  },
+  {
+    "root": "قمص",
+    "rank": 729,
+    "count": 6,
+    "coverage": 95.84
+  },
+  {
+    "root": "قنط",
+    "rank": 730,
+    "count": 6,
+    "coverage": 95.85
+  },
+  {
+    "root": "كأس",
+    "rank": 731,
+    "count": 6,
+    "coverage": 95.87
+  },
+  {
+    "root": "كرر",
+    "rank": 732,
+    "count": 6,
+    "coverage": 95.88
+  },
+  {
+    "root": "كظم",
+    "rank": 733,
+    "count": 6,
+    "coverage": 95.89
+  },
+  {
+    "root": "كلب",
+    "rank": 734,
+    "count": 6,
+    "coverage": 95.9
+  },
+  {
+    "root": "كهف",
+    "rank": 735,
+    "count": 6,
+    "coverage": 95.91
+  },
+  {
+    "root": "لؤلؤ",
+    "rank": 736,
+    "count": 6,
+    "coverage": 95.93
+  },
+  {
+    "root": "لحد",
+    "rank": 737,
+    "count": 6,
+    "coverage": 95.94
+  },
+  {
+    "root": "لحق",
+    "rank": 738,
+    "count": 6,
+    "coverage": 95.95
+  },
+  {
+    "root": "لوح",
+    "rank": 739,
+    "count": 6,
+    "coverage": 95.96
+  },
+  {
+    "root": "مرج",
+    "rank": 740,
+    "count": 6,
+    "coverage": 95.97
+  },
+  {
+    "root": "مقت",
+    "rank": 741,
+    "count": 6,
+    "coverage": 95.99
+  },
+  {
+    "root": "مهل",
+    "rank": 742,
+    "count": 6,
+    "coverage": 96
+  },
+  {
+    "root": "ميل",
+    "rank": 743,
+    "count": 6,
+    "coverage": 96.01
+  },
+  {
+    "root": "ندد",
+    "rank": 744,
+    "count": 6,
+    "coverage": 96.02
+  },
+  {
+    "root": "نزغ",
+    "rank": 745,
+    "count": 6,
+    "coverage": 96.03
+  },
+  {
+    "root": "وطأ",
+    "rank": 746,
+    "count": 6,
+    "coverage": 96.05
+  },
+  {
+    "root": "أرك",
+    "rank": 747,
+    "count": 5,
+    "coverage": 96.06
+  },
+  {
+    "root": "أسف",
+    "rank": 748,
+    "count": 5,
+    "coverage": 96.07
+  },
+  {
+    "root": "برد",
+    "rank": 749,
+    "count": 5,
+    "coverage": 96.08
+  },
+  {
+    "root": "بغض",
+    "rank": 750,
+    "count": 5,
+    "coverage": 96.08
+  },
+  {
+    "root": "بلس",
+    "rank": 751,
+    "count": 5,
+    "coverage": 96.09
+  },
+  {
+    "root": "بور",
+    "rank": 752,
+    "count": 5,
+    "coverage": 96.1
+  },
+  {
+    "root": "ثبر",
+    "rank": 753,
+    "count": 5,
+    "coverage": 96.11
+  },
+  {
+    "root": "ثور",
+    "rank": 754,
+    "count": 5,
+    "coverage": 96.12
+  },
+  {
+    "root": "جثم",
+    "rank": 755,
+    "count": 5,
+    "coverage": 96.13
+  },
+  {
+    "root": "جلو",
+    "rank": 756,
+    "count": 5,
+    "coverage": 96.14
+  },
+  {
+    "root": "جوز",
+    "rank": 757,
+    "count": 5,
+    "coverage": 96.15
+  },
+  {
+    "root": "جوع",
+    "rank": 758,
+    "count": 5,
+    "coverage": 96.16
+  },
+  {
+    "root": "حرص",
+    "rank": 759,
+    "count": 5,
+    "coverage": 96.17
+  },
+  {
+    "root": "حسد",
+    "rank": 760,
+    "count": 5,
+    "coverage": 96.18
+  },
+  {
+    "root": "حصب",
+    "rank": 761,
+    "count": 5,
+    "coverage": 96.19
+  },
+  {
+    "root": "حوت",
+    "rank": 762,
+    "count": 5,
+    "coverage": 96.2
+  },
+  {
+    "root": "حيص",
+    "rank": 763,
+    "count": 5,
+    "coverage": 96.21
+  },
+  {
+    "root": "خدع",
+    "rank": 764,
+    "count": 5,
+    "coverage": 96.22
+  },
+  {
+    "root": "خرص",
+    "rank": 765,
+    "count": 5,
+    "coverage": 96.23
+  },
+  {
+    "root": "خطو",
+    "rank": 766,
+    "count": 5,
+    "coverage": 96.24
+  },
+  {
+    "root": "خنزر",
+    "rank": 767,
+    "count": 5,
+    "coverage": 96.25
+  },
+  {
+    "root": "خوي",
+    "rank": 768,
+    "count": 5,
+    "coverage": 96.26
+  },
+  {
+    "root": "خيب",
+    "rank": 769,
+    "count": 5,
+    "coverage": 96.27
+  },
+  {
+    "root": "درأ",
+    "rank": 770,
+    "count": 5,
+    "coverage": 96.28
+  },
+  {
+    "root": "دهن",
+    "rank": 771,
+    "count": 5,
+    "coverage": 96.29
+  },
+  {
+    "root": "ذرع",
+    "rank": 772,
+    "count": 5,
+    "coverage": 96.3
+  },
+  {
+    "root": "ذمم",
+    "rank": 773,
+    "count": 5,
+    "coverage": 96.31
+  },
+  {
+    "root": "ربط",
+    "rank": 774,
+    "count": 5,
+    "coverage": 96.32
+  },
+  {
+    "root": "رعب",
+    "rank": 775,
+    "count": 5,
+    "coverage": 96.33
+  },
+  {
+    "root": "رفق",
+    "rank": 776,
+    "count": 5,
+    "coverage": 96.34
+  },
+  {
+    "root": "زهق",
+    "rank": 777,
+    "count": 5,
+    "coverage": 96.35
+  },
+  {
+    "root": "سبط",
+    "rank": 778,
+    "count": 5,
+    "coverage": 96.36
+  },
+  {
+    "root": "سدس",
+    "rank": 779,
+    "count": 5,
+    "coverage": 96.37
+  },
+  {
+    "root": "سنبل",
+    "rank": 780,
+    "count": 5,
+    "coverage": 96.38
+  },
+  {
+    "root": "شتت",
+    "rank": 781,
+    "count": 5,
+    "coverage": 96.39
+  },
+  {
+    "root": "شحح",
+    "rank": 782,
+    "count": 5,
+    "coverage": 96.4
+  },
+  {
+    "root": "شرح",
+    "rank": 783,
+    "count": 5,
+    "coverage": 96.41
+  },
+  {
+    "root": "شرع",
+    "rank": 784,
+    "count": 5,
+    "coverage": 96.42
+  },
+  {
+    "root": "شطر",
+    "rank": 785,
+    "count": 5,
+    "coverage": 96.43
+  },
+  {
+    "root": "شهب",
+    "rank": 786,
+    "count": 5,
+    "coverage": 96.44
+  },
+  {
+    "root": "صبب",
+    "rank": 787,
+    "count": 5,
+    "coverage": 96.45
+  },
+  {
+    "root": "صدع",
+    "rank": 788,
+    "count": 5,
+    "coverage": 96.46
+  },
+  {
+    "root": "صدف",
+    "rank": 789,
+    "count": 5,
+    "coverage": 96.47
+  },
+  {
+    "root": "صرخ",
+    "rank": 790,
+    "count": 5,
+    "coverage": 96.48
+  },
+  {
+    "root": "صفر",
+    "rank": 791,
+    "count": 5,
+    "coverage": 96.49
+  },
+  {
+    "root": "صنم",
+    "rank": 792,
+    "count": 5,
+    "coverage": 96.5
+  },
+  {
+    "root": "طرد",
+    "rank": 793,
+    "count": 5,
+    "coverage": 96.51
+  },
+  {
+    "root": "طمس",
+    "rank": 794,
+    "count": 5,
+    "coverage": 96.52
+  },
+  {
+    "root": "طوي",
+    "rank": 795,
+    "count": 5,
+    "coverage": 96.53
+  },
+  {
+    "root": "عتب",
+    "rank": 796,
+    "count": 5,
+    "coverage": 96.54
+  },
+  {
+    "root": "عثو",
+    "rank": 797,
+    "count": 5,
+    "coverage": 96.55
+  },
+  {
+    "root": "عصب",
+    "rank": 798,
+    "count": 5,
+    "coverage": 96.56
+  },
+  {
+    "root": "عصر",
+    "rank": 799,
+    "count": 5,
+    "coverage": 96.57
+  },
+  {
+    "root": "عمم",
+    "rank": 800,
+    "count": 5,
+    "coverage": 96.58
+  },
+  {
+    "root": "عنت",
+    "rank": 801,
+    "count": 5,
+    "coverage": 96.59
+  },
+  {
+    "root": "غوث",
+    "rank": 802,
+    "count": 5,
+    "coverage": 96.6
+  },
+  {
+    "root": "فرد",
+    "rank": 803,
+    "count": 5,
+    "coverage": 96.61
+  },
+  {
+    "root": "فوت",
+    "rank": 804,
+    "count": 5,
+    "coverage": 96.62
+  },
+  {
+    "root": "فوج",
+    "rank": 805,
+    "count": 5,
+    "coverage": 96.63
+  },
+  {
+    "root": "قتر",
+    "rank": 806,
+    "count": 5,
+    "coverage": 96.64
+  },
+  {
+    "root": "قدد",
+    "rank": 807,
+    "count": 5,
+    "coverage": 96.65
+  },
+  {
+    "root": "قرع",
+    "rank": 808,
+    "count": 5,
+    "coverage": 96.66
+  },
+  {
+    "root": "قرف",
+    "rank": 809,
+    "count": 5,
+    "coverage": 96.67
+  },
+  {
+    "root": "قصو",
+    "rank": 810,
+    "count": 5,
+    "coverage": 96.68
+  },
+  {
+    "root": "قطر",
+    "rank": 811,
+    "count": 5,
+    "coverage": 96.69
+  },
+  {
+    "root": "قفو",
+    "rank": 812,
+    "count": 5,
+    "coverage": 96.7
+  },
+  {
+    "root": "كسف",
+    "rank": 813,
+    "count": 5,
+    "coverage": 96.71
+  },
+  {
+    "root": "كسو",
+    "rank": 814,
+    "count": 5,
+    "coverage": 96.72
+  },
+  {
+    "root": "كمل",
+    "rank": 815,
+    "count": 5,
+    "coverage": 96.73
+  },
+  {
+    "root": "كوكب",
+    "rank": 816,
+    "count": 5,
+    "coverage": 96.74
+  },
+  {
+    "root": "لزم",
+    "rank": 817,
+    "count": 5,
+    "coverage": 96.75
+  },
+  {
+    "root": "لمس",
+    "rank": 818,
+    "count": 5,
+    "coverage": 96.76
+  },
+  {
+    "root": "لوي",
+    "rank": 819,
+    "count": 5,
+    "coverage": 96.77
+  },
+  {
+    "root": "لين",
+    "rank": 820,
+    "count": 5,
+    "coverage": 96.78
+  },
+  {
+    "root": "مرد",
+    "rank": 821,
+    "count": 5,
+    "coverage": 96.79
+  },
+  {
+    "root": "مصر",
+    "rank": 822,
+    "count": 5,
+    "coverage": 96.8
+  },
+  {
+    "root": "مضي",
+    "rank": 823,
+    "count": 5,
+    "coverage": 96.81
+  },
+  {
+    "root": "ميد",
+    "rank": 824,
+    "count": 5,
+    "coverage": 96.82
+  },
+  {
+    "root": "نسف",
+    "rank": 825,
+    "count": 5,
+    "coverage": 96.83
+  },
+  {
+    "root": "نشز",
+    "rank": 826,
+    "count": 5,
+    "coverage": 96.84
+  },
+  {
+    "root": "نفد",
+    "rank": 827,
+    "count": 5,
+    "coverage": 96.85
+  },
+  {
+    "root": "نقذ",
+    "rank": 828,
+    "count": 5,
+    "coverage": 96.86
+  },
+  {
+    "root": "نكل",
+    "rank": 829,
+    "count": 5,
+    "coverage": 96.87
+  },
+  {
+    "root": "هزز",
+    "rank": 830,
+    "count": 5,
+    "coverage": 96.88
+  },
+  {
+    "root": "هلل",
+    "rank": 831,
+    "count": 5,
+    "coverage": 96.89
+  },
+  {
+    "root": "وجل",
+    "rank": 832,
+    "count": 5,
+    "coverage": 96.9
+  },
+  {
+    "root": "وزع",
+    "rank": 833,
+    "count": 5,
+    "coverage": 96.91
+  },
+  {
+    "root": "وسط",
+    "rank": 834,
+    "count": 5,
+    "coverage": 96.92
+  },
+  {
+    "root": "وسوس",
+    "rank": 835,
+    "count": 5,
+    "coverage": 96.93
+  },
+  {
+    "root": "أفل",
+    "rank": 836,
+    "count": 4,
+    "coverage": 96.94
+  },
+  {
+    "root": "أمد",
+    "rank": 837,
+    "count": 4,
+    "coverage": 96.95
+  },
+  {
+    "root": "بدع",
+    "rank": 838,
+    "count": 4,
+    "coverage": 96.95
+  },
+  {
+    "root": "بول",
+    "rank": 839,
+    "count": 4,
+    "coverage": 96.96
+  },
+  {
+    "root": "تبب",
+    "rank": 840,
+    "count": 4,
+    "coverage": 96.97
+  },
+  {
+    "root": "جدر",
+    "rank": 841,
+    "count": 4,
+    "coverage": 96.98
+  },
+  {
+    "root": "جرح",
+    "rank": 842,
+    "count": 4,
+    "coverage": 96.99
+  },
+  {
+    "root": "جسد",
+    "rank": 843,
+    "count": 4,
+    "coverage": 96.99
+  },
+  {
+    "root": "جهز",
+    "rank": 844,
+    "count": 4,
+    "coverage": 97
+  },
+  {
+    "root": "حمأ",
+    "rank": 845,
+    "count": 4,
+    "coverage": 97.01
+  },
+  {
+    "root": "حيض",
+    "rank": 846,
+    "count": 4,
+    "coverage": 97.02
+  },
+  {
+    "root": "خرق",
+    "rank": 847,
+    "count": 4,
+    "coverage": 97.03
+  },
+  {
+    "root": "خسأ",
+    "rank": 848,
+    "count": 4,
+    "coverage": 97.03
+  },
+  {
+    "root": "خصص",
+    "rank": 849,
+    "count": 4,
+    "coverage": 97.04
+  },
+  {
+    "root": "خفض",
+    "rank": 850,
+    "count": 4,
+    "coverage": 97.05
+  },
+  {
+    "root": "دحر",
+    "rank": 851,
+    "count": 4,
+    "coverage": 97.06
+  },
+  {
+    "root": "دحض",
+    "rank": 852,
+    "count": 4,
+    "coverage": 97.07
+  },
+  {
+    "root": "دخر",
+    "rank": 853,
+    "count": 4,
+    "coverage": 97.07
+  },
+  {
+    "root": "درر",
+    "rank": 854,
+    "count": 4,
+    "coverage": 97.08
+  },
+  {
+    "root": "دلو",
+    "rank": 855,
+    "count": 4,
+    "coverage": 97.09
+  },
+  {
+    "root": "رتل",
+    "rank": 856,
+    "count": 4,
+    "coverage": 97.1
+  },
+  {
+    "root": "رحب",
+    "rank": 857,
+    "count": 4,
+    "coverage": 97.11
+  },
+  {
+    "root": "رحل",
+    "rank": 858,
+    "count": 4,
+    "coverage": 97.11
+  },
+  {
+    "root": "رذل",
+    "rank": 859,
+    "count": 4,
+    "coverage": 97.12
+  },
+  {
+    "root": "رقي",
+    "rank": 860,
+    "count": 4,
+    "coverage": 97.13
+  },
+  {
+    "root": "ركن",
+    "rank": 861,
+    "count": 4,
+    "coverage": 97.14
+  },
+  {
+    "root": "زخرف",
+    "rank": 862,
+    "count": 4,
+    "coverage": 97.15
+  },
+  {
+    "root": "زلل",
+    "rank": 863,
+    "count": 4,
+    "coverage": 97.15
+  },
+  {
+    "root": "زول",
+    "rank": 864,
+    "count": 4,
+    "coverage": 97.16
+  },
+  {
+    "root": "سجل",
+    "rank": 865,
+    "count": 4,
+    "coverage": 97.17
+  },
+  {
+    "root": "سحت",
+    "rank": 866,
+    "count": 4,
+    "coverage": 97.18
+  },
+  {
+    "root": "سخط",
+    "rank": 867,
+    "count": 4,
+    "coverage": 97.19
+  },
+  {
+    "root": "سدر",
+    "rank": 868,
+    "count": 4,
+    "coverage": 97.19
+  },
+  {
+    "root": "سرب",
+    "rank": 869,
+    "count": 4,
+    "coverage": 97.2
+  },
+  {
+    "root": "سرج",
+    "rank": 870,
+    "count": 4,
+    "coverage": 97.21
+  },
+  {
+    "root": "سفح",
+    "rank": 871,
+    "count": 4,
+    "coverage": 97.22
+  },
+  {
+    "root": "سفن",
+    "rank": 872,
+    "count": 4,
+    "coverage": 97.22
+  },
+  {
+    "root": "سقف",
+    "rank": 873,
+    "count": 4,
+    "coverage": 97.23
+  },
+  {
+    "root": "سلح",
+    "rank": 874,
+    "count": 4,
+    "coverage": 97.24
+  },
+  {
+    "root": "سمر",
+    "rank": 875,
+    "count": 4,
+    "coverage": 97.25
+  },
+  {
+    "root": "سمم",
+    "rank": 876,
+    "count": 4,
+    "coverage": 97.26
+  },
+  {
+    "root": "سمن",
+    "rank": 877,
+    "count": 4,
+    "coverage": 97.26
+  },
+  {
+    "root": "سول",
+    "rank": 878,
+    "count": 4,
+    "coverage": 97.27
+  },
+  {
+    "root": "سيل",
+    "rank": 879,
+    "count": 4,
+    "coverage": 97.28
+  },
+  {
+    "root": "شأن",
+    "rank": 880,
+    "count": 4,
+    "coverage": 97.29
+  },
+  {
+    "root": "شور",
+    "rank": 881,
+    "count": 4,
+    "coverage": 97.3
+  },
+  {
+    "root": "شيخ",
+    "rank": 882,
+    "count": 4,
+    "coverage": 97.3
+  },
+  {
+    "root": "صرح",
+    "rank": 883,
+    "count": 4,
+    "coverage": 97.31
+  },
+  {
+    "root": "صلصل",
+    "rank": 884,
+    "count": 4,
+    "coverage": 97.32
+  },
+  {
+    "root": "طبق",
+    "rank": 885,
+    "count": 4,
+    "coverage": 97.33
+  },
+  {
+    "root": "طفل",
+    "rank": 886,
+    "count": 4,
+    "coverage": 97.34
+  },
+  {
+    "root": "طلب",
+    "rank": 887,
+    "count": 4,
+    "coverage": 97.34
+  },
+  {
+    "root": "طوق",
+    "rank": 888,
+    "count": 4,
+    "coverage": 97.35
+  },
+  {
+    "root": "عجم",
+    "rank": 889,
+    "count": 4,
+    "coverage": 97.36
+  },
+  {
+    "root": "عفف",
+    "rank": 890,
+    "count": 4,
+    "coverage": 97.37
+  },
+  {
+    "root": "عقم",
+    "rank": 891,
+    "count": 4,
+    "coverage": 97.38
+  },
+  {
+    "root": "عور",
+    "rank": 892,
+    "count": 4,
+    "coverage": 97.38
+  },
+  {
+    "root": "غسق",
+    "rank": 893,
+    "count": 4,
+    "coverage": 97.39
+  },
+  {
+    "root": "غسل",
+    "rank": 894,
+    "count": 4,
+    "coverage": 97.4
+  },
+  {
+    "root": "غضض",
+    "rank": 895,
+    "count": 4,
+    "coverage": 97.41
+  },
+  {
+    "root": "غمر",
+    "rank": 896,
+    "count": 4,
+    "coverage": 97.42
+  },
+  {
+    "root": "غور",
+    "rank": 897,
+    "count": 4,
+    "coverage": 97.42
+  },
+  {
+    "root": "غيث",
+    "rank": 898,
+    "count": 4,
+    "coverage": 97.43
+  },
+  {
+    "root": "فشل",
+    "rank": 899,
+    "count": 4,
+    "coverage": 97.44
+  },
+  {
+    "root": "فلق",
+    "rank": 900,
+    "count": 4,
+    "coverage": 97.45
+  },
+  {
+    "root": "فور",
+    "rank": 901,
+    "count": 4,
+    "coverage": 97.46
+  },
+  {
+    "root": "قلد",
+    "rank": 902,
+    "count": 4,
+    "coverage": 97.46
+  },
+  {
+    "root": "قلم",
+    "rank": 903,
+    "count": 4,
+    "coverage": 97.47
+  },
+  {
+    "root": "قنطر",
+    "rank": 904,
+    "count": 4,
+    "coverage": 97.48
+  },
+  {
+    "root": "كرب",
+    "rank": 905,
+    "count": 4,
+    "coverage": 97.49
+  },
+  {
+    "root": "كعب",
+    "rank": 906,
+    "count": 4,
+    "coverage": 97.5
+  },
+  {
+    "root": "كوب",
+    "rank": 907,
+    "count": 4,
+    "coverage": 97.5
+  },
+  {
+    "root": "لجج",
+    "rank": 908,
+    "count": 4,
+    "coverage": 97.51
+  },
+  {
+    "root": "لمز",
+    "rank": 909,
+    "count": 4,
+    "coverage": 97.52
+  },
+  {
+    "root": "مجد",
+    "rank": 910,
+    "count": 4,
+    "coverage": 97.53
+  },
+  {
+    "root": "مزق",
+    "rank": 911,
+    "count": 4,
+    "coverage": 97.54
+  },
+  {
+    "root": "مهن",
+    "rank": 912,
+    "count": 4,
+    "coverage": 97.54
+  },
+  {
+    "root": "ميز",
+    "rank": 913,
+    "count": 4,
+    "coverage": 97.55
+  },
+  {
+    "root": "نحت",
+    "rank": 914,
+    "count": 4,
+    "coverage": 97.56
+  },
+  {
+    "root": "نسخ",
+    "rank": 915,
+    "count": 4,
+    "coverage": 97.57
+  },
+  {
+    "root": "نسل",
+    "rank": 916,
+    "count": 4,
+    "coverage": 97.57
+  },
+  {
+    "root": "نصي",
+    "rank": 917,
+    "count": 4,
+    "coverage": 97.58
+  },
+  {
+    "root": "نعج",
+    "rank": 918,
+    "count": 4,
+    "coverage": 97.59
+  },
+  {
+    "root": "نفل",
+    "rank": 919,
+    "count": 4,
+    "coverage": 97.6
+  },
+  {
+    "root": "نقر",
+    "rank": 920,
+    "count": 4,
+    "coverage": 97.61
+  },
+  {
+    "root": "نمل",
+    "rank": 921,
+    "count": 4,
+    "coverage": 97.61
+  },
+  {
+    "root": "هات",
+    "rank": 922,
+    "count": 4,
+    "coverage": 97.62
+  },
+  {
+    "root": "هنأ",
+    "rank": 923,
+    "count": 4,
+    "coverage": 97.63
+  },
+  {
+    "root": "هيأ",
+    "rank": 924,
+    "count": 4,
+    "coverage": 97.64
+  },
+  {
+    "root": "ودع",
+    "rank": 925,
+    "count": 4,
+    "coverage": 97.65
+  },
+  {
+    "root": "ورق",
+    "rank": 926,
+    "count": 4,
+    "coverage": 97.65
+  },
+  {
+    "root": "وفق",
+    "rank": 927,
+    "count": 4,
+    "coverage": 97.66
+  },
+  {
+    "root": "وقف",
+    "rank": 928,
+    "count": 4,
+    "coverage": 97.67
+  },
+  {
+    "root": "يبس",
+    "rank": 929,
+    "count": 4,
+    "coverage": 97.68
+  },
+  {
+    "root": "أبل",
+    "rank": 930,
+    "count": 3,
+    "coverage": 97.68
+  },
+  {
+    "root": "أجج",
+    "rank": 931,
+    "count": 3,
+    "coverage": 97.69
+  },
+  {
+    "root": "أزف",
+    "rank": 932,
+    "count": 3,
+    "coverage": 97.7
+  },
+  {
+    "root": "أسس",
+    "rank": 933,
+    "count": 3,
+    "coverage": 97.7
+  },
+  {
+    "root": "أصر",
+    "rank": 934,
+    "count": 3,
+    "coverage": 97.71
+  },
+  {
+    "root": "أفف",
+    "rank": 935,
+    "count": 3,
+    "coverage": 97.71
+  },
+  {
+    "root": "أفق",
+    "rank": 936,
+    "count": 3,
+    "coverage": 97.72
+  },
+  {
+    "root": "أنف",
+    "rank": 937,
+    "count": 3,
+    "coverage": 97.73
+  },
+  {
+    "root": "بذر",
+    "rank": 938,
+    "count": 3,
+    "coverage": 97.73
+  },
+  {
+    "root": "برح",
+    "rank": 939,
+    "count": 3,
+    "coverage": 97.74
+  },
+  {
+    "root": "برزخ",
+    "rank": 940,
+    "count": 3,
+    "coverage": 97.74
+  },
+  {
+    "root": "بهج",
+    "rank": 941,
+    "count": 3,
+    "coverage": 97.75
+  },
+  {
+    "root": "بهم",
+    "rank": 942,
+    "count": 3,
+    "coverage": 97.76
+  },
+  {
+    "root": "ثلل",
+    "rank": 943,
+    "count": 3,
+    "coverage": 97.76
+  },
+  {
+    "root": "جأر",
+    "rank": 944,
+    "count": 3,
+    "coverage": 97.77
+  },
+  {
+    "root": "جثو",
+    "rank": 945,
+    "count": 3,
+    "coverage": 97.77
+  },
+  {
+    "root": "جدث",
+    "rank": 946,
+    "count": 3,
+    "coverage": 97.78
+  },
+  {
+    "root": "جذع",
+    "rank": 947,
+    "count": 3,
+    "coverage": 97.79
+  },
+  {
+    "root": "جزأ",
+    "rank": 948,
+    "count": 3,
+    "coverage": 97.79
+  },
+  {
+    "root": "جيب",
+    "rank": 949,
+    "count": 3,
+    "coverage": 97.8
+  },
+  {
+    "root": "حدق",
+    "rank": 950,
+    "count": 3,
+    "coverage": 97.8
+  },
+  {
+    "root": "حرض",
+    "rank": 951,
+    "count": 3,
+    "coverage": 97.81
+  },
+  {
+    "root": "حضض",
+    "rank": 952,
+    "count": 3,
+    "coverage": 97.82
+  },
+  {
+    "root": "حفو",
+    "rank": 953,
+    "count": 3,
+    "coverage": 97.82
+  },
+  {
+    "root": "حلق",
+    "rank": 954,
+    "count": 3,
+    "coverage": 97.83
+  },
+  {
+    "root": "حوج",
+    "rank": 955,
+    "count": 3,
+    "coverage": 97.83
+  },
+  {
+    "root": "خبت",
+    "rank": 956,
+    "count": 3,
+    "coverage": 97.84
+  },
+  {
+    "root": "خذل",
+    "rank": 957,
+    "count": 3,
+    "coverage": 97.85
+  },
+  {
+    "root": "خفت",
+    "rank": 958,
+    "count": 3,
+    "coverage": 97.85
+  },
+  {
+    "root": "خيط",
+    "rank": 959,
+    "count": 3,
+    "coverage": 97.86
+  },
+  {
+    "root": "دعع",
+    "rank": 960,
+    "count": 3,
+    "coverage": 97.86
+  },
+  {
+    "root": "ذأب",
+    "rank": 961,
+    "count": 3,
+    "coverage": 97.87
+  },
+  {
+    "root": "ذرو",
+    "rank": 962,
+    "count": 3,
+    "coverage": 97.88
+  },
+  {
+    "root": "ذقن",
+    "rank": 963,
+    "count": 3,
+    "coverage": 97.88
+  },
+  {
+    "root": "ردف",
+    "rank": 964,
+    "count": 3,
+    "coverage": 97.89
+  },
+  {
+    "root": "رغد",
+    "rank": 965,
+    "count": 3,
+    "coverage": 97.89
+  },
+  {
+    "root": "رقم",
+    "rank": 966,
+    "count": 3,
+    "coverage": 97.9
+  },
+  {
+    "root": "ركض",
+    "rank": 967,
+    "count": 3,
+    "coverage": 97.91
+  },
+  {
+    "root": "ركم",
+    "rank": 968,
+    "count": 3,
+    "coverage": 97.91
+  },
+  {
+    "root": "رمن",
+    "rank": 969,
+    "count": 3,
+    "coverage": 97.92
+  },
+  {
+    "root": "رهط",
+    "rank": 970,
+    "count": 3,
+    "coverage": 97.92
+  },
+  {
+    "root": "رهن",
+    "rank": 971,
+    "count": 3,
+    "coverage": 97.93
+  },
+  {
+    "root": "روغ",
+    "rank": 972,
+    "count": 3,
+    "coverage": 97.94
+  },
+  {
+    "root": "زبد",
+    "rank": 973,
+    "count": 3,
+    "coverage": 97.94
+  },
+  {
+    "root": "زجو",
+    "rank": 974,
+    "count": 3,
+    "coverage": 97.95
+  },
+  {
+    "root": "زفر",
+    "rank": 975,
+    "count": 3,
+    "coverage": 97.95
+  },
+  {
+    "root": "زقم",
+    "rank": 976,
+    "count": 3,
+    "coverage": 97.96
+  },
+  {
+    "root": "سأم",
+    "rank": 977,
+    "count": 3,
+    "coverage": 97.96
+  },
+  {
+    "root": "ستر",
+    "rank": 978,
+    "count": 3,
+    "coverage": 97.97
+  },
+  {
+    "root": "سجر",
+    "rank": 979,
+    "count": 3,
+    "coverage": 97.98
+  },
+  {
+    "root": "سربل",
+    "rank": 980,
+    "count": 3,
+    "coverage": 97.98
+  },
+  {
+    "root": "سلخ",
+    "rank": 981,
+    "count": 3,
+    "coverage": 97.99
+  },
+  {
+    "root": "سلسل",
+    "rank": 982,
+    "count": 3,
+    "coverage": 97.99
+  },
+  {
+    "root": "سلل",
+    "rank": 983,
+    "count": 3,
+    "coverage": 98
+  },
+  {
+    "root": "سلو",
+    "rank": 984,
+    "count": 3,
+    "coverage": 98.01
+  },
+  {
+    "root": "سوغ",
+    "rank": 985,
+    "count": 3,
+    "coverage": 98.01
+  },
+  {
+    "root": "سيح",
+    "rank": 986,
+    "count": 3,
+    "coverage": 98.02
+  },
+  {
+    "root": "شأم",
+    "rank": 987,
+    "count": 3,
+    "coverage": 98.02
+  },
+  {
+    "root": "شحن",
+    "rank": 988,
+    "count": 3,
+    "coverage": 98.03
+  },
+  {
+    "root": "شطط",
+    "rank": 989,
+    "count": 3,
+    "coverage": 98.04
+  },
+  {
+    "root": "شكو",
+    "rank": 990,
+    "count": 3,
+    "coverage": 98.04
+  },
+  {
+    "root": "شنأ",
+    "rank": 991,
+    "count": 3,
+    "coverage": 98.05
+  },
+  {
+    "root": "شيب",
+    "rank": 992,
+    "count": 3,
+    "coverage": 98.05
+  },
+  {
+    "root": "صبأ",
+    "rank": 993,
+    "count": 3,
+    "coverage": 98.06
+  },
+  {
+    "root": "صبغ",
+    "rank": 994,
+    "count": 3,
+    "coverage": 98.07
+  },
+  {
+    "root": "صبو",
+    "rank": 995,
+    "count": 3,
+    "coverage": 98.07
+  },
+  {
+    "root": "صخر",
+    "rank": 996,
+    "count": 3,
+    "coverage": 98.08
+  },
+  {
+    "root": "صرصر",
+    "rank": 997,
+    "count": 3,
+    "coverage": 98.08
+  },
+  {
+    "root": "صرم",
+    "rank": 998,
+    "count": 3,
+    "coverage": 98.09
+  },
+  {
+    "root": "ضجع",
+    "rank": 999,
+    "count": 3,
+    "coverage": 98.1
+  },
+  {
+    "root": "ضغث",
+    "rank": 1000,
+    "count": 3,
+    "coverage": 98.1
+  },
+  {
+    "root": "طفأ",
+    "rank": 1001,
+    "count": 3,
+    "coverage": 98.11
+  },
+  {
+    "root": "طفق",
+    "rank": 1002,
+    "count": 3,
+    "coverage": 98.11
+  },
+  {
+    "root": "ظمأ",
+    "rank": 1003,
+    "count": 3,
+    "coverage": 98.12
+  },
+  {
+    "root": "عبس",
+    "rank": 1004,
+    "count": 3,
+    "coverage": 98.13
+  },
+  {
+    "root": "عرو",
+    "rank": 1005,
+    "count": 3,
+    "coverage": 98.13
+  },
+  {
+    "root": "عري",
+    "rank": 1006,
+    "count": 3,
+    "coverage": 98.14
+  },
+  {
+    "root": "عزر",
+    "rank": 1007,
+    "count": 3,
+    "coverage": 98.14
+  },
+  {
+    "root": "عير",
+    "rank": 1008,
+    "count": 3,
+    "coverage": 98.15
+  },
+  {
+    "root": "فتر",
+    "rank": 1009,
+    "count": 3,
+    "coverage": 98.16
+  },
+  {
+    "root": "فتل",
+    "rank": 1010,
+    "count": 3,
+    "coverage": 98.16
+  },
+  {
+    "root": "فجج",
+    "rank": 1011,
+    "count": 3,
+    "coverage": 98.17
+  },
+  {
+    "root": "فرت",
+    "rank": 1012,
+    "count": 3,
+    "coverage": 98.17
+  },
+  {
+    "root": "فزز",
+    "rank": 1013,
+    "count": 3,
+    "coverage": 98.18
+  },
+  {
+    "root": "فسح",
+    "rank": 1014,
+    "count": 3,
+    "coverage": 98.19
+  },
+  {
+    "root": "فقد",
+    "rank": 1015,
+    "count": 3,
+    "coverage": 98.19
+  },
+  {
+    "root": "قبس",
+    "rank": 1016,
+    "count": 3,
+    "coverage": 98.2
+  },
+  {
+    "root": "قرح",
+    "rank": 1017,
+    "count": 3,
+    "coverage": 98.2
+  },
+  {
+    "root": "قرد",
+    "rank": 1018,
+    "count": 3,
+    "coverage": 98.21
+  },
+  {
+    "root": "كبت",
+    "rank": 1019,
+    "count": 3,
+    "coverage": 98.22
+  },
+  {
+    "root": "كور",
+    "rank": 1020,
+    "count": 3,
+    "coverage": 98.22
+  },
+  {
+    "root": "لجأ",
+    "rank": 1021,
+    "count": 3,
+    "coverage": 98.23
+  },
+  {
+    "root": "لذذ",
+    "rank": 1022,
+    "count": 3,
+    "coverage": 98.23
+  },
+  {
+    "root": "لفت",
+    "rank": 1023,
+    "count": 3,
+    "coverage": 98.24
+  },
+  {
+    "root": "لفف",
+    "rank": 1024,
+    "count": 3,
+    "coverage": 98.25
+  },
+  {
+    "root": "لفو",
+    "rank": 1025,
+    "count": 3,
+    "coverage": 98.25
+  },
+  {
+    "root": "لقف",
+    "rank": 1026,
+    "count": 3,
+    "coverage": 98.26
+  },
+  {
+    "root": "لهب",
+    "rank": 1027,
+    "count": 3,
+    "coverage": 98.26
+  },
+  {
+    "root": "متن",
+    "rank": 1028,
+    "count": 3,
+    "coverage": 98.27
+  },
+  {
+    "root": "محو",
+    "rank": 1029,
+    "count": 3,
+    "coverage": 98.28
+  },
+  {
+    "root": "مرح",
+    "rank": 1030,
+    "count": 3,
+    "coverage": 98.28
+  },
+  {
+    "root": "مزج",
+    "rank": 1031,
+    "count": 3,
+    "coverage": 98.29
+  },
+  {
+    "root": "مضغ",
+    "rank": 1032,
+    "count": 3,
+    "coverage": 98.29
+  },
+  {
+    "root": "مور",
+    "rank": 1033,
+    "count": 3,
+    "coverage": 98.3
+  },
+  {
+    "root": "نأي",
+    "rank": 1034,
+    "count": 3,
+    "coverage": 98.31
+  },
+  {
+    "root": "نثر",
+    "rank": 1035,
+    "count": 3,
+    "coverage": 98.31
+  },
+  {
+    "root": "نحس",
+    "rank": 1036,
+    "count": 3,
+    "coverage": 98.32
+  },
+  {
+    "root": "نسب",
+    "rank": 1037,
+    "count": 3,
+    "coverage": 98.32
+  },
+  {
+    "root": "نضد",
+    "rank": 1038,
+    "count": 3,
+    "coverage": 98.33
+  },
+  {
+    "root": "نضر",
+    "rank": 1039,
+    "count": 3,
+    "coverage": 98.33
+  },
+  {
+    "root": "نفذ",
+    "rank": 1040,
+    "count": 3,
+    "coverage": 98.34
+  },
+  {
+    "root": "نقب",
+    "rank": 1041,
+    "count": 3,
+    "coverage": 98.35
+  },
+  {
+    "root": "نكس",
+    "rank": 1042,
+    "count": 3,
+    "coverage": 98.35
+  },
+  {
+    "root": "نكف",
+    "rank": 1043,
+    "count": 3,
+    "coverage": 98.36
+  },
+  {
+    "root": "هزم",
+    "rank": 1044,
+    "count": 3,
+    "coverage": 98.36
+  },
+  {
+    "root": "هطع",
+    "rank": 1045,
+    "count": 3,
+    "coverage": 98.37
+  },
+  {
+    "root": "همز",
+    "rank": 1046,
+    "count": 3,
+    "coverage": 98.38
+  },
+  {
+    "root": "وتد",
+    "rank": 1047,
+    "count": 3,
+    "coverage": 98.38
+  },
+  {
+    "root": "وتر",
+    "rank": 1048,
+    "count": 3,
+    "coverage": 98.39
+  },
+  {
+    "root": "وثن",
+    "rank": 1049,
+    "count": 3,
+    "coverage": 98.39
+  },
+  {
+    "root": "وجس",
+    "rank": 1050,
+    "count": 3,
+    "coverage": 98.4
+  },
+  {
+    "root": "وصد",
+    "rank": 1051,
+    "count": 3,
+    "coverage": 98.41
+  },
+  {
+    "root": "أثث",
+    "rank": 1052,
+    "count": 2,
+    "coverage": 98.41
+  },
+  {
+    "root": "أرب",
+    "rank": 1053,
+    "count": 2,
+    "coverage": 98.41
+  },
+  {
+    "root": "أزر",
+    "rank": 1054,
+    "count": 2,
+    "coverage": 98.42
+  },
+  {
+    "root": "أزز",
+    "rank": 1055,
+    "count": 2,
+    "coverage": 98.42
+  },
+  {
+    "root": "أشر",
+    "rank": 1056,
+    "count": 2,
+    "coverage": 98.43
+  },
+  {
+    "root": "ألل",
+    "rank": 1057,
+    "count": 2,
+    "coverage": 98.43
+  },
+  {
+    "root": "أمل",
+    "rank": 1058,
+    "count": 2,
+    "coverage": 98.43
+  },
+  {
+    "root": "أمو",
+    "rank": 1059,
+    "count": 2,
+    "coverage": 98.44
+  },
+  {
+    "root": "أوه",
+    "rank": 1060,
+    "count": 2,
+    "coverage": 98.44
+  },
+  {
+    "root": "بتل",
+    "rank": 1061,
+    "count": 2,
+    "coverage": 98.45
+  },
+  {
+    "root": "بخع",
+    "rank": 1062,
+    "count": 2,
+    "coverage": 98.45
+  },
+  {
+    "root": "بدن",
+    "rank": 1063,
+    "count": 2,
+    "coverage": 98.45
+  },
+  {
+    "root": "برص",
+    "rank": 1064,
+    "count": 2,
+    "coverage": 98.46
+  },
+  {
+    "root": "برم",
+    "rank": 1065,
+    "count": 2,
+    "coverage": 98.46
+  },
+  {
+    "root": "بزغ",
+    "rank": 1066,
+    "count": 2,
+    "coverage": 98.47
+  },
+  {
+    "root": "بسر",
+    "rank": 1067,
+    "count": 2,
+    "coverage": 98.47
+  },
+  {
+    "root": "بسس",
+    "rank": 1068,
+    "count": 2,
+    "coverage": 98.47
+  },
+  {
+    "root": "بسل",
+    "rank": 1069,
+    "count": 2,
+    "coverage": 98.48
+  },
+  {
+    "root": "بطر",
+    "rank": 1070,
+    "count": 2,
+    "coverage": 98.48
+  },
+  {
+    "root": "بعثر",
+    "rank": 1071,
+    "count": 2,
+    "coverage": 98.49
+  },
+  {
+    "root": "بعر",
+    "rank": 1072,
+    "count": 2,
+    "coverage": 98.49
+  },
+  {
+    "root": "بنن",
+    "rank": 1073,
+    "count": 2,
+    "coverage": 98.49
+  },
+  {
+    "root": "تور",
+    "rank": 1074,
+    "count": 2,
+    "coverage": 98.5
+  },
+  {
+    "root": "ثخن",
+    "rank": 1075,
+    "count": 2,
+    "coverage": 98.5
+  },
+  {
+    "root": "ثعب",
+    "rank": 1076,
+    "count": 2,
+    "coverage": 98.51
+  },
+  {
+    "root": "ثقب",
+    "rank": 1077,
+    "count": 2,
+    "coverage": 98.51
+  },
+  {
+    "root": "جبب",
+    "rank": 1078,
+    "count": 2,
+    "coverage": 98.51
+  },
+  {
+    "root": "جذذ",
+    "rank": 1079,
+    "count": 2,
+    "coverage": 98.52
+  },
+  {
+    "root": "جرد",
+    "rank": 1080,
+    "count": 2,
+    "coverage": 98.52
+  },
+  {
+    "root": "جرز",
+    "rank": 1081,
+    "count": 2,
+    "coverage": 98.53
+  },
+  {
+    "root": "جزع",
+    "rank": 1082,
+    "count": 2,
+    "coverage": 98.53
+  },
+  {
+    "root": "جسم",
+    "rank": 1083,
+    "count": 2,
+    "coverage": 98.53
+  },
+  {
+    "root": "جلب",
+    "rank": 1084,
+    "count": 2,
+    "coverage": 98.54
+  },
+  {
+    "root": "جلل",
+    "rank": 1085,
+    "count": 2,
+    "coverage": 98.54
+  },
+  {
+    "root": "جنف",
+    "rank": 1086,
+    "count": 2,
+    "coverage": 98.55
+  },
+  {
+    "root": "جني",
+    "rank": 1087,
+    "count": 2,
+    "coverage": 98.55
+  },
+  {
+    "root": "جود",
+    "rank": 1088,
+    "count": 2,
+    "coverage": 98.55
+  },
+  {
+    "root": "حبس",
+    "rank": 1089,
+    "count": 2,
+    "coverage": 98.56
+  },
+  {
+    "root": "حجز",
+    "rank": 1090,
+    "count": 2,
+    "coverage": 98.56
+  },
+  {
+    "root": "حطب",
+    "rank": 1091,
+    "count": 2,
+    "coverage": 98.57
+  },
+  {
+    "root": "حطط",
+    "rank": 1092,
+    "count": 2,
+    "coverage": 98.57
+  },
+  {
+    "root": "حظر",
+    "rank": 1093,
+    "count": 2,
+    "coverage": 98.57
+  },
+  {
+    "root": "حفر",
+    "rank": 1094,
+    "count": 2,
+    "coverage": 98.58
+  },
+  {
+    "root": "حفف",
+    "rank": 1095,
+    "count": 2,
+    "coverage": 98.58
+  },
+  {
+    "root": "حقب",
+    "rank": 1096,
+    "count": 2,
+    "coverage": 98.59
+  },
+  {
+    "root": "حنث",
+    "rank": 1097,
+    "count": 2,
+    "coverage": 98.59
+  },
+  {
+    "root": "حنجر",
+    "rank": 1098,
+    "count": 2,
+    "coverage": 98.59
+  },
+  {
+    "root": "حوذ",
+    "rank": 1099,
+    "count": 2,
+    "coverage": 98.6
+  },
+  {
+    "root": "حوش",
+    "rank": 1100,
+    "count": 2,
+    "coverage": 98.6
+  },
+  {
+    "root": "حوي",
+    "rank": 1101,
+    "count": 2,
+    "coverage": 98.61
+  },
+  {
+    "root": "خبل",
+    "rank": 1102,
+    "count": 2,
+    "coverage": 98.61
+  },
+  {
+    "root": "خدد",
+    "rank": 1103,
+    "count": 2,
+    "coverage": 98.61
+  },
+  {
+    "root": "خدن",
+    "rank": 1104,
+    "count": 2,
+    "coverage": 98.62
+  },
+  {
+    "root": "خرب",
+    "rank": 1105,
+    "count": 2,
+    "coverage": 98.62
+  },
+  {
+    "root": "خردل",
+    "rank": 1106,
+    "count": 2,
+    "coverage": 98.63
+  },
+  {
+    "root": "خصف",
+    "rank": 1107,
+    "count": 2,
+    "coverage": 98.63
+  },
+  {
+    "root": "خضع",
+    "rank": 1108,
+    "count": 2,
+    "coverage": 98.63
+  },
+  {
+    "root": "خمد",
+    "rank": 1109,
+    "count": 2,
+    "coverage": 98.64
+  },
+  {
+    "root": "خمص",
+    "rank": 1110,
+    "count": 2,
+    "coverage": 98.64
+  },
+  {
+    "root": "خنس",
+    "rank": 1111,
+    "count": 2,
+    "coverage": 98.65
+  },
+  {
+    "root": "خور",
+    "rank": 1112,
+    "count": 2,
+    "coverage": 98.65
+  },
+  {
+    "root": "دخن",
+    "rank": 1113,
+    "count": 2,
+    "coverage": 98.65
+  },
+  {
+    "root": "دمع",
+    "rank": 1114,
+    "count": 2,
+    "coverage": 98.66
+  },
+  {
+    "root": "دهر",
+    "rank": 1115,
+    "count": 2,
+    "coverage": 98.66
+  },
+  {
+    "root": "دول",
+    "rank": 1116,
+    "count": 2,
+    "coverage": 98.67
+  },
+  {
+    "root": "ذبب",
+    "rank": 1117,
+    "count": 2,
+    "coverage": 98.67
+  },
+  {
+    "root": "رجج",
+    "rank": 1118,
+    "count": 2,
+    "coverage": 98.67
+  },
+  {
+    "root": "رسخ",
+    "rank": 1119,
+    "count": 2,
+    "coverage": 98.68
+  },
+  {
+    "root": "رسس",
+    "rank": 1120,
+    "count": 2,
+    "coverage": 98.68
+  },
+  {
+    "root": "رطب",
+    "rank": 1121,
+    "count": 2,
+    "coverage": 98.69
+  },
+  {
+    "root": "رعد",
+    "rank": 1122,
+    "count": 2,
+    "coverage": 98.69
+  },
+  {
+    "root": "رفت",
+    "rank": 1123,
+    "count": 2,
+    "coverage": 98.69
+  },
+  {
+    "root": "رفث",
+    "rank": 1124,
+    "count": 2,
+    "coverage": 98.7
+  },
+  {
+    "root": "رفد",
+    "rank": 1125,
+    "count": 2,
+    "coverage": 98.7
+  },
+  {
+    "root": "رقد",
+    "rank": 1126,
+    "count": 2,
+    "coverage": 98.7
+  },
+  {
+    "root": "ركس",
+    "rank": 1127,
+    "count": 2,
+    "coverage": 98.71
+  },
+  {
+    "root": "رمم",
+    "rank": 1128,
+    "count": 2,
+    "coverage": 98.71
+  },
+  {
+    "root": "روض",
+    "rank": 1129,
+    "count": 2,
+    "coverage": 98.72
+  },
+  {
+    "root": "زجج",
+    "rank": 1130,
+    "count": 2,
+    "coverage": 98.72
+  },
+  {
+    "root": "زحزح",
+    "rank": 1131,
+    "count": 2,
+    "coverage": 98.72
+  },
+  {
+    "root": "زلق",
+    "rank": 1132,
+    "count": 2,
+    "coverage": 98.73
+  },
+  {
+    "root": "زلم",
+    "rank": 1133,
+    "count": 2,
+    "coverage": 98.73
+  },
+  {
+    "root": "زمر",
+    "rank": 1134,
+    "count": 2,
+    "coverage": 98.74
+  },
+  {
+    "root": "زود",
+    "rank": 1135,
+    "count": 2,
+    "coverage": 98.74
+  },
+  {
+    "root": "سبأ",
+    "rank": 1136,
+    "count": 2,
+    "coverage": 98.74
+  },
+  {
+    "root": "سبغ",
+    "rank": 1137,
+    "count": 2,
+    "coverage": 98.75
+  },
+  {
+    "root": "سحق",
+    "rank": 1138,
+    "count": 2,
+    "coverage": 98.75
+  },
+  {
+    "root": "سرمد",
+    "rank": 1139,
+    "count": 2,
+    "coverage": 98.76
+  },
+  {
+    "root": "سعد",
+    "rank": 1140,
+    "count": 2,
+    "coverage": 98.76
+  },
+  {
+    "root": "سفك",
+    "rank": 1141,
+    "count": 2,
+    "coverage": 98.76
+  },
+  {
+    "root": "سقم",
+    "rank": 1142,
+    "count": 2,
+    "coverage": 98.77
+  },
+  {
+    "root": "سهو",
+    "rank": 1143,
+    "count": 2,
+    "coverage": 98.77
+  },
+  {
+    "root": "شخص",
+    "rank": 1144,
+    "count": 2,
+    "coverage": 98.78
+  },
+  {
+    "root": "شطأ",
+    "rank": 1145,
+    "count": 2,
+    "coverage": 98.78
+  },
+  {
+    "root": "شعب",
+    "rank": 1146,
+    "count": 2,
+    "coverage": 98.78
+  },
+  {
+    "root": "شغل",
+    "rank": 1147,
+    "count": 2,
+    "coverage": 98.79
+  },
+  {
+    "root": "شفو",
+    "rank": 1148,
+    "count": 2,
+    "coverage": 98.79
+  },
+  {
+    "root": "شكل",
+    "rank": 1149,
+    "count": 2,
+    "coverage": 98.8
+  },
+  {
+    "root": "شهق",
+    "rank": 1150,
+    "count": 2,
+    "coverage": 98.8
+  },
+  {
+    "root": "شوي",
+    "rank": 1151,
+    "count": 2,
+    "coverage": 98.8
+  },
+  {
+    "root": "شيد",
+    "rank": 1152,
+    "count": 2,
+    "coverage": 98.81
+  },
+  {
+    "root": "صبع",
+    "rank": 1153,
+    "count": 2,
+    "coverage": 98.81
+  },
+  {
+    "root": "صدي",
+    "rank": 1154,
+    "count": 2,
+    "coverage": 98.82
+  },
+  {
+    "root": "صغو",
+    "rank": 1155,
+    "count": 2,
+    "coverage": 98.82
+  },
+  {
+    "root": "صفد",
+    "rank": 1156,
+    "count": 2,
+    "coverage": 98.82
+  },
+  {
+    "root": "صنو",
+    "rank": 1157,
+    "count": 2,
+    "coverage": 98.83
+  },
+  {
+    "root": "صهر",
+    "rank": 1158,
+    "count": 2,
+    "coverage": 98.83
+  },
+  {
+    "root": "ضغن",
+    "rank": 1159,
+    "count": 2,
+    "coverage": 98.84
+  },
+  {
+    "root": "ضمم",
+    "rank": 1160,
+    "count": 2,
+    "coverage": 98.84
+  },
+  {
+    "root": "طرو",
+    "rank": 1161,
+    "count": 2,
+    "coverage": 98.84
+  },
+  {
+    "root": "طعن",
+    "rank": 1162,
+    "count": 2,
+    "coverage": 98.85
+  },
+  {
+    "root": "طمث",
+    "rank": 1163,
+    "count": 2,
+    "coverage": 98.85
+  },
+  {
+    "root": "ظفر",
+    "rank": 1164,
+    "count": 2,
+    "coverage": 98.86
+  },
+  {
+    "root": "عبث",
+    "rank": 1165,
+    "count": 2,
+    "coverage": 98.86
+  },
+  {
+    "root": "عتق",
+    "rank": 1166,
+    "count": 2,
+    "coverage": 98.86
+  },
+  {
+    "root": "عتل",
+    "rank": 1167,
+    "count": 2,
+    "coverage": 98.87
+  },
+  {
+    "root": "عثر",
+    "rank": 1168,
+    "count": 2,
+    "coverage": 98.87
+  },
+  {
+    "root": "عجف",
+    "rank": 1169,
+    "count": 2,
+    "coverage": 98.88
+  },
+  {
+    "root": "عرر",
+    "rank": 1170,
+    "count": 2,
+    "coverage": 98.88
+  },
+  {
+    "root": "عزب",
+    "rank": 1171,
+    "count": 2,
+    "coverage": 98.88
+  },
+  {
+    "root": "عضد",
+    "rank": 1172,
+    "count": 2,
+    "coverage": 98.89
+  },
+  {
+    "root": "عضض",
+    "rank": 1173,
+    "count": 2,
+    "coverage": 98.89
+  },
+  {
+    "root": "عضل",
+    "rank": 1174,
+    "count": 2,
+    "coverage": 98.9
+  },
+  {
+    "root": "عطل",
+    "rank": 1175,
+    "count": 2,
+    "coverage": 98.9
+  },
+  {
+    "root": "عنكب",
+    "rank": 1176,
+    "count": 2,
+    "coverage": 98.9
+  },
+  {
+    "root": "عهن",
+    "rank": 1177,
+    "count": 2,
+    "coverage": 98.91
+  },
+  {
+    "root": "عيل",
+    "rank": 1178,
+    "count": 2,
+    "coverage": 98.91
+  },
+  {
+    "root": "عيي",
+    "rank": 1179,
+    "count": 2,
+    "coverage": 98.92
+  },
+  {
+    "root": "غثو",
+    "rank": 1180,
+    "count": 2,
+    "coverage": 98.92
+  },
+  {
+    "root": "غدر",
+    "rank": 1181,
+    "count": 2,
+    "coverage": 98.92
+  },
+  {
+    "root": "غرو",
+    "rank": 1182,
+    "count": 2,
+    "coverage": 98.93
+  },
+  {
+    "root": "غطو",
+    "rank": 1183,
+    "count": 2,
+    "coverage": 98.93
+  },
+  {
+    "root": "غلف",
+    "rank": 1184,
+    "count": 2,
+    "coverage": 98.94
+  },
+  {
+    "root": "غلو",
+    "rank": 1185,
+    "count": 2,
+    "coverage": 98.94
+  },
+  {
+    "root": "غلي",
+    "rank": 1186,
+    "count": 2,
+    "coverage": 98.94
+  },
+  {
+    "root": "غوص",
+    "rank": 1187,
+    "count": 2,
+    "coverage": 98.95
+  },
+  {
+    "root": "غوط",
+    "rank": 1188,
+    "count": 2,
+    "coverage": 98.95
+  },
+  {
+    "root": "غيض",
+    "rank": 1189,
+    "count": 2,
+    "coverage": 98.96
+  },
+  {
+    "root": "فكك",
+    "rank": 1190,
+    "count": 2,
+    "coverage": 98.96
+  },
+  {
+    "root": "قحم",
+    "rank": 1191,
+    "count": 2,
+    "coverage": 98.96
+  },
+  {
+    "root": "قدو",
+    "rank": 1192,
+    "count": 2,
+    "coverage": 98.97
+  },
+  {
+    "root": "قرطس",
+    "rank": 1193,
+    "count": 2,
+    "coverage": 98.97
+  },
+  {
+    "root": "قسطس",
+    "rank": 1194,
+    "count": 2,
+    "coverage": 98.98
+  },
+  {
+    "root": "قطف",
+    "rank": 1195,
+    "count": 2,
+    "coverage": 98.98
+  },
+  {
+    "root": "قلي",
+    "rank": 1196,
+    "count": 2,
+    "coverage": 98.98
+  },
+  {
+    "root": "قنع",
+    "rank": 1197,
+    "count": 2,
+    "coverage": 98.99
+  },
+  {
+    "root": "قوت",
+    "rank": 1198,
+    "count": 2,
+    "coverage": 98.99
+  },
+  {
+    "root": "قوع",
+    "rank": 1199,
+    "count": 2,
+    "coverage": 99
+  },
+  {
+    "root": "قيض",
+    "rank": 1200,
+    "count": 2,
+    "coverage": 99
+  },
+  {
+    "root": "قيل",
+    "rank": 1201,
+    "count": 2,
+    "coverage": 99
+  },
+  {
+    "root": "كبب",
+    "rank": 1202,
+    "count": 2,
+    "coverage": 99.01
+  },
+  {
+    "root": "كدح",
+    "rank": 1203,
+    "count": 2,
+    "coverage": 99.01
+  },
+  {
+    "root": "كرس",
+    "rank": 1204,
+    "count": 2,
+    "coverage": 99.02
+  },
+  {
+    "root": "كسل",
+    "rank": 1205,
+    "count": 2,
+    "coverage": 99.02
+  },
+  {
+    "root": "كلو",
+    "rank": 1206,
+    "count": 2,
+    "coverage": 99.02
+  },
+  {
+    "root": "كمم",
+    "rank": 1207,
+    "count": 2,
+    "coverage": 99.03
+  },
+  {
+    "root": "كمه",
+    "rank": 1208,
+    "count": 2,
+    "coverage": 99.03
+  },
+  {
+    "root": "كهل",
+    "rank": 1209,
+    "count": 2,
+    "coverage": 99.04
+  },
+  {
+    "root": "كهن",
+    "rank": 1210,
+    "count": 2,
+    "coverage": 99.04
+  },
+  {
+    "root": "كين",
+    "rank": 1211,
+    "count": 2,
+    "coverage": 99.04
+  },
+  {
+    "root": "لبد",
+    "rank": 1212,
+    "count": 2,
+    "coverage": 99.05
+  },
+  {
+    "root": "لبن",
+    "rank": 1213,
+    "count": 2,
+    "coverage": 99.05
+  },
+  {
+    "root": "لدد",
+    "rank": 1214,
+    "count": 2,
+    "coverage": 99.06
+  },
+  {
+    "root": "لغب",
+    "rank": 1215,
+    "count": 2,
+    "coverage": 99.06
+  },
+  {
+    "root": "لقط",
+    "rank": 1216,
+    "count": 2,
+    "coverage": 99.06
+  },
+  {
+    "root": "لمح",
+    "rank": 1217,
+    "count": 2,
+    "coverage": 99.07
+  },
+  {
+    "root": "لمم",
+    "rank": 1218,
+    "count": 2,
+    "coverage": 99.07
+  },
+  {
+    "root": "لهث",
+    "rank": 1219,
+    "count": 2,
+    "coverage": 99.07
+  },
+  {
+    "root": "محص",
+    "rank": 1220,
+    "count": 2,
+    "coverage": 99.08
+  },
+  {
+    "root": "محق",
+    "rank": 1221,
+    "count": 2,
+    "coverage": 99.08
+  },
+  {
+    "root": "محن",
+    "rank": 1222,
+    "count": 2,
+    "coverage": 99.09
+  },
+  {
+    "root": "مخر",
+    "rank": 1223,
+    "count": 2,
+    "coverage": 99.09
+  },
+  {
+    "root": "ملح",
+    "rank": 1224,
+    "count": 2,
+    "coverage": 99.09
+  },
+  {
+    "root": "ملق",
+    "rank": 1225,
+    "count": 2,
+    "coverage": 99.1
+  },
+  {
+    "root": "نبع",
+    "rank": 1226,
+    "count": 2,
+    "coverage": 99.1
+  },
+  {
+    "root": "نحل",
+    "rank": 1227,
+    "count": 2,
+    "coverage": 99.11
+  },
+  {
+    "root": "نزف",
+    "rank": 1228,
+    "count": 2,
+    "coverage": 99.11
+  },
+  {
+    "root": "نسأ",
+    "rank": 1229,
+    "count": 2,
+    "coverage": 99.11
+  },
+  {
+    "root": "نشط",
+    "rank": 1230,
+    "count": 2,
+    "coverage": 99.12
+  },
+  {
+    "root": "نصت",
+    "rank": 1231,
+    "count": 2,
+    "coverage": 99.12
+  },
+  {
+    "root": "نعس",
+    "rank": 1232,
+    "count": 2,
+    "coverage": 99.13
+  },
+  {
+    "root": "نفش",
+    "rank": 1233,
+    "count": 2,
+    "coverage": 99.13
+  },
+  {
+    "root": "نكب",
+    "rank": 1234,
+    "count": 2,
+    "coverage": 99.13
+  },
+  {
+    "root": "نكص",
+    "rank": 1235,
+    "count": 2,
+    "coverage": 99.14
+  },
+  {
+    "root": "هبو",
+    "rank": 1236,
+    "count": 2,
+    "coverage": 99.14
+  },
+  {
+    "root": "هرع",
+    "rank": 1237,
+    "count": 2,
+    "coverage": 99.15
+  },
+  {
+    "root": "هشم",
+    "rank": 1238,
+    "count": 2,
+    "coverage": 99.15
+  },
+  {
+    "root": "هضم",
+    "rank": 1239,
+    "count": 2,
+    "coverage": 99.15
+  },
+  {
+    "root": "هلم",
+    "rank": 1240,
+    "count": 2,
+    "coverage": 99.16
+  },
+  {
+    "root": "همن",
+    "rank": 1241,
+    "count": 2,
+    "coverage": 99.16
+  },
+  {
+    "root": "هور",
+    "rank": 1242,
+    "count": 2,
+    "coverage": 99.17
+  },
+  {
+    "root": "هيج",
+    "rank": 1243,
+    "count": 2,
+    "coverage": 99.17
+  },
+  {
+    "root": "هيم",
+    "rank": 1244,
+    "count": 2,
+    "coverage": 99.17
+  },
+  {
+    "root": "وبق",
+    "rank": 1245,
+    "count": 2,
+    "coverage": 99.18
+  },
+  {
+    "root": "وجف",
+    "rank": 1246,
+    "count": 2,
+    "coverage": 99.18
+  },
+  {
+    "root": "ودق",
+    "rank": 1247,
+    "count": 2,
+    "coverage": 99.19
+  },
+  {
+    "root": "وسق",
+    "rank": 1248,
+    "count": 2,
+    "coverage": 99.19
+  },
+  {
+    "root": "وسل",
+    "rank": 1249,
+    "count": 2,
+    "coverage": 99.19
+  },
+  {
+    "root": "وسم",
+    "rank": 1250,
+    "count": 2,
+    "coverage": 99.2
+  },
+  {
+    "root": "وصب",
+    "rank": 1251,
+    "count": 2,
+    "coverage": 99.2
+  },
+  {
+    "root": "وطر",
+    "rank": 1252,
+    "count": 2,
+    "coverage": 99.21
+  },
+  {
+    "root": "أبب",
+    "rank": 1253,
+    "count": 1,
+    "coverage": 99.21
+  },
+  {
+    "root": "أبق",
+    "rank": 1254,
+    "count": 1,
+    "coverage": 99.21
+  },
+  {
+    "root": "أثل",
+    "rank": 1255,
+    "count": 1,
+    "coverage": 99.21
+  },
+  {
+    "root": "أدد",
+    "rank": 1256,
+    "count": 1,
+    "coverage": 99.21
+  },
+  {
+    "root": "أسن",
+    "rank": 1257,
+    "count": 1,
+    "coverage": 99.22
+  },
+  {
+    "root": "ألت",
+    "rank": 1258,
+    "count": 1,
+    "coverage": 99.22
+  },
+  {
+    "root": "أمت",
+    "rank": 1259,
+    "count": 1,
+    "coverage": 99.22
+  },
+  {
+    "root": "أنم",
+    "rank": 1260,
+    "count": 1,
+    "coverage": 99.22
+  },
+  {
+    "root": "أود",
+    "rank": 1261,
+    "count": 1,
+    "coverage": 99.22
+  },
+  {
+    "root": "أيم",
+    "rank": 1262,
+    "count": 1,
+    "coverage": 99.23
+  },
+  {
+    "root": "بأر",
+    "rank": 1263,
+    "count": 1,
+    "coverage": 99.23
+  },
+  {
+    "root": "بتر",
+    "rank": 1264,
+    "count": 1,
+    "coverage": 99.23
+  },
+  {
+    "root": "بتك",
+    "rank": 1265,
+    "count": 1,
+    "coverage": 99.23
+  },
+  {
+    "root": "بجس",
+    "rank": 1266,
+    "count": 1,
+    "coverage": 99.23
+  },
+  {
+    "root": "بحث",
+    "rank": 1267,
+    "count": 1,
+    "coverage": 99.24
+  },
+  {
+    "root": "بدر",
+    "rank": 1268,
+    "count": 1,
+    "coverage": 99.24
+  },
+  {
+    "root": "بسق",
+    "rank": 1269,
+    "count": 1,
+    "coverage": 99.24
+  },
+  {
+    "root": "بسم",
+    "rank": 1270,
+    "count": 1,
+    "coverage": 99.24
+  },
+  {
+    "root": "بصل",
+    "rank": 1271,
+    "count": 1,
+    "coverage": 99.24
+  },
+  {
+    "root": "بطأ",
+    "rank": 1272,
+    "count": 1,
+    "coverage": 99.25
+  },
+  {
+    "root": "بغل",
+    "rank": 1273,
+    "count": 1,
+    "coverage": 99.25
+  },
+  {
+    "root": "بقع",
+    "rank": 1274,
+    "count": 1,
+    "coverage": 99.25
+  },
+  {
+    "root": "بقل",
+    "rank": 1275,
+    "count": 1,
+    "coverage": 99.25
+  },
+  {
+    "root": "بلع",
+    "rank": 1276,
+    "count": 1,
+    "coverage": 99.25
+  },
+  {
+    "root": "بهل",
+    "rank": 1277,
+    "count": 1,
+    "coverage": 99.26
+  },
+  {
+    "root": "بيد",
+    "rank": 1278,
+    "count": 1,
+    "coverage": 99.26
+  },
+  {
+    "root": "ترق",
+    "rank": 1279,
+    "count": 1,
+    "coverage": 99.26
+  },
+  {
+    "root": "تعس",
+    "rank": 1280,
+    "count": 1,
+    "coverage": 99.26
+  },
+  {
+    "root": "تفث",
+    "rank": 1281,
+    "count": 1,
+    "coverage": 99.26
+  },
+  {
+    "root": "تقن",
+    "rank": 1282,
+    "count": 1,
+    "coverage": 99.27
+  },
+  {
+    "root": "تلل",
+    "rank": 1283,
+    "count": 1,
+    "coverage": 99.27
+  },
+  {
+    "root": "تين",
+    "rank": 1284,
+    "count": 1,
+    "coverage": 99.27
+  },
+  {
+    "root": "تيه",
+    "rank": 1285,
+    "count": 1,
+    "coverage": 99.27
+  },
+  {
+    "root": "ثبط",
+    "rank": 1286,
+    "count": 1,
+    "coverage": 99.27
+  },
+  {
+    "root": "ثبي",
+    "rank": 1287,
+    "count": 1,
+    "coverage": 99.28
+  },
+  {
+    "root": "ثجج",
+    "rank": 1288,
+    "count": 1,
+    "coverage": 99.28
+  },
+  {
+    "root": "ثرب",
+    "rank": 1289,
+    "count": 1,
+    "coverage": 99.28
+  },
+  {
+    "root": "ثري",
+    "rank": 1290,
+    "count": 1,
+    "coverage": 99.28
+  },
+  {
+    "root": "ثيب",
+    "rank": 1291,
+    "count": 1,
+    "coverage": 99.28
+  },
+  {
+    "root": "جبت",
+    "rank": 1292,
+    "count": 1,
+    "coverage": 99.29
+  },
+  {
+    "root": "جبن",
+    "rank": 1293,
+    "count": 1,
+    "coverage": 99.29
+  },
+  {
+    "root": "جبه",
+    "rank": 1294,
+    "count": 1,
+    "coverage": 99.29
+  },
+  {
+    "root": "جثث",
+    "rank": 1295,
+    "count": 1,
+    "coverage": 99.29
+  },
+  {
+    "root": "جذو",
+    "rank": 1296,
+    "count": 1,
+    "coverage": 99.29
+  },
+  {
+    "root": "جرر",
+    "rank": 1297,
+    "count": 1,
+    "coverage": 99.3
+  },
+  {
+    "root": "جرع",
+    "rank": 1298,
+    "count": 1,
+    "coverage": 99.3
+  },
+  {
+    "root": "جرف",
+    "rank": 1299,
+    "count": 1,
+    "coverage": 99.3
+  },
+  {
+    "root": "جسس",
+    "rank": 1300,
+    "count": 1,
+    "coverage": 99.3
+  },
+  {
+    "root": "جفأ",
+    "rank": 1301,
+    "count": 1,
+    "coverage": 99.3
+  },
+  {
+    "root": "جفن",
+    "rank": 1302,
+    "count": 1,
+    "coverage": 99.31
+  },
+  {
+    "root": "جفو",
+    "rank": 1303,
+    "count": 1,
+    "coverage": 99.31
+  },
+  {
+    "root": "جلس",
+    "rank": 1304,
+    "count": 1,
+    "coverage": 99.31
+  },
+  {
+    "root": "جمح",
+    "rank": 1305,
+    "count": 1,
+    "coverage": 99.31
+  },
+  {
+    "root": "جمد",
+    "rank": 1306,
+    "count": 1,
+    "coverage": 99.31
+  },
+  {
+    "root": "جمم",
+    "rank": 1307,
+    "count": 1,
+    "coverage": 99.32
+  },
+  {
+    "root": "جوس",
+    "rank": 1308,
+    "count": 1,
+    "coverage": 99.32
+  },
+  {
+    "root": "جوف",
+    "rank": 1309,
+    "count": 1,
+    "coverage": 99.32
+  },
+  {
+    "root": "جوو",
+    "rank": 1310,
+    "count": 1,
+    "coverage": 99.32
+  },
+  {
+    "root": "جيد",
+    "rank": 1311,
+    "count": 1,
+    "coverage": 99.32
+  },
+  {
+    "root": "حبك",
+    "rank": 1312,
+    "count": 1,
+    "coverage": 99.33
+  },
+  {
+    "root": "حتم",
+    "rank": 1313,
+    "count": 1,
+    "coverage": 99.33
+  },
+  {
+    "root": "حثث",
+    "rank": 1314,
+    "count": 1,
+    "coverage": 99.33
+  },
+  {
+    "root": "حدب",
+    "rank": 1315,
+    "count": 1,
+    "coverage": 99.33
+  },
+  {
+    "root": "حرد",
+    "rank": 1316,
+    "count": 1,
+    "coverage": 99.33
+  },
+  {
+    "root": "حرس",
+    "rank": 1317,
+    "count": 1,
+    "coverage": 99.34
+  },
+  {
+    "root": "حرك",
+    "rank": 1318,
+    "count": 1,
+    "coverage": 99.34
+  },
+  {
+    "root": "حري",
+    "rank": 1319,
+    "count": 1,
+    "coverage": 99.34
+  },
+  {
+    "root": "حسم",
+    "rank": 1320,
+    "count": 1,
+    "coverage": 99.34
+  },
+  {
+    "root": "حصحص",
+    "rank": 1321,
+    "count": 1,
+    "coverage": 99.34
+  },
+  {
+    "root": "حصل",
+    "rank": 1322,
+    "count": 1,
+    "coverage": 99.35
+  },
+  {
+    "root": "حفد",
+    "rank": 1323,
+    "count": 1,
+    "coverage": 99.35
+  },
+  {
+    "root": "حقف",
+    "rank": 1324,
+    "count": 1,
+    "coverage": 99.35
+  },
+  {
+    "root": "حنذ",
+    "rank": 1325,
+    "count": 1,
+    "coverage": 99.35
+  },
+  {
+    "root": "حنك",
+    "rank": 1326,
+    "count": 1,
+    "coverage": 99.35
+  },
+  {
+    "root": "حنن",
+    "rank": 1327,
+    "count": 1,
+    "coverage": 99.36
+  },
+  {
+    "root": "حوب",
+    "rank": 1328,
+    "count": 1,
+    "coverage": 99.36
+  },
+  {
+    "root": "حوز",
+    "rank": 1329,
+    "count": 1,
+    "coverage": 99.36
+  },
+  {
+    "root": "حيد",
+    "rank": 1330,
+    "count": 1,
+    "coverage": 99.36
+  },
+  {
+    "root": "حير",
+    "rank": 1331,
+    "count": 1,
+    "coverage": 99.36
+  },
+  {
+    "root": "حيف",
+    "rank": 1332,
+    "count": 1,
+    "coverage": 99.37
+  },
+  {
+    "root": "خبأ",
+    "rank": 1333,
+    "count": 1,
+    "coverage": 99.37
+  },
+  {
+    "root": "خبز",
+    "rank": 1334,
+    "count": 1,
+    "coverage": 99.37
+  },
+  {
+    "root": "خبط",
+    "rank": 1335,
+    "count": 1,
+    "coverage": 99.37
+  },
+  {
+    "root": "خبو",
+    "rank": 1336,
+    "count": 1,
+    "coverage": 99.37
+  },
+  {
+    "root": "ختر",
+    "rank": 1337,
+    "count": 1,
+    "coverage": 99.38
+  },
+  {
+    "root": "خرطم",
+    "rank": 1338,
+    "count": 1,
+    "coverage": 99.38
+  },
+  {
+    "root": "خشب",
+    "rank": 1339,
+    "count": 1,
+    "coverage": 99.38
+  },
+  {
+    "root": "خضد",
+    "rank": 1340,
+    "count": 1,
+    "coverage": 99.38
+  },
+  {
+    "root": "خطط",
+    "rank": 1341,
+    "count": 1,
+    "coverage": 99.38
+  },
+  {
+    "root": "خلع",
+    "rank": 1342,
+    "count": 1,
+    "coverage": 99.39
+  },
+  {
+    "root": "خمط",
+    "rank": 1343,
+    "count": 1,
+    "coverage": 99.39
+  },
+  {
+    "root": "خنق",
+    "rank": 1344,
+    "count": 1,
+    "coverage": 99.39
+  },
+  {
+    "root": "خيم",
+    "rank": 1345,
+    "count": 1,
+    "coverage": 99.39
+  },
+  {
+    "root": "دثر",
+    "rank": 1346,
+    "count": 1,
+    "coverage": 99.39
+  },
+  {
+    "root": "دحو",
+    "rank": 1347,
+    "count": 1,
+    "coverage": 99.4
+  },
+  {
+    "root": "درهم",
+    "rank": 1348,
+    "count": 1,
+    "coverage": 99.4
+  },
+  {
+    "root": "دسر",
+    "rank": 1349,
+    "count": 1,
+    "coverage": 99.4
+  },
+  {
+    "root": "دسس",
+    "rank": 1350,
+    "count": 1,
+    "coverage": 99.4
+  },
+  {
+    "root": "دسو",
+    "rank": 1351,
+    "count": 1,
+    "coverage": 99.4
+  },
+  {
+    "root": "دفأ",
+    "rank": 1352,
+    "count": 1,
+    "coverage": 99.41
+  },
+  {
+    "root": "دفق",
+    "rank": 1353,
+    "count": 1,
+    "coverage": 99.41
+  },
+  {
+    "root": "دلك",
+    "rank": 1354,
+    "count": 1,
+    "coverage": 99.41
+  },
+  {
+    "root": "دمدم",
+    "rank": 1355,
+    "count": 1,
+    "coverage": 99.41
+  },
+  {
+    "root": "دمغ",
+    "rank": 1356,
+    "count": 1,
+    "coverage": 99.41
+  },
+  {
+    "root": "دنر",
+    "rank": 1357,
+    "count": 1,
+    "coverage": 99.42
+  },
+  {
+    "root": "دهق",
+    "rank": 1358,
+    "count": 1,
+    "coverage": 99.42
+  },
+  {
+    "root": "دهم",
+    "rank": 1359,
+    "count": 1,
+    "coverage": 99.42
+  },
+  {
+    "root": "دهي",
+    "rank": 1360,
+    "count": 1,
+    "coverage": 99.42
+  },
+  {
+    "root": "ذأم",
+    "rank": 1361,
+    "count": 1,
+    "coverage": 99.42
+  },
+  {
+    "root": "ذبذب",
+    "rank": 1362,
+    "count": 1,
+    "coverage": 99.43
+  },
+  {
+    "root": "ذخر",
+    "rank": 1363,
+    "count": 1,
+    "coverage": 99.43
+  },
+  {
+    "root": "ذعن",
+    "rank": 1364,
+    "count": 1,
+    "coverage": 99.43
+  },
+  {
+    "root": "ذكو",
+    "rank": 1365,
+    "count": 1,
+    "coverage": 99.43
+  },
+  {
+    "root": "ذهل",
+    "rank": 1366,
+    "count": 1,
+    "coverage": 99.43
+  },
+  {
+    "root": "ذود",
+    "rank": 1367,
+    "count": 1,
+    "coverage": 99.44
+  },
+  {
+    "root": "ذيع",
+    "rank": 1368,
+    "count": 1,
+    "coverage": 99.44
+  },
+  {
+    "root": "ربح",
+    "rank": 1369,
+    "count": 1,
+    "coverage": 99.44
+  },
+  {
+    "root": "رتع",
+    "rank": 1370,
+    "count": 1,
+    "coverage": 99.44
+  },
+  {
+    "root": "رتق",
+    "rank": 1371,
+    "count": 1,
+    "coverage": 99.44
+  },
+  {
+    "root": "رحق",
+    "rank": 1372,
+    "count": 1,
+    "coverage": 99.44
+  },
+  {
+    "root": "رخو",
+    "rank": 1373,
+    "count": 1,
+    "coverage": 99.45
+  },
+  {
+    "root": "ردأ",
+    "rank": 1374,
+    "count": 1,
+    "coverage": 99.45
+  },
+  {
+    "root": "ردم",
+    "rank": 1375,
+    "count": 1,
+    "coverage": 99.45
+  },
+  {
+    "root": "رصص",
+    "rank": 1376,
+    "count": 1,
+    "coverage": 99.45
+  },
+  {
+    "root": "رغم",
+    "rank": 1377,
+    "count": 1,
+    "coverage": 99.45
+  },
+  {
+    "root": "رفرف",
+    "rank": 1378,
+    "count": 1,
+    "coverage": 99.46
+  },
+  {
+    "root": "رقق",
+    "rank": 1379,
+    "count": 1,
+    "coverage": 99.46
+  },
+  {
+    "root": "ركد",
+    "rank": 1380,
+    "count": 1,
+    "coverage": 99.46
+  },
+  {
+    "root": "ركز",
+    "rank": 1381,
+    "count": 1,
+    "coverage": 99.46
+  },
+  {
+    "root": "رمح",
+    "rank": 1382,
+    "count": 1,
+    "coverage": 99.46
+  },
+  {
+    "root": "رمد",
+    "rank": 1383,
+    "count": 1,
+    "coverage": 99.47
+  },
+  {
+    "root": "رمز",
+    "rank": 1384,
+    "count": 1,
+    "coverage": 99.47
+  },
+  {
+    "root": "رمض",
+    "rank": 1385,
+    "count": 1,
+    "coverage": 99.47
+  },
+  {
+    "root": "رهو",
+    "rank": 1386,
+    "count": 1,
+    "coverage": 99.47
+  },
+  {
+    "root": "روع",
+    "rank": 1387,
+    "count": 1,
+    "coverage": 99.47
+  },
+  {
+    "root": "ريش",
+    "rank": 1388,
+    "count": 1,
+    "coverage": 99.48
+  },
+  {
+    "root": "ريع",
+    "rank": 1389,
+    "count": 1,
+    "coverage": 99.48
+  },
+  {
+    "root": "رين",
+    "rank": 1390,
+    "count": 1,
+    "coverage": 99.48
+  },
+  {
+    "root": "زبن",
+    "rank": 1391,
+    "count": 1,
+    "coverage": 99.48
+  },
+  {
+    "root": "زحف",
+    "rank": 1392,
+    "count": 1,
+    "coverage": 99.48
+  },
+  {
+    "root": "زرب",
+    "rank": 1393,
+    "count": 1,
+    "coverage": 99.49
+  },
+  {
+    "root": "زرق",
+    "rank": 1394,
+    "count": 1,
+    "coverage": 99.49
+  },
+  {
+    "root": "زري",
+    "rank": 1395,
+    "count": 1,
+    "coverage": 99.49
+  },
+  {
+    "root": "زفف",
+    "rank": 1396,
+    "count": 1,
+    "coverage": 99.49
+  },
+  {
+    "root": "زمل",
+    "rank": 1397,
+    "count": 1,
+    "coverage": 99.49
+  },
+  {
+    "root": "زمهر",
+    "rank": 1398,
+    "count": 1,
+    "coverage": 99.5
+  },
+  {
+    "root": "زنم",
+    "rank": 1399,
+    "count": 1,
+    "coverage": 99.5
+  },
+  {
+    "root": "زهد",
+    "rank": 1400,
+    "count": 1,
+    "coverage": 99.5
+  },
+  {
+    "root": "زهر",
+    "rank": 1401,
+    "count": 1,
+    "coverage": 99.5
+  },
+  {
+    "root": "سجو",
+    "rank": 1402,
+    "count": 1,
+    "coverage": 99.5
+  },
+  {
+    "root": "سحل",
+    "rank": 1403,
+    "count": 1,
+    "coverage": 99.51
+  },
+  {
+    "root": "سدي",
+    "rank": 1404,
+    "count": 1,
+    "coverage": 99.51
+  },
+  {
+    "root": "سرد",
+    "rank": 1405,
+    "count": 1,
+    "coverage": 99.51
+  },
+  {
+    "root": "سردق",
+    "rank": 1406,
+    "count": 1,
+    "coverage": 99.51
+  },
+  {
+    "root": "سطح",
+    "rank": 1407,
+    "count": 1,
+    "coverage": 99.51
+  },
+  {
+    "root": "سطو",
+    "rank": 1408,
+    "count": 1,
+    "coverage": 99.52
+  },
+  {
+    "root": "سغب",
+    "rank": 1409,
+    "count": 1,
+    "coverage": 99.52
+  },
+  {
+    "root": "سفع",
+    "rank": 1410,
+    "count": 1,
+    "coverage": 99.52
+  },
+  {
+    "root": "سكب",
+    "rank": 1411,
+    "count": 1,
+    "coverage": 99.52
+  },
+  {
+    "root": "سكت",
+    "rank": 1412,
+    "count": 1,
+    "coverage": 99.52
+  },
+  {
+    "root": "سلب",
+    "rank": 1413,
+    "count": 1,
+    "coverage": 99.53
+  },
+  {
+    "root": "سلق",
+    "rank": 1414,
+    "count": 1,
+    "coverage": 99.53
+  },
+  {
+    "root": "سمد",
+    "rank": 1415,
+    "count": 1,
+    "coverage": 99.53
+  },
+  {
+    "root": "سمك",
+    "rank": 1416,
+    "count": 1,
+    "coverage": 99.53
+  },
+  {
+    "root": "سند",
+    "rank": 1417,
+    "count": 1,
+    "coverage": 99.53
+  },
+  {
+    "root": "سنم",
+    "rank": 1418,
+    "count": 1,
+    "coverage": 99.54
+  },
+  {
+    "root": "سنه",
+    "rank": 1419,
+    "count": 1,
+    "coverage": 99.54
+  },
+  {
+    "root": "سهر",
+    "rank": 1420,
+    "count": 1,
+    "coverage": 99.54
+  },
+  {
+    "root": "سهل",
+    "rank": 1421,
+    "count": 1,
+    "coverage": 99.54
+  },
+  {
+    "root": "سهم",
+    "rank": 1422,
+    "count": 1,
+    "coverage": 99.54
+  },
+  {
+    "root": "سوح",
+    "rank": 1423,
+    "count": 1,
+    "coverage": 99.55
+  },
+  {
+    "root": "سوط",
+    "rank": 1424,
+    "count": 1,
+    "coverage": 99.55
+  },
+  {
+    "root": "سيب",
+    "rank": 1425,
+    "count": 1,
+    "coverage": 99.55
+  },
+  {
+    "root": "شتو",
+    "rank": 1426,
+    "count": 1,
+    "coverage": 99.55
+  },
+  {
+    "root": "شحم",
+    "rank": 1427,
+    "count": 1,
+    "coverage": 99.55
+  },
+  {
+    "root": "شرد",
+    "rank": 1428,
+    "count": 1,
+    "coverage": 99.56
+  },
+  {
+    "root": "شرذم",
+    "rank": 1429,
+    "count": 1,
+    "coverage": 99.56
+  },
+  {
+    "root": "شرط",
+    "rank": 1430,
+    "count": 1,
+    "coverage": 99.56
+  },
+  {
+    "root": "شعل",
+    "rank": 1431,
+    "count": 1,
+    "coverage": 99.56
+  },
+  {
+    "root": "شغف",
+    "rank": 1432,
+    "count": 1,
+    "coverage": 99.56
+  },
+  {
+    "root": "شفه",
+    "rank": 1433,
+    "count": 1,
+    "coverage": 99.57
+  },
+  {
+    "root": "شكس",
+    "rank": 1434,
+    "count": 1,
+    "coverage": 99.57
+  },
+  {
+    "root": "شمت",
+    "rank": 1435,
+    "count": 1,
+    "coverage": 99.57
+  },
+  {
+    "root": "شمخ",
+    "rank": 1436,
+    "count": 1,
+    "coverage": 99.57
+  },
+  {
+    "root": "شمز",
+    "rank": 1437,
+    "count": 1,
+    "coverage": 99.57
+  },
+  {
+    "root": "شوب",
+    "rank": 1438,
+    "count": 1,
+    "coverage": 99.58
+  },
+  {
+    "root": "شوظ",
+    "rank": 1439,
+    "count": 1,
+    "coverage": 99.58
+  },
+  {
+    "root": "شوك",
+    "rank": 1440,
+    "count": 1,
+    "coverage": 99.58
+  },
+  {
+    "root": "صخخ",
+    "rank": 1441,
+    "count": 1,
+    "coverage": 99.58
+  },
+  {
+    "root": "صرع",
+    "rank": 1442,
+    "count": 1,
+    "coverage": 99.58
+  },
+  {
+    "root": "صعر",
+    "rank": 1443,
+    "count": 1,
+    "coverage": 99.59
+  },
+  {
+    "root": "صفصف",
+    "rank": 1444,
+    "count": 1,
+    "coverage": 99.59
+  },
+  {
+    "root": "صفن",
+    "rank": 1445,
+    "count": 1,
+    "coverage": 99.59
+  },
+  {
+    "root": "صكك",
+    "rank": 1446,
+    "count": 1,
+    "coverage": 99.59
+  },
+  {
+    "root": "صلد",
+    "rank": 1447,
+    "count": 1,
+    "coverage": 99.59
+  },
+  {
+    "root": "صمت",
+    "rank": 1448,
+    "count": 1,
+    "coverage": 99.6
+  },
+  {
+    "root": "صمد",
+    "rank": 1449,
+    "count": 1,
+    "coverage": 99.6
+  },
+  {
+    "root": "صمع",
+    "rank": 1450,
+    "count": 1,
+    "coverage": 99.6
+  },
+  {
+    "root": "صوع",
+    "rank": 1451,
+    "count": 1,
+    "coverage": 99.6
+  },
+  {
+    "root": "صوف",
+    "rank": 1452,
+    "count": 1,
+    "coverage": 99.6
+  },
+  {
+    "root": "صيص",
+    "rank": 1453,
+    "count": 1,
+    "coverage": 99.61
+  },
+  {
+    "root": "صيف",
+    "rank": 1454,
+    "count": 1,
+    "coverage": 99.61
+  },
+  {
+    "root": "ضأن",
+    "rank": 1455,
+    "count": 1,
+    "coverage": 99.61
+  },
+  {
+    "root": "ضبح",
+    "rank": 1456,
+    "count": 1,
+    "coverage": 99.61
+  },
+  {
+    "root": "ضدد",
+    "rank": 1457,
+    "count": 1,
+    "coverage": 99.61
+  },
+  {
+    "root": "ضفدع",
+    "rank": 1458,
+    "count": 1,
+    "coverage": 99.62
+  },
+  {
+    "root": "ضمر",
+    "rank": 1459,
+    "count": 1,
+    "coverage": 99.62
+  },
+  {
+    "root": "ضنك",
+    "rank": 1460,
+    "count": 1,
+    "coverage": 99.62
+  },
+  {
+    "root": "ضنن",
+    "rank": 1461,
+    "count": 1,
+    "coverage": 99.62
+  },
+  {
+    "root": "ضهأ",
+    "rank": 1462,
+    "count": 1,
+    "coverage": 99.62
+  },
+  {
+    "root": "ضير",
+    "rank": 1463,
+    "count": 1,
+    "coverage": 99.63
+  },
+  {
+    "root": "ضيز",
+    "rank": 1464,
+    "count": 1,
+    "coverage": 99.63
+  },
+  {
+    "root": "طحو",
+    "rank": 1465,
+    "count": 1,
+    "coverage": 99.63
+  },
+  {
+    "root": "طرح",
+    "rank": 1466,
+    "count": 1,
+    "coverage": 99.63
+  },
+  {
+    "root": "طفف",
+    "rank": 1467,
+    "count": 1,
+    "coverage": 99.63
+  },
+  {
+    "root": "طلح",
+    "rank": 1468,
+    "count": 1,
+    "coverage": 99.64
+  },
+  {
+    "root": "طلل",
+    "rank": 1469,
+    "count": 1,
+    "coverage": 99.64
+  },
+  {
+    "root": "طمم",
+    "rank": 1470,
+    "count": 1,
+    "coverage": 99.64
+  },
+  {
+    "root": "طود",
+    "rank": 1471,
+    "count": 1,
+    "coverage": 99.64
+  },
+  {
+    "root": "ظعن",
+    "rank": 1472,
+    "count": 1,
+    "coverage": 99.64
+  },
+  {
+    "root": "عبأ",
+    "rank": 1473,
+    "count": 1,
+    "coverage": 99.65
+  },
+  {
+    "root": "عبقر",
+    "rank": 1474,
+    "count": 1,
+    "coverage": 99.65
+  },
+  {
+    "root": "عدس",
+    "rank": 1475,
+    "count": 1,
+    "coverage": 99.65
+  },
+  {
+    "root": "عرجن",
+    "rank": 1476,
+    "count": 1,
+    "coverage": 99.65
+  },
+  {
+    "root": "عرم",
+    "rank": 1477,
+    "count": 1,
+    "coverage": 99.65
+  },
+  {
+    "root": "عزو",
+    "rank": 1478,
+    "count": 1,
+    "coverage": 99.66
+  },
+  {
+    "root": "عسعس",
+    "rank": 1479,
+    "count": 1,
+    "coverage": 99.66
+  },
+  {
+    "root": "عسل",
+    "rank": 1480,
+    "count": 1,
+    "coverage": 99.66
+  },
+  {
+    "root": "عضو",
+    "rank": 1481,
+    "count": 1,
+    "coverage": 99.66
+  },
+  {
+    "root": "عطف",
+    "rank": 1482,
+    "count": 1,
+    "coverage": 99.66
+  },
+  {
+    "root": "عفر",
+    "rank": 1483,
+    "count": 1,
+    "coverage": 99.67
+  },
+  {
+    "root": "عمق",
+    "rank": 1484,
+    "count": 1,
+    "coverage": 99.67
+  },
+  {
+    "root": "عنو",
+    "rank": 1485,
+    "count": 1,
+    "coverage": 99.67
+  },
+  {
+    "root": "عوق",
+    "rank": 1486,
+    "count": 1,
+    "coverage": 99.67
+  },
+  {
+    "root": "عول",
+    "rank": 1487,
+    "count": 1,
+    "coverage": 99.67
+  },
+  {
+    "root": "عيب",
+    "rank": 1488,
+    "count": 1,
+    "coverage": 99.68
+  },
+  {
+    "root": "غبن",
+    "rank": 1489,
+    "count": 1,
+    "coverage": 99.68
+  },
+  {
+    "root": "غدق",
+    "rank": 1490,
+    "count": 1,
+    "coverage": 99.68
+  },
+  {
+    "root": "غزل",
+    "rank": 1491,
+    "count": 1,
+    "coverage": 99.68
+  },
+  {
+    "root": "غزو",
+    "rank": 1492,
+    "count": 1,
+    "coverage": 99.68
+  },
+  {
+    "root": "غصب",
+    "rank": 1493,
+    "count": 1,
+    "coverage": 99.69
+  },
+  {
+    "root": "غصص",
+    "rank": 1494,
+    "count": 1,
+    "coverage": 99.69
+  },
+  {
+    "root": "غطش",
+    "rank": 1495,
+    "count": 1,
+    "coverage": 99.69
+  },
+  {
+    "root": "غلق",
+    "rank": 1496,
+    "count": 1,
+    "coverage": 99.69
+  },
+  {
+    "root": "غمز",
+    "rank": 1497,
+    "count": 1,
+    "coverage": 99.69
+  },
+  {
+    "root": "غمض",
+    "rank": 1498,
+    "count": 1,
+    "coverage": 99.7
+  },
+  {
+    "root": "غول",
+    "rank": 1499,
+    "count": 1,
+    "coverage": 99.7
+  },
+  {
+    "root": "فتأ",
+    "rank": 1500,
+    "count": 1,
+    "coverage": 99.7
+  },
+  {
+    "root": "فتق",
+    "rank": 1501,
+    "count": 1,
+    "coverage": 99.7
+  },
+  {
+    "root": "فجو",
+    "rank": 1502,
+    "count": 1,
+    "coverage": 99.7
+  },
+  {
+    "root": "فرث",
+    "rank": 1503,
+    "count": 1,
+    "coverage": 99.71
+  },
+  {
+    "root": "فرع",
+    "rank": 1504,
+    "count": 1,
+    "coverage": 99.71
+  },
+  {
+    "root": "فره",
+    "rank": 1505,
+    "count": 1,
+    "coverage": 99.71
+  },
+  {
+    "root": "فسر",
+    "rank": 1506,
+    "count": 1,
+    "coverage": 99.71
+  },
+  {
+    "root": "فصح",
+    "rank": 1507,
+    "count": 1,
+    "coverage": 99.71
+  },
+  {
+    "root": "فصم",
+    "rank": 1508,
+    "count": 1,
+    "coverage": 99.72
+  },
+  {
+    "root": "فضح",
+    "rank": 1509,
+    "count": 1,
+    "coverage": 99.72
+  },
+  {
+    "root": "فضو",
+    "rank": 1510,
+    "count": 1,
+    "coverage": 99.72
+  },
+  {
+    "root": "فظظ",
+    "rank": 1511,
+    "count": 1,
+    "coverage": 99.72
+  },
+  {
+    "root": "فقع",
+    "rank": 1512,
+    "count": 1,
+    "coverage": 99.72
+  },
+  {
+    "root": "فلن",
+    "rank": 1513,
+    "count": 1,
+    "coverage": 99.73
+  },
+  {
+    "root": "فند",
+    "rank": 1514,
+    "count": 1,
+    "coverage": 99.73
+  },
+  {
+    "root": "فنن",
+    "rank": 1515,
+    "count": 1,
+    "coverage": 99.73
+  },
+  {
+    "root": "فني",
+    "rank": 1516,
+    "count": 1,
+    "coverage": 99.73
+  },
+  {
+    "root": "فهم",
+    "rank": 1517,
+    "count": 1,
+    "coverage": 99.73
+  },
+  {
+    "root": "فوض",
+    "rank": 1518,
+    "count": 1,
+    "coverage": 99.74
+  },
+  {
+    "root": "فوم",
+    "rank": 1519,
+    "count": 1,
+    "coverage": 99.74
+  },
+  {
+    "root": "فيل",
+    "rank": 1520,
+    "count": 1,
+    "coverage": 99.74
+  },
+  {
+    "root": "قبح",
+    "rank": 1521,
+    "count": 1,
+    "coverage": 99.74
+  },
+  {
+    "root": "قثأ",
+    "rank": 1522,
+    "count": 1,
+    "coverage": 99.74
+  },
+  {
+    "root": "قدح",
+    "rank": 1523,
+    "count": 1,
+    "coverage": 99.75
+  },
+  {
+    "root": "قرش",
+    "rank": 1524,
+    "count": 1,
+    "coverage": 99.75
+  },
+  {
+    "root": "قسر",
+    "rank": 1525,
+    "count": 1,
+    "coverage": 99.75
+  },
+  {
+    "root": "قسس",
+    "rank": 1526,
+    "count": 1,
+    "coverage": 99.75
+  },
+  {
+    "root": "قشعر",
+    "rank": 1527,
+    "count": 1,
+    "coverage": 99.75
+  },
+  {
+    "root": "قصف",
+    "rank": 1528,
+    "count": 1,
+    "coverage": 99.76
+  },
+  {
+    "root": "قصم",
+    "rank": 1529,
+    "count": 1,
+    "coverage": 99.76
+  },
+  {
+    "root": "قضب",
+    "rank": 1530,
+    "count": 1,
+    "coverage": 99.76
+  },
+  {
+    "root": "قضض",
+    "rank": 1531,
+    "count": 1,
+    "coverage": 99.76
+  },
+  {
+    "root": "قطط",
+    "rank": 1532,
+    "count": 1,
+    "coverage": 99.76
+  },
+  {
+    "root": "قطمر",
+    "rank": 1533,
+    "count": 1,
+    "coverage": 99.77
+  },
+  {
+    "root": "قعر",
+    "rank": 1534,
+    "count": 1,
+    "coverage": 99.77
+  },
+  {
+    "root": "قفل",
+    "rank": 1535,
+    "count": 1,
+    "coverage": 99.77
+  },
+  {
+    "root": "قلع",
+    "rank": 1536,
+    "count": 1,
+    "coverage": 99.77
+  },
+  {
+    "root": "قمح",
+    "rank": 1537,
+    "count": 1,
+    "coverage": 99.77
+  },
+  {
+    "root": "قمطر",
+    "rank": 1538,
+    "count": 1,
+    "coverage": 99.78
+  },
+  {
+    "root": "قمع",
+    "rank": 1539,
+    "count": 1,
+    "coverage": 99.78
+  },
+  {
+    "root": "قمل",
+    "rank": 1540,
+    "count": 1,
+    "coverage": 99.78
+  },
+  {
+    "root": "قنو",
+    "rank": 1541,
+    "count": 1,
+    "coverage": 99.78
+  },
+  {
+    "root": "قني",
+    "rank": 1542,
+    "count": 1,
+    "coverage": 99.78
+  },
+  {
+    "root": "قوب",
+    "rank": 1543,
+    "count": 1,
+    "coverage": 99.79
+  },
+  {
+    "root": "قوس",
+    "rank": 1544,
+    "count": 1,
+    "coverage": 99.79
+  },
+  {
+    "root": "كبد",
+    "rank": 1545,
+    "count": 1,
+    "coverage": 99.79
+  },
+  {
+    "root": "كبكب",
+    "rank": 1546,
+    "count": 1,
+    "coverage": 99.79
+  },
+  {
+    "root": "كثب",
+    "rank": 1547,
+    "count": 1,
+    "coverage": 99.79
+  },
+  {
+    "root": "كدر",
+    "rank": 1548,
+    "count": 1,
+    "coverage": 99.8
+  },
+  {
+    "root": "كدي",
+    "rank": 1549,
+    "count": 1,
+    "coverage": 99.8
+  },
+  {
+    "root": "كسد",
+    "rank": 1550,
+    "count": 1,
+    "coverage": 99.8
+  },
+  {
+    "root": "كشط",
+    "rank": 1551,
+    "count": 1,
+    "coverage": 99.8
+  },
+  {
+    "root": "كفأ",
+    "rank": 1552,
+    "count": 1,
+    "coverage": 99.8
+  },
+  {
+    "root": "كفت",
+    "rank": 1553,
+    "count": 1,
+    "coverage": 99.81
+  },
+  {
+    "root": "كلأ",
+    "rank": 1554,
+    "count": 1,
+    "coverage": 99.81
+  },
+  {
+    "root": "كلح",
+    "rank": 1555,
+    "count": 1,
+    "coverage": 99.81
+  },
+  {
+    "root": "كند",
+    "rank": 1556,
+    "count": 1,
+    "coverage": 99.81
+  },
+  {
+    "root": "كنس",
+    "rank": 1557,
+    "count": 1,
+    "coverage": 99.81
+  },
+  {
+    "root": "كوي",
+    "rank": 1558,
+    "count": 1,
+    "coverage": 99.81
+  },
+  {
+    "root": "لحف",
+    "rank": 1559,
+    "count": 1,
+    "coverage": 99.82
+  },
+  {
+    "root": "لحن",
+    "rank": 1560,
+    "count": 1,
+    "coverage": 99.82
+  },
+  {
+    "root": "لحي",
+    "rank": 1561,
+    "count": 1,
+    "coverage": 99.82
+  },
+  {
+    "root": "لزب",
+    "rank": 1562,
+    "count": 1,
+    "coverage": 99.82
+  },
+  {
+    "root": "لظي",
+    "rank": 1563,
+    "count": 1,
+    "coverage": 99.82
+  },
+  {
+    "root": "لفح",
+    "rank": 1564,
+    "count": 1,
+    "coverage": 99.83
+  },
+  {
+    "root": "لفظ",
+    "rank": 1565,
+    "count": 1,
+    "coverage": 99.83
+  },
+  {
+    "root": "لقب",
+    "rank": 1566,
+    "count": 1,
+    "coverage": 99.83
+  },
+  {
+    "root": "لقح",
+    "rank": 1567,
+    "count": 1,
+    "coverage": 99.83
+  },
+  {
+    "root": "لقم",
+    "rank": 1568,
+    "count": 1,
+    "coverage": 99.83
+  },
+  {
+    "root": "لهم",
+    "rank": 1569,
+    "count": 1,
+    "coverage": 99.84
+  },
+  {
+    "root": "لوت",
+    "rank": 1570,
+    "count": 1,
+    "coverage": 99.84
+  },
+  {
+    "root": "لوذ",
+    "rank": 1571,
+    "count": 1,
+    "coverage": 99.84
+  },
+  {
+    "root": "ليت",
+    "rank": 1572,
+    "count": 1,
+    "coverage": 99.84
+  },
+  {
+    "root": "مجس",
+    "rank": 1573,
+    "count": 1,
+    "coverage": 99.84
+  },
+  {
+    "root": "محل",
+    "rank": 1574,
+    "count": 1,
+    "coverage": 99.85
+  },
+  {
+    "root": "مخض",
+    "rank": 1575,
+    "count": 1,
+    "coverage": 99.85
+  },
+  {
+    "root": "مرو",
+    "rank": 1576,
+    "count": 1,
+    "coverage": 99.85
+  },
+  {
+    "root": "مزن",
+    "rank": 1577,
+    "count": 1,
+    "coverage": 99.85
+  },
+  {
+    "root": "مسخ",
+    "rank": 1578,
+    "count": 1,
+    "coverage": 99.85
+  },
+  {
+    "root": "مسد",
+    "rank": 1579,
+    "count": 1,
+    "coverage": 99.86
+  },
+  {
+    "root": "مسو",
+    "rank": 1580,
+    "count": 1,
+    "coverage": 99.86
+  },
+  {
+    "root": "مشج",
+    "rank": 1581,
+    "count": 1,
+    "coverage": 99.86
+  },
+  {
+    "root": "مطو",
+    "rank": 1582,
+    "count": 1,
+    "coverage": 99.86
+  },
+  {
+    "root": "معز",
+    "rank": 1583,
+    "count": 1,
+    "coverage": 99.86
+  },
+  {
+    "root": "معي",
+    "rank": 1584,
+    "count": 1,
+    "coverage": 99.87
+  },
+  {
+    "root": "مكو",
+    "rank": 1585,
+    "count": 1,
+    "coverage": 99.87
+  },
+  {
+    "root": "مير",
+    "rank": 1586,
+    "count": 1,
+    "coverage": 99.87
+  },
+  {
+    "root": "نبز",
+    "rank": 1587,
+    "count": 1,
+    "coverage": 99.87
+  },
+  {
+    "root": "نبط",
+    "rank": 1588,
+    "count": 1,
+    "coverage": 99.87
+  },
+  {
+    "root": "نتق",
+    "rank": 1589,
+    "count": 1,
+    "coverage": 99.88
+  },
+  {
+    "root": "نجد",
+    "rank": 1590,
+    "count": 1,
+    "coverage": 99.88
+  },
+  {
+    "root": "نجس",
+    "rank": 1591,
+    "count": 1,
+    "coverage": 99.88
+  },
+  {
+    "root": "نحب",
+    "rank": 1592,
+    "count": 1,
+    "coverage": 99.88
+  },
+  {
+    "root": "نحر",
+    "rank": 1593,
+    "count": 1,
+    "coverage": 99.88
+  },
+  {
+    "root": "نخر",
+    "rank": 1594,
+    "count": 1,
+    "coverage": 99.89
+  },
+  {
+    "root": "نسر",
+    "rank": 1595,
+    "count": 1,
+    "coverage": 99.89
+  },
+  {
+    "root": "نضج",
+    "rank": 1596,
+    "count": 1,
+    "coverage": 99.89
+  },
+  {
+    "root": "نضخ",
+    "rank": 1597,
+    "count": 1,
+    "coverage": 99.89
+  },
+  {
+    "root": "نطح",
+    "rank": 1598,
+    "count": 1,
+    "coverage": 99.89
+  },
+  {
+    "root": "نعق",
+    "rank": 1599,
+    "count": 1,
+    "coverage": 99.9
+  },
+  {
+    "root": "نعل",
+    "rank": 1600,
+    "count": 1,
+    "coverage": 99.9
+  },
+  {
+    "root": "نغض",
+    "rank": 1601,
+    "count": 1,
+    "coverage": 99.9
+  },
+  {
+    "root": "نفث",
+    "rank": 1602,
+    "count": 1,
+    "coverage": 99.9
+  },
+  {
+    "root": "نفح",
+    "rank": 1603,
+    "count": 1,
+    "coverage": 99.9
+  },
+  {
+    "root": "نفي",
+    "rank": 1604,
+    "count": 1,
+    "coverage": 99.91
+  },
+  {
+    "root": "نقع",
+    "rank": 1605,
+    "count": 1,
+    "coverage": 99.91
+  },
+  {
+    "root": "نكد",
+    "rank": 1606,
+    "count": 1,
+    "coverage": 99.91
+  },
+  {
+    "root": "نمرق",
+    "rank": 1607,
+    "count": 1,
+    "coverage": 99.91
+  },
+  {
+    "root": "نمم",
+    "rank": 1608,
+    "count": 1,
+    "coverage": 99.91
+  },
+  {
+    "root": "نهج",
+    "rank": 1609,
+    "count": 1,
+    "coverage": 99.92
+  },
+  {
+    "root": "نوأ",
+    "rank": 1610,
+    "count": 1,
+    "coverage": 99.92
+  },
+  {
+    "root": "نوش",
+    "rank": 1611,
+    "count": 1,
+    "coverage": 99.92
+  },
+  {
+    "root": "نوص",
+    "rank": 1612,
+    "count": 1,
+    "coverage": 99.92
+  },
+  {
+    "root": "نون",
+    "rank": 1613,
+    "count": 1,
+    "coverage": 99.92
+  },
+  {
+    "root": "نوي",
+    "rank": 1614,
+    "count": 1,
+    "coverage": 99.93
+  },
+  {
+    "root": "هاء",
+    "rank": 1615,
+    "count": 1,
+    "coverage": 99.93
+  },
+  {
+    "root": "هجد",
+    "rank": 1616,
+    "count": 1,
+    "coverage": 99.93
+  },
+  {
+    "root": "هجع",
+    "rank": 1617,
+    "count": 1,
+    "coverage": 99.93
+  },
+  {
+    "root": "هدد",
+    "rank": 1618,
+    "count": 1,
+    "coverage": 99.93
+  },
+  {
+    "root": "هدم",
+    "rank": 1619,
+    "count": 1,
+    "coverage": 99.94
+  },
+  {
+    "root": "هدهد",
+    "rank": 1620,
+    "count": 1,
+    "coverage": 99.94
+  },
+  {
+    "root": "هرب",
+    "rank": 1621,
+    "count": 1,
+    "coverage": 99.94
+  },
+  {
+    "root": "هزل",
+    "rank": 1622,
+    "count": 1,
+    "coverage": 99.94
+  },
+  {
+    "root": "هشش",
+    "rank": 1623,
+    "count": 1,
+    "coverage": 99.94
+  },
+  {
+    "root": "هلع",
+    "rank": 1624,
+    "count": 1,
+    "coverage": 99.95
+  },
+  {
+    "root": "همد",
+    "rank": 1625,
+    "count": 1,
+    "coverage": 99.95
+  },
+  {
+    "root": "همر",
+    "rank": 1626,
+    "count": 1,
+    "coverage": 99.95
+  },
+  {
+    "root": "همس",
+    "rank": 1627,
+    "count": 1,
+    "coverage": 99.95
+  },
+  {
+    "root": "هيت",
+    "rank": 1628,
+    "count": 1,
+    "coverage": 99.95
+  },
+  {
+    "root": "هيل",
+    "rank": 1629,
+    "count": 1,
+    "coverage": 99.96
+  },
+  {
+    "root": "وأد",
+    "rank": 1630,
+    "count": 1,
+    "coverage": 99.96
+  },
+  {
+    "root": "وأل",
+    "rank": 1631,
+    "count": 1,
+    "coverage": 99.96
+  },
+  {
+    "root": "وبر",
+    "rank": 1632,
+    "count": 1,
+    "coverage": 99.96
+  },
+  {
+    "root": "وتن",
+    "rank": 1633,
+    "count": 1,
+    "coverage": 99.96
+  },
+  {
+    "root": "وجب",
+    "rank": 1634,
+    "count": 1,
+    "coverage": 99.97
+  },
+  {
+    "root": "وحش",
+    "rank": 1635,
+    "count": 1,
+    "coverage": 99.97
+  },
+  {
+    "root": "وسن",
+    "rank": 1636,
+    "count": 1,
+    "coverage": 99.97
+  },
+  {
+    "root": "وشي",
+    "rank": 1637,
+    "count": 1,
+    "coverage": 99.97
+  },
+  {
+    "root": "وضن",
+    "rank": 1638,
+    "count": 1,
+    "coverage": 99.97
+  },
+  {
+    "root": "وطن",
+    "rank": 1639,
+    "count": 1,
+    "coverage": 99.98
+  },
+  {
+    "root": "وفد",
+    "rank": 1640,
+    "count": 1,
+    "coverage": 99.98
+  },
+  {
+    "root": "وفر",
+    "rank": 1641,
+    "count": 1,
+    "coverage": 99.98
+  },
+  {
+    "root": "وفض",
+    "rank": 1642,
+    "count": 1,
+    "coverage": 99.98
+  },
+  {
+    "root": "وقب",
+    "rank": 1643,
+    "count": 1,
+    "coverage": 99.98
+  },
+  {
+    "root": "وقذ",
+    "rank": 1644,
+    "count": 1,
+    "coverage": 99.99
+  },
+  {
+    "root": "وكد",
+    "rank": 1645,
+    "count": 1,
+    "coverage": 99.99
+  },
+  {
+    "root": "وكز",
+    "rank": 1646,
+    "count": 1,
+    "coverage": 99.99
+  },
+  {
+    "root": "وني",
+    "rank": 1647,
+    "count": 1,
+    "coverage": 99.99
+  },
+  {
+    "root": "وهج",
+    "rank": 1648,
+    "count": 1,
+    "coverage": 99.99
+  },
+  {
+    "root": "وهي",
+    "rank": 1649,
+    "count": 1,
+    "coverage": 100
+  },
+  {
+    "root": "يقظ",
+    "rank": 1650,
+    "count": 1,
+    "coverage": 100
+  },
+  {
+    "root": "ينع",
+    "rank": 1651,
+    "count": 1,
+    "coverage": 100
+  }
+]

@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+
+/*
+  Polices arabes embarquées (SIL Open Font License 1.1) — voir
+  public/fonts/LICENCE.txt. Servies depuis l'application : rien ne part vers un
+  tiers pendant la lecture, et tout reste disponible hors connexion.
+
+  Amiri Quran est la police du moushaf : c'est la seule à rendre correctement
+  les signes de récitation (petit alif, madd, marques de waqf).
+  `swap` évite l'écran blanc pendant le chargement des 45 Ko.
+*/
+@font-face {
+  font-family: 'Amiri Quran';
+  src: url('/fonts/amiri-quran.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: 'Scheherazade New';
+  src: url('/fonts/scheherazade-new.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/*
+  Palette Malik — sobre et lisible pour de longues sessions de lecture.
+  Papier chaud en clair, encre profonde en sombre, vert émeraude comme accent.
+*/
+@theme {
+  --color-parchment-50: #fdfbf7;
+  --color-parchment-100: #faf6ee;
+  --color-parchment-200: #f2ebdd;
+  --color-parchment-300: #e6dac4;
+
+  --color-ink-500: #6b6459;
+  --color-ink-700: #3f3a33;
+  --color-ink-900: #221f1b;
+
+  --color-emerald-malik: #0f766e;
+
+  --font-arabic: 'Amiri Quran', 'Amiri', 'Scheherazade New', 'Traditional Arabic',
+    'Noto Naskh Arabic', 'Times New Roman', serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+
+  --bg: var(--color-parchment-100);
+  --bg-raised: #ffffff;
+  --bg-sunken: var(--color-parchment-200);
+  --fg: var(--color-ink-900);
+  --fg-muted: var(--color-ink-500);
+  --border: var(--color-parchment-300);
+  --accent: var(--color-emerald-malik);
+  --accent-soft: #ccfbf1;
+  --accent-fg: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161a;
+    --bg-raised: #1c1f25;
+    --bg-sunken: #0f1114;
+    --fg: #eceae5;
+    --fg-muted: #9a958c;
+    --border: #2c3038;
+    --accent: #2dd4bf;
+    --accent-soft: #134e4a;
+    --accent-fg: #04211f;
+  }
+}
+
+/* Le sélecteur de thème de l'application prime sur la préférence système. */
+:root[data-theme='light'] {
+  --bg: var(--color-parchment-100);
+  --bg-raised: #ffffff;
+  --bg-sunken: var(--color-parchment-200);
+  --fg: var(--color-ink-900);
+  --fg-muted: var(--color-ink-500);
+  --border: var(--color-parchment-300);
+  --accent: var(--color-emerald-malik);
+  --accent-soft: #ccfbf1;
+  --accent-fg: #ffffff;
+}
+
+:root[data-theme='dark'] {
+  --bg: #14161a;
+  --bg-raised: #1c1f25;
+  --bg-sunken: #0f1114;
+  --fg: #eceae5;
+  --fg-muted: #9a958c;
+  --border: #2c3038;
+  --accent: #2dd4bf;
+  --accent-soft: #134e4a;
+  --accent-fg: #04211f;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+/* --- Texte arabe -------------------------------------------------------- */
+
+.arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  text-align: right;
+  line-height: 2.15;
+  /* Le texte coranique perd son sens si les ligatures sont désactivées. */
+  font-feature-settings: 'liga' 1, 'calt' 1;
+}
+
+.arabic-verse {
+  font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.4rem);
+  line-height: 2.3;
+}
+
+.arabic-word {
+  font-size: clamp(1.35rem, 1rem + 1.6vw, 1.9rem);
+  line-height: 1.9;
+}
+
+/* --- Divers ------------------------------------------------------------- */
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--fg);
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
