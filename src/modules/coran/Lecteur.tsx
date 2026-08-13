@@ -13,6 +13,7 @@ import {
   type Verset,
 } from '@/lib/quran';
 import { couverture, glose } from '@/lib/gloss';
+import { phonetiqueMot } from '@/lib/phonetique';
 import { bumpToday, db, getSetting, setSetting } from '@/lib/db';
 import { Badge, Button, Chargement, Erreur, cx } from '@/components/ui';
 import PanneauMot from './PanneauMot';
@@ -29,6 +30,7 @@ export default function Lecteur() {
 
   const [motActif, setMotActif] = useState<Mot | null>(null);
   const [motAMot, setMotAMot] = useState(true);
+  const [phonetiqueVisible, setPhonetiqueVisible] = useState(true);
   const [traduction, setTraduction] = useState<CleTraduction>('hamidullah');
   const [recitateur, setRecitateur] = useState(RECITATEURS[0].cle);
 
@@ -38,6 +40,7 @@ export default function Lecteur() {
   // Préférences de lecture, conservées d'une session à l'autre.
   useEffect(() => {
     void getSetting<boolean>('lecture.motAMot', true).then(setMotAMot);
+    void getSetting<boolean>('lecture.phonetique', true).then(setPhonetiqueVisible);
     void getSetting<CleTraduction>('lecture.traduction', 'hamidullah').then(setTraduction);
     void getSetting<string>('lecture.recitateur', RECITATEURS[0].cle).then(setRecitateur);
   }, []);
@@ -87,6 +90,11 @@ export default function Lecteur() {
           setMotAMot(v);
           void setSetting('lecture.motAMot', v);
         }}
+        phonetiqueVisible={phonetiqueVisible}
+        onPhonetique={(v) => {
+          setPhonetiqueVisible(v);
+          void setSetting('lecture.phonetique', v);
+        }}
         traduction={traduction}
         onTraduction={(v) => {
           setTraduction(v);
@@ -111,6 +119,7 @@ export default function Lecteur() {
               sourate={numero}
               verset={v}
               motAMot={motAMot}
+              phonetiqueVisible={phonetiqueVisible}
               traduction={traduction}
               recitateur={recitateur}
               cible={versetCible === v.n}
@@ -142,6 +151,8 @@ function EnTete({
   meta,
   motAMot,
   onMotAMot,
+  phonetiqueVisible,
+  onPhonetique,
   traduction,
   onTraduction,
   recitateur,
@@ -150,6 +161,8 @@ function EnTete({
   meta: NonNullable<ReturnType<typeof metaSourate>>;
   motAMot: boolean;
   onMotAMot: (v: boolean) => void;
+  phonetiqueVisible: boolean;
+  onPhonetique: (v: boolean) => void;
   traduction: CleTraduction;
   onTraduction: (v: CleTraduction) => void;
   recitateur: string;
@@ -208,6 +221,21 @@ function EnTete({
           </label>
 
           <label className="flex items-center justify-between gap-4 text-sm">
+            <span>
+              Phonétique
+              <span className="block text-xs text-[var(--fg-muted)]">
+                Comment se prononce chaque mot, en conventions françaises
+              </span>
+            </span>
+            <input
+              type="checkbox"
+              checked={phonetiqueVisible}
+              onChange={(e) => onPhonetique(e.target.checked)}
+              className="h-5 w-5 accent-[var(--accent)]"
+            />
+          </label>
+
+          <label className="flex items-center justify-between gap-4 text-sm">
             <span>Traduction du verset</span>
             <select
               value={traduction}
@@ -248,6 +276,7 @@ function BlocVerset({
   sourate,
   verset,
   motAMot,
+  phonetiqueVisible,
   traduction,
   recitateur,
   cible,
@@ -256,6 +285,7 @@ function BlocVerset({
   sourate: number;
   verset: Verset;
   motAMot: boolean;
+  phonetiqueVisible: boolean;
   traduction: CleTraduction;
   recitateur: string;
   cible: boolean;
@@ -335,7 +365,12 @@ function BlocVerset({
       {motAMot && (
         <div className="mt-5 flex flex-row-reverse flex-wrap gap-x-1 gap-y-3">
           {verset.words.map((m, i) => (
-            <MotChip key={i} mot={m} onClick={() => onMot(m)} />
+            <MotChip
+              key={i}
+              mot={m}
+              phonetiqueVisible={phonetiqueVisible}
+              onClick={() => onMot(m)}
+            />
           ))}
         </div>
       )}
@@ -350,9 +385,21 @@ function BlocVerset({
 
 // ---------------------------------------------------------------------------
 
-function MotChip({ mot, onClick }: { mot: Mot; onClick: () => void }) {
+function MotChip({
+  mot,
+  phonetiqueVisible,
+  onClick,
+}: {
+  mot: Mot;
+  phonetiqueVisible: boolean;
+  onClick: () => void;
+}) {
   const g = glose(mot);
   const enAnglais = g.source === 'en' || g.source === 'aucune';
+
+  // Calculée depuis l'arabe vocalisé plutôt que reprise de Quran.com, dont la
+  // translittération est anglaise (« sh » pour ش, « u » pour la damma).
+  const son = useMemo(() => (phonetiqueVisible ? phonetiqueMot(mot.ar) : ''), [mot.ar, phonetiqueVisible]);
 
   return (
     <button
@@ -364,6 +411,13 @@ function MotChip({ mot, onClick }: { mot: Mot; onClick: () => void }) {
       title={mot.root ? `Racine : ${mot.root}` : undefined}
     >
       <span className="arabic arabic-word block leading-tight">{mot.ar}</span>
+
+      {son && (
+        <span className="mt-0.5 block text-[11px] italic leading-tight text-[var(--accent)]">
+          {son}
+        </span>
+      )}
+
       <span
         className={cx(
           'mt-0.5 block text-[11px] leading-tight',

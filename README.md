@@ -65,6 +65,7 @@ moyens mnémotechniques possibles — et il y en a un sur chaque fiche.
 | 📖 **Coran** | 114 sourates · racine et sens français sous chaque mot · 7 récitateurs · marque-pages |
 | ✎ **Étude d'un verset** | Les deux traductions confrontées · mot à mot · tafsir Muyassar, Sa'di, Ibn Kathir |
 | ✿ **Hifdh** | Mémorisation par masquage progressif réglable · suivi verset par verset |
+| ◎ **QCM** | Lettres et racines interrogées **dans les deux sens**, avec la phonétique |
 | ♪ **Réciter** | 13 règles de tajwid, chacune ancrée dans une sourate que tu connais déjà, avec l'audio |
 | أ **Alphabet** | 28 lettres · 4 formes · point d'articulation · voyelles et signes |
 | ع **Arabe** | 130 racines par fréquence · familles de mots · mnémotechniques |
@@ -102,6 +103,20 @@ enseigne, sans dire laquelle a raison — et renvoie vers une personne de scienc
 
 **Le mot à mot ne ment pas sur sa langue.** Les 22,8 % de mots pas encore
 traduits affichent leur glose anglaise, toujours marquée `(anglais)`.
+
+**La phonétique est française, pas anglaise.** Celle de Quran.com écrit « sh »
+pour ش et « u » pour la damma — pour un francophone, c'est trois mauvaises
+prononciations installées d'entrée. Malik recalcule la transcription depuis
+l'arabe vocalisé, aux conventions françaises : `ch`, `ou`, `dj`.
+
+```
+بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ  →  bismi Allâhi arraḥmâni arraḥîmi
+ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ   →  al-ḥamdou lillâhi rabbi al-ʿâlamîna
+```
+
+Le transcripteur gère l'assimilation de l'article devant les lettres solaires,
+les allongements, la shadda, le tanwîn, l'alif instable et le nom divin avec ses
+particules collées. `npm run verifier:phonetique` rejoue 23 cas de contrôle.
 
 > Malik est un outil d'étude, pas une autorité religieuse.
 

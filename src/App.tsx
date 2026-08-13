@@ -11,6 +11,7 @@ const CoranLecteur = lazy(() => import('@/modules/coran/Lecteur'));
 const Hifdh = lazy(() => import('@/modules/hifdh/Hifdh'));
 const HifdhSeance = lazy(() => import('@/modules/hifdh/Seance'));
 const Alphabet = lazy(() => import('@/modules/arabe/Alphabet'));
+const Qcm = lazy(() => import('@/modules/qcm/Qcm'));
 const Arabe = lazy(() => import('@/modules/arabe/Arabe'));
 const ArabeRacine = lazy(() => import('@/modules/arabe/Racine'));
 const Astaghfir = lazy(() => import('@/modules/dhikr/Astaghfir'));
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="hifdh/:sourate" element={<HifdhSeance />} />
 
           <Route path="alphabet" element={<Alphabet />} />
+          <Route path="qcm" element={<Qcm />} />
           <Route path="arabe" element={<Arabe />} />
           <Route path="arabe/:racine" element={<ArabeRacine />} />
 

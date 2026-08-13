@@ -220,6 +220,12 @@ export default function Accueil() {
             texte="Composer ses adhkâr du matin, du soir, après la prière."
           />
           <Module
+            to="/qcm"
+            titre="QCM"
+            icone="◎"
+            texte="Lettres et racines, dans les deux sens, avec la phonétique."
+          />
+          <Module
             to="/astaghfir"
             titre="Astaghfir"
             icone="◇"

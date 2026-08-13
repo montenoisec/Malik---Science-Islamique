@@ -15,6 +15,7 @@
     "icons": "node scripts/make-icons.mjs",
     "fonts": "node scripts/fetch-fonts.mjs",
     "verifier": "node scripts/verifier-couverture.mjs",
+    "verifier:phonetique": "node --experimental-strip-types scripts/verifier-phonetique.mjs",
     "portable": "npm run build && node scripts/build-portable.mjs"
   },
   "dependencies": {

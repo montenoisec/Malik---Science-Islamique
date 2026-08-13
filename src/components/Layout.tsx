@@ -25,6 +25,7 @@ const NAV: Entree[] = [
 ];
 
 const NAV_SECONDAIRE: Entree[] = [
+  { to: '/qcm', label: 'QCM', icone: '◎' },
   { to: '/hifdh', label: 'Hifdh', icone: '✿' },
   { to: '/tajwid', label: 'Réciter', icone: '♪' },
   { to: '/alphabet', label: 'Alphabet', icone: 'أ' },
