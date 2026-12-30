@@ -4,6 +4,7 @@ node_modules/
 # Sorties de compilation
 dist/
 portable/
+/Malik/
 *.tsbuildinfo
 
 # Cache du pipeline de données (le fichier de morphologie retéléchargeable)
